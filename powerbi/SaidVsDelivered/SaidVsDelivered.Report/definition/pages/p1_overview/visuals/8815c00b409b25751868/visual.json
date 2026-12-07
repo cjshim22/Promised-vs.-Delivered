@@ -3,7 +3,7 @@
   "name": "8815c00b409b25751868",
   "position": {
     "x": 12,
-    "y": 322,
+    "y": 276,
     "z": 20000,
     "height": 38,
     "width": 176,
@@ -96,7 +96,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Release deep dive'"
+                  "Value": "'Market reaction'"
                 }
               }
             },
@@ -199,7 +199,7 @@
             "navigationSection": {
               "expr": {
                 "Literal": {
-                  "Value": "'p4_release_deep_dive'"
+                  "Value": "'p3_market_reaction'"
                 }
               }
             }

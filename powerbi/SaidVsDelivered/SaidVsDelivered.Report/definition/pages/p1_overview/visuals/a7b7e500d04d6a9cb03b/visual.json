@@ -3,7 +3,7 @@
   "name": "a7b7e500d04d6a9cb03b",
   "position": {
     "x": 12,
-    "y": 184,
+    "y": 138,
     "z": 17000,
     "height": 38,
     "width": 176,
@@ -96,7 +96,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Next release: what to watch'"
+                  "Value": "'Company track record'"
                 }
               }
             },
@@ -199,7 +199,7 @@
             "navigationSection": {
               "expr": {
                 "Literal": {
-                  "Value": "'p2b_next_release'"
+                  "Value": "'p2a_company'"
                 }
               }
             }

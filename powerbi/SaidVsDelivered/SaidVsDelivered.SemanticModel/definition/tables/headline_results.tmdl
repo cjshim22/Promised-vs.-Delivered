@@ -73,11 +73,11 @@ table headline_results
 			RETURN
 			    SWITCH (
 			        TRUE (),
-			        CONTAINSSTRING ( r, "Share of" ), "P3 share priced in at open",
-			        CONTAINSSTRING ( r, "Open to day 20" ), "P3 drift, open to day 20",
-			        CONTAINSSTRING ( r, "tradeable day-1" ), "P2 guide up, tradeable day 1",
-			        CONTAINSSTRING ( r, "total day-1" ), "P2 guide up, total day 1",
-			        CONTAINSSTRING ( r, "Beat own" ), "P1 beat vs. met/missed, day 20",
+			        CONTAINSSTRING ( r, "Share of" ), "Share already in the opening price",
+			        CONTAINSSTRING ( r, "Open to day 20" ), "Drift after the open, 20 days",
+			        CONTAINSSTRING ( r, "tradeable day-1" ), "Raised forecast, from the open, day 1",
+			        CONTAINSSTRING ( r, "total day-1" ), "Raised forecast, from last close, day 1",
+			        CONTAINSSTRING ( r, "Beat own" ), "Beat vs. met, 20 days (same company: -1.5%)",
 			        headline_results[question]
 			    )
 		dataType: string

@@ -220,11 +220,11 @@ CALC_COLUMNS = {
         'RETURN\n'
         '    SWITCH (\n'
         '        TRUE (),\n'
-        '        CONTAINSSTRING ( r, "Share of" ), "P3 share priced in at open",\n'
-        '        CONTAINSSTRING ( r, "Open to day 20" ), "P3 drift, open to day 20",\n'
-        '        CONTAINSSTRING ( r, "tradeable day-1" ), "P2 guide up, tradeable day 1",\n'
-        '        CONTAINSSTRING ( r, "total day-1" ), "P2 guide up, total day 1",\n'
-        '        CONTAINSSTRING ( r, "Beat own" ), "P1 beat vs. met/missed, day 20",\n'
+        '        CONTAINSSTRING ( r, "Share of" ), "Share already in the opening price",\n'
+        '        CONTAINSSTRING ( r, "Open to day 20" ), "Drift after the open, 20 days",\n'
+        '        CONTAINSSTRING ( r, "tradeable day-1" ), "Raised forecast, from the open, day 1",\n'
+        '        CONTAINSSTRING ( r, "total day-1" ), "Raised forecast, from last close, day 1",\n'
+        '        CONTAINSSTRING ( r, "Beat own" ), "Beat vs. met, 20 days (same company: -1.5%)",\n'
         '        headline_results[question]\n'
         '    )')],
     "guidance": [
@@ -823,13 +823,13 @@ def build_pages(default_release: str) -> list[Page]:
     pages = []
 
     # ---- Page 1
-    p = Page("p1_overview", "1 Overview", 1800)
+    p = Page("p1_overview", "1 Overview", 2000)
     p.header("An Earnings Guidance Research Tool: what we found", "We compare what companies promised (their own revenue forecast, called guidance) with what they delivered, "
              "then look at how the stock moved. Sample: 25 US-listed semiconductor companies, Sept 2024 to Nov 2026.")
     p.card(16, 136, 300, 110, "Releases", "Earnings reports studied")
     p.card(332, 136, 300, 110, "Companies", "Companies studied")
     p.card(648, 136, 300, 110, "Revenue guides scored", "Revenue promises checked")
-    p.card(964, 136, 300, 110, "Already priced in (P3)", "Share of the move already in the opening price", font=18)
+    p.card(964, 136, 300, 110, "Already priced in (P3)", "Priced in at the open", font=18)
     p.table(16, 608, 1248, 230, [
         ("headline_results.question", "Question"), ("headline_results.result", "What we measured"),
         ("headline_results.display", "Result [likely range]"),
@@ -839,7 +839,7 @@ def build_pages(default_release: str) -> list[Page]:
                 "headline_results.display": 230, "headline_results.n": 100,
                 "headline_results.interval_excludes_zero": 110})
     p.bar(16, 262, 760, 330, "headline_results.chart_label",
-          ["[Headline estimate]"], "Main results: how much better (+) or worse (-) the stocks did than chip stocks overall (hover for the likely range)",
+          ["[Headline estimate]"], "Main results: return vs. chip stocks (hover for likely range)",
           tooltips=["[Headline 95% low]", "[Headline 95% high]"], single_color=BAR)
     p.table(16, 854, 760, 300, [
         "exploratory_checks.metric", "exploratory_checks.version", "exploratory_checks.companies",
@@ -862,7 +862,7 @@ def build_pages(default_release: str) -> list[Page]:
         [("What the results mean, in plain words", {"bold": True, "size": 12, "color": TITLE})],
         [("1. Companies usually promise less than they deliver. ", {"bold": True}), ('Of 189 revenue promises, 80 came in above the range, 108 inside it and only 1 below. So "met" is normal, not a letdown.', {})],
         [("2. Beating the promise did not mean a better stock. ", {"bold": True}), ('Over the next 20 trading days, stocks that beat did about 4.6% worse than chip stocks overall compared with those that met (likely range -8.3% to -0.7%). This is mostly because some companies beat every time; within the same company the gap disappears (exploratory check).', {})],
-        [("3. A raised forecast moves the stock before you can trade. ", {"bold": True}), ("Counted from the previous close, stocks that raised next quarter's forecast did 2.8% better on day 1. Counted from the first price you could buy at, they did 1.9% worse: the jump happens overnight, then partly fades.", {})],
+        [("3. A raised forecast moves the stock before the regular session opens. ", {"bold": True}), ("Counted from the previous close, stocks that raised next quarter's forecast did 2.8% better on day 1. Counted from the first price you could buy at, they did 1.9% worse: the jump happens overnight, then partly fades.", {})],
         [("4. Most of the reaction is already in the opening price. ", {"bold": True}), ('About 64% of the day-1 move (likely range 54% to 73%) is there at the open. After the open there is no consistent further drift (+0.3%, likely range -1.1% to +1.6%).', {})],
         [("With three questions, one \"clear\" result could appear by chance, so treat any single result with care. Research tool, not investment advice.", {"size": 9, "color": MUTED})]],
         size=10, card=True)
@@ -871,11 +871,18 @@ def build_pages(default_release: str) -> list[Page]:
            size=9, color=MUTED, card=True)
     p.text(792, 262, 472, 330, [
         [("Three things the data says", {"bold": True, "size": 13, "color": TITLE})],
-        [("1. Most of the move happens before you can trade. ", {"bold": True}), ("About 64% of the first day's move is already in the opening price.", {})],
+        [("1. Most of the move happens before the regular session opens. ", {"bold": True}), ("About 64% of the first day's move is already in the opening price.", {})],
         [("2. Companies usually promise less than they deliver. ", {"bold": True}), ('Only 1 of 189 revenue promises was missed; the typical result lands about 2.4% above the middle of the promise.', {})],
         [("3. \"Beat\" mostly tells you which company it is. ", {"bold": True}), ('Stocks that beat did 4.6% worse over 20 days, but within the same company that gap is not clear (exploratory).', {})],
         [("Each bar on the left answers one question decided before looking at the data. Hover for its likely range.",
           {"size": 9, "color": MUTED})]], size=11, card=True)
+    p.text(16, 1792, 1248, 190, [
+        [("How we got from 224 reports to the main result", {"bold": True, "size": 12, "color": TITLE})],
+        [("224  ", {"bold": True, "size": 13, "color": ACCENT}), ("earnings reports found in SEC filings (Sept 2024 to Nov 2026)", {})],
+        [("177  ", {"bold": True, "size": 13, "color": ACCENT}), ("after leaving out reports with a major one-off, like a merger or a big charge (written rule)", {})],
+        [("152  ", {"bold": True, "size": 13, "color": ACCENT}), ("have a revenue promise from the quarter before to check (beat / met / missed)", {})],
+        [("144  ", {"bold": True, "size": 13, "color": ACCENT}), ("also have 20 trading days of prices afterwards (used for the main beat-vs-met result)", {})],
+        [("Across all 224 reports, 189 revenue promises could be checked (the 189 figure includes reports with one-offs).", {"size": 9, "color": MUTED})]], size=10, card=True)
     pages.append(p)
 
     # ---- Company track record (new)
@@ -917,7 +924,7 @@ def build_pages(default_release: str) -> list[Page]:
     pages.append(p)
 
     # ---- Next release (forward-looking)
-    p = Page("p2b_next_release", "3 Next release: what to watch", 1120)
+    p = Page("p2b_next_release", "3 Next release", 1120)
     p.header("Next release: the open guide and how similar past releases played out",
              "Pick a company. The open guide fills in on its own: rerun the pipeline after the company reports "
              "and re-extract the Power BI folder. History below is all companies pooled (no per-company averages, n < 10).")
@@ -945,7 +952,7 @@ def build_pages(default_release: str) -> list[Page]:
     pages.append(p)
 
     # ---- Page 2
-    p = Page("p2_said_vs_delivered", "4 All companies: promised vs. delivered", 1640)
+    p = Page("p2_said_vs_delivered", "4 All companies", 1640)
     p.header("Promised vs. delivered: guidance credibility by company")
     p.slicer(16, 100, 240, 70, "company_scorecard.metric", "Measure", default="revenue")
     p.slicer(272, 100, 240, 70, "company_scorecard.basis", "Basis", single=False)
@@ -1003,7 +1010,7 @@ def build_pages(default_release: str) -> list[Page]:
         "Y": {"projections": [proj(meas("Scatter move after open"))]},
     }, title="Opening gap (x) vs. move after the open (y), one dot per release, default sample")
     p.card(892, 582, 372, 150, "Share priced in (live)",
-           "Share already in the open price (live, exploratory, no interval)", font=22)
+           "Priced in at the open (exploratory)", font=22)
     p.text(892, 748, 372, 200, [
         "The scatter is the picture behind P3. Dots near the horizontal 0 line mean the stock "
         "did little after the open, whatever the opening gap was.",

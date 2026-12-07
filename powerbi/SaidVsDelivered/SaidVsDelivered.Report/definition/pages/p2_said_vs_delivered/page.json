@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
   "name": "p2_said_vs_delivered",
-  "displayName": "4 All companies: promised vs. delivered",
+  "displayName": "4 All companies",
   "displayOption": "FitToWidth",
   "height": 1640,
   "width": 1496

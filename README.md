@@ -25,13 +25,25 @@ describe this sample only.
 ## What we found (plain words)
 1. **Companies usually promise less than they deliver.** Of 189 revenue promises, 80 came in above
    the range, 108 inside it and only 1 below. The typical result landed about 2.4% above the middle.
-2. **Most of the move happens before you can trade.** About 64% of the first day's stock move is
+2. **Most of the move happens before the regular session opens.** About 64% of the first day's stock move is
    already in the opening price (likely range 54% to 73%). After the open there is no consistent drift.
 3. **"Beat" mostly tells you which company it is.** Stocks that beat did 4.6% worse over 20 days than
    those that met, but some companies beat every time; within the same company the gap is not clear
-   (exploratory check).
+   (exploratory check), and adjusting for how much each stock usually moves with the chip index
+   shrinks it to −3.6%, within the range of no effect.
 
 Full write-up: [`docs/FINDINGS.md`](docs/FINDINGS.md).
+
+### From 224 reports to the main result
+| Reports | Step |
+|---|---|
+| 224 | earnings reports found in SEC filings (Sept 2024 to Nov 2026) |
+| 177 | after leaving out reports with a major one-off, like a merger or a big charge (written rule) |
+| 152 | have a revenue promise from the quarter before to check (beat / met / missed) |
+| 144 | also have 20 trading days of prices afterwards (used for the main beat-vs-met result) |
+
+Across all 224 reports, 189 revenue promises could be checked (the 189 figure includes reports with one-offs).
+
 
 **Built with:** Python (pandas, SQLite), SEC EDGAR, the Claude API (Batch, structured output),
 a company-clustered bootstrap for the statistics, Power BI (TMDL + PBIR project generated from code)
@@ -69,6 +81,8 @@ Full tables: [`docs/PHASE4_ALL_RESULTS.md`](docs/PHASE4_ALL_RESULTS.md). Finding
 | **P3** | **64%** [54%, 73%] of the day-1 move was already in the opening price. From the open to day 20: +0.3% [−1.1%, +1.6%], a coin flip | 177 / 169 |
 | **P1** | Beat minus met-or-missed, tradeable day 20: **−4.6%** [−8.3%, −0.7%]. The result holds vs. SPY and with one-offs included. **But** an exploratory check finds it is mostly a difference *between companies* (some always beat, some always meet). Within companies that do both, the gap is −1.5% [−5.7%, +3.4%] | 63 vs 81 |
 | **P2** | Mixed. Guide up vs. flat/down: total day 1 **+2.8%** [+0.2%, +5.5%], tradeable day 1 **−1.9%** [−3.6%, −0.4%], day 20 unclear. The cautious-tone part can't be tested (only 1 cautious guide-up release) | 105 vs 65 |
+
+**Robustness (exploratory):** with beta-adjusted returns instead of plain stock − SMH, P1 is −3.6% [−7.3%, +0.6%] (no longer clearly different from zero); P2 and P3 hardly change. Details and the exact "priced in" formula: [`docs/REVIEW_CHECKS.md`](docs/REVIEW_CHECKS.md).
 
 With three questions, one interval could exclude zero by chance. Exploratory extras: per-release
 [deep dives](docs/deep_dives/) and [leadership-change case studies](docs/LEADERSHIP_CASE_STUDIES.md)

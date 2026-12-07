@@ -27,6 +27,7 @@ h2{font-size:28px;margin:0 0 8px}
 .card h3{margin:0 0 6px;font-size:18px}
 .big{font-size:40px;font-weight:700;line-height:1.1;margin-bottom:6px}
 .card p{margin:0;color:var(--muted)}
+.fun{border-collapse:collapse;width:100%}.fun td{padding:8px 10px;border-bottom:1px solid var(--line);color:var(--muted)}.fun td:first-child{font-weight:700;color:var(--ink,inherit);width:64px;font-size:18px}
 .num{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:9px;background:var(--soft);color:var(--blue);font-weight:700;margin-bottom:10px}
 figure{margin:0 0 28px}
 figure img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block;box-shadow:0 8px 28px rgba(16,24,40,.10)}
@@ -66,9 +67,16 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
   <p class="lead">Three questions were written down before looking at the results. Plain-language answers:</p>
   <div class="grid">
     <div class="card"><div class="num">1</div><h3>Companies promise less than they deliver</h3><p>Of 189 revenue promises, 80 came in above the range, 108 inside it and only 1 below. The typical result landed about 2.4% above the middle of the promise.</p></div>
-    <div class="card"><div class="num">2</div><h3>Most of the move happens before you can trade</h3><p>About 64% of the first day's stock move is already in the opening price (likely range 54% to 73%). After the open there is no consistent further drift.</p></div>
-    <div class="card"><div class="num">3</div><h3>"Beat" mostly tells you which company it is</h3><p>Stocks that beat did 4.6% worse over 20 days than those that met. But some companies beat every time; within the same company the gap is not clear (exploratory check).</p></div>
+    <div class="card"><div class="num">2</div><h3>Most of the move happens before the regular session opens</h3><p>About 64% of the first day's stock move is already in the opening price (likely range 54% to 73%). After the open there is no consistent further drift.</p></div>
+    <div class="card"><div class="num">3</div><h3>"Beat" mostly tells you which company it is</h3><p>Stocks that beat did 4.6% worse over 20 days than those that met. But some companies beat every time; within the same company the gap is not clear, and adjusting for how much each stock usually moves with chip stocks shrinks it to 3.6%, within the range of no effect (exploratory checks).</p></div>
   </div>
+  <h3 style="margin:28px 0 8px">From 224 reports to the main result</h3>
+  <div class="card"><table class="fun">
+    <tr><td>224</td><td>earnings reports found in SEC filings (Sept 2024 to Nov 2026)</td></tr>
+    <tr><td>177</td><td>after leaving out reports with a major one-off, like a merger or a big charge (written rule)</td></tr>
+    <tr><td>152</td><td>have a revenue promise from the quarter before to check (beat, met or missed)</td></tr>
+    <tr><td>144</td><td>also have 20 trading days of prices afterwards (used for the beat-vs-met result)</td></tr>
+  </table><p style="margin-top:10px">Across all 224 reports, 189 revenue promises could be checked.</p></div>
 </div></section>
 
 <section style="padding-top:0"><div class="wrap">

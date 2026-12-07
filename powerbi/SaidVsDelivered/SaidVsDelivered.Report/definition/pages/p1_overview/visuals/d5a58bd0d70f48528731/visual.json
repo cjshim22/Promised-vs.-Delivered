@@ -3,7 +3,7 @@
   "name": "d5a58bd0d70f48528731",
   "position": {
     "x": 12,
-    "y": 230,
+    "y": 184,
     "z": 18000,
     "height": 38,
     "width": 176,
@@ -96,7 +96,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'All companies: promised vs. delivered'"
+                  "Value": "'Next release'"
                 }
               }
             },
@@ -199,7 +199,7 @@
             "navigationSection": {
               "expr": {
                 "Literal": {
-                  "Value": "'p2_said_vs_delivered'"
+                  "Value": "'p2b_next_release'"
                 }
               }
             }

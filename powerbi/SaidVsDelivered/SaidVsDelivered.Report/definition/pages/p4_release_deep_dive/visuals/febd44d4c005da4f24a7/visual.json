@@ -96,7 +96,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'All companies: promised vs. delivered'"
+                  "Value": "'All companies'"
                 }
               }
             },

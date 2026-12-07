@@ -75,7 +75,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Share of the move already in the opening price'"
+                  "Value": "'Priced in at the open'"
                 }
               }
             }

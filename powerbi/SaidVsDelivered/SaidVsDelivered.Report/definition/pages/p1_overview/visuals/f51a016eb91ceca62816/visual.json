@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "f51a016eb91ceca62816",
   "position": {
-    "x": 0,
-    "y": 0,
+    "x": 232,
+    "y": 1792,
     "z": 14000,
-    "height": 1800,
-    "width": 200,
+    "height": 190,
+    "width": 1248,
     "tabOrder": 14000
   },
   "visual": {
@@ -19,18 +19,10 @@
               {
                 "textRuns": [
                   {
-                    "value": "PD  ",
+                    "value": "How we got from 224 reports to the main result",
                     "textStyle": {
-                      "fontSize": "13pt",
-                      "color": "#2F5BEA",
-                      "fontWeight": "bold"
-                    }
-                  },
-                  {
-                    "value": "Promised vs. Delivered",
-                    "textStyle": {
-                      "fontSize": "13pt",
-                      "color": "#FFFFFF",
+                      "fontSize": "12pt",
+                      "color": "#111827",
                       "fontWeight": "bold"
                     }
                   }
@@ -39,10 +31,86 @@
               {
                 "textRuns": [
                   {
-                    "value": "PAGES",
+                    "value": "224  ",
                     "textStyle": {
-                      "fontSize": "8pt",
-                      "color": "#7F8BA6"
+                      "fontSize": "13pt",
+                      "color": "#2F5BEA",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "earnings reports found in SEC filings (Sept 2024 to Nov 2026)",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#1F2937"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "177  ",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#2F5BEA",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "after leaving out reports with a major one-off, like a merger or a big charge (written rule)",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#1F2937"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "152  ",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#2F5BEA",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "have a revenue promise from the quarter before to check (beat / met / missed)",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#1F2937"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "144  ",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#2F5BEA",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "also have 20 trading days of prices afterwards (used for the main beat-vs-met result)",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#1F2937"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Across all 224 reports, 189 revenue promises could be checked (the 189 figure includes reports with one-offs).",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#6B7280"
                     }
                   }
                 ]
@@ -68,7 +136,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#0F1E3D'"
+                      "Value": "'#FFFFFF'"
                     }
                   }
                 }
@@ -90,7 +158,59 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#EDF0F5'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
                 }
               }
             }

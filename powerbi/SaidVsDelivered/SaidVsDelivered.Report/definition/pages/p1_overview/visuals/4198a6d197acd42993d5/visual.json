@@ -3,7 +3,7 @@
   "name": "4198a6d197acd42993d5",
   "position": {
     "x": 12,
-    "y": 368,
+    "y": 322,
     "z": 21000,
     "height": 38,
     "width": 176,
@@ -96,7 +96,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Leadership changes'"
+                  "Value": "'Release deep dive'"
                 }
               }
             },
@@ -199,7 +199,7 @@
             "navigationSection": {
               "expr": {
                 "Literal": {
-                  "Value": "'p5_leadership'"
+                  "Value": "'p4_release_deep_dive'"
                 }
               }
             }

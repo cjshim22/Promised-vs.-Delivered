@@ -19,12 +19,12 @@ are excess vs. the SMH chip ETF. Brackets are 95% intervals from a company-clust
   mind.** Tradeable day-20 excess return, beat minus met-or-missed: **−4.6% [−8.3%, −0.7%]**
   (n = 63 vs 81). It holds vs. SPY and with one-offs included. *Exploratory check:* most of the
   gap is *between* companies (some usually beat, some usually meet). Inside the 13 companies that
-  did both, the gap is **−1.5% [−5.7%, +3.4%]** (49 vs 39), which is not distinguishable from zero.
+  had both a beat and a met-or-missed release with 20 days of prices, the gap is **−1.5% [−5.7%, +3.4%]** (49 vs 39), which is not distinguishable from zero.
   Honest reading: "beat" mostly tells you which company it is, not what follows a given release.
 - **P2, guide direction and tone: mixed, and the tone part can't be answered.** Guide up minus
   flat/down (n = 105 vs 65): total day 1 **+2.8% [+0.2%, +5.5%]**, but tradeable day 1
-  **−1.9% [−3.6%, −0.4%]**, and day 20 is unclear. So a guide-up moves the stock before anyone
-  can trade, then gives some of it back from the open. Only 1 guide-up release had a cautious
+  **−1.9% [−3.6%, −0.4%]**, and day 20 is unclear. So a guide-up moves the stock before the regular
+  session opens, then gives some of it back from the open. Only 1 guide-up release had a cautious
   tone, so "does caution weaken a guide-up" is **not enough data**.
 - **P3, priced in by the open: mostly yes.** **64% [54%, 73%]** of the day-1 move was already
   in the first tradeable price (n = 177). From the open to day 20, the move in the gap's direction
@@ -36,7 +36,17 @@ With three questions, one interval could exclude zero by chance alone, so treat 
 ## Exploratory (not pre-registered)
 
 - **P1 within-company check** (above). Also at tradeable day 1: within −1.2% [−3.1%, +0.6%] vs.
-  pooled −2.0% [−3.8%, −0.1%] for the same 14 companies.
+  pooled −2.0% [−3.8%, −0.1%], for 14 companies. The count is 14 here and 13 at day 20 because
+  Lattice's (LSCC) only beat is its most recent report (Nov 2026), which does not have 20 trading
+  days of prices yet, so Lattice drops out of the day-20 check.
+- **Reviewer follow-ups, 2026-12-07** (full detail: [`REVIEW_CHECKS.md`](REVIEW_CHECKS.md)).
+  - *How "priced in" is computed:* Σ(gap × sign of the total day-1 move) ÷ Σ|total day-1 move|, a
+    ratio of totals. The median single-release ratio gives a similar 61% [52%, 70%].
+  - *Beta-adjusted returns* (each stock's own sensitivity to SMH, measured on days −250 to −30):
+    P1 becomes −3.6% [−7.3%, +0.6%] (the interval now includes zero), P2 and P3 barely move
+    (P3 66% [56%, 75%]). Together with the within-company check, this makes P1 the weakest result.
+  - *Surprise vs. the company's own past* (earlier releases only): no link with the day-1 or
+    day-20 move (n = 132, 23 companies; slopes +0.01 and −0.09, both intervals wide around zero).
 - **Release deep dives** (`docs/deep_dives/`): 7 single releases compared with all others,
   always leaving the release itself out. Illustrations only.
 - **Leadership-change case studies** (`docs/LEADERSHIP_CASE_STUDIES.md`): 34 top-officer change

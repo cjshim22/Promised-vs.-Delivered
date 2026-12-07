@@ -25,3 +25,4 @@ docs/internal/
 CLAUDE.md
 data/review/handcheck_*
 *.whl
+review_pack/

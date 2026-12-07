@@ -3,7 +3,7 @@
   "name": "04c22d0c31f6bca8eac7",
   "position": {
     "x": 12,
-    "y": 138,
+    "y": 92,
     "z": 16000,
     "height": 38,
     "width": 176,
@@ -60,7 +60,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#0F1E3D'"
+                      "Value": "'#2F5BEA'"
                     }
                   }
                 }
@@ -96,7 +96,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Company track record'"
+                  "Value": "'Overview'"
                 }
               }
             },
@@ -105,7 +105,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#C9D3E8'"
+                      "Value": "'#FFFFFF'"
                     }
                   }
                 }
@@ -121,7 +121,7 @@
             "bold": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },
@@ -199,7 +199,7 @@
             "navigationSection": {
               "expr": {
                 "Literal": {
-                  "Value": "'p2a_company'"
+                  "Value": "'p1_overview'"
                 }
               }
             }

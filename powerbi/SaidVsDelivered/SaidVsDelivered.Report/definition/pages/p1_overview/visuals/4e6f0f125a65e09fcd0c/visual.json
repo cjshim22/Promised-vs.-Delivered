@@ -3,7 +3,7 @@
   "name": "4e6f0f125a65e09fcd0c",
   "position": {
     "x": 12,
-    "y": 276,
+    "y": 230,
     "z": 19000,
     "height": 38,
     "width": 176,
@@ -96,7 +96,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Market reaction'"
+                  "Value": "'All companies'"
                 }
               }
             },
@@ -199,7 +199,7 @@
             "navigationSection": {
               "expr": {
                 "Literal": {
-                  "Value": "'p3_market_reaction'"
+                  "Value": "'p2_said_vs_delivered'"
                 }
               }
             }

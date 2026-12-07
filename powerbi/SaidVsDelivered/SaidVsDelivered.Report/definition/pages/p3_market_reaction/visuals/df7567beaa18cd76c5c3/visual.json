@@ -75,7 +75,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Share already in the open price (live, exploratory, no interval)'"
+                  "Value": "'Priced in at the open (exploratory)'"
                 }
               }
             }

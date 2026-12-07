@@ -96,7 +96,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Next release: what to watch'"
+                  "Value": "'Next release'"
                 }
               }
             },

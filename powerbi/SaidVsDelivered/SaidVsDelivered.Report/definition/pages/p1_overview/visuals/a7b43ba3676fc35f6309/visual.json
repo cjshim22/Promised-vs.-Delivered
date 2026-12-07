@@ -156,7 +156,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Main results: how much better (+) or worse (-) the stocks did than chip stocks overall (hover for the likely range)'"
+                  "Value": "'Main results: return vs. chip stocks (hover for likely range)'"
                 }
               }
             }
