@@ -1,0 +1,88 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "cd2869aacb4c8ed172c1",
+  "position": {
+    "x": 232,
+    "y": 680,
+    "z": 9000,
+    "height": 200,
+    "width": 408,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "multiRowCard",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "[Beat: total day 1]"
+                }
+              },
+              "queryRef": "_Measures.[Beat: total day 1]",
+              "nativeQueryRef": "[Beat: total day 1]"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "[Beat: tradeable day 1]"
+                }
+              },
+              "queryRef": "_Measures.[Beat: tradeable day 1]",
+              "nativeQueryRef": "[Beat: tradeable day 1]"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "[Beat: tradeable day 20]"
+                }
+              },
+              "queryRef": "_Measures.[Beat: tradeable day 20]",
+              "nativeQueryRef": "[Beat: tradeable day 20]"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Past releases that beat their guide'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

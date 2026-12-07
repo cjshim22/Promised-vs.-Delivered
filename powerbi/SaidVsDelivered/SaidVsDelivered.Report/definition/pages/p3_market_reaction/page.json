@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "p3_market_reaction",
+  "displayName": "5 Market reaction",
+  "displayOption": "FitToWidth",
+  "height": 1100,
+  "width": 1496
+}

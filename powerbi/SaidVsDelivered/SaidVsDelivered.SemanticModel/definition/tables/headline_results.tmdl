@@ -1,0 +1,101 @@
+table headline_results
+	lineageTag: 975da329-b1cf-ebc2-dc2e-4e9f905c5b3c
+
+	column question
+		dataType: string
+		lineageTag: aaa63c65-9f12-df1c-3a92-c47e365649e6
+		summarizeBy: none
+		sourceColumn: question
+
+		annotation SummarizationSetBy = User
+
+	column result
+		dataType: string
+		lineageTag: e528a9e4-e422-ff51-5093-b52f6500119b
+		summarizeBy: none
+		sourceColumn: result
+
+		annotation SummarizationSetBy = User
+
+	column estimate
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 037a1763-2ce9-39e3-becc-623c05b33417
+		summarizeBy: none
+		sourceColumn: estimate
+
+		annotation SummarizationSetBy = User
+
+	column ci95_lo
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 92c03e02-098a-9ef1-9588-af44328b6ae5
+		summarizeBy: none
+		sourceColumn: ci95_lo
+
+		annotation SummarizationSetBy = User
+
+	column ci95_hi
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 852e3ff4-fcd2-7f5e-ebc1-c11f590d5f19
+		summarizeBy: none
+		sourceColumn: ci95_hi
+
+		annotation SummarizationSetBy = User
+
+	column n
+		dataType: string
+		lineageTag: 3673946d-6bc6-022a-54d8-319c0c2bbf7c
+		summarizeBy: none
+		sourceColumn: n
+
+		annotation SummarizationSetBy = User
+
+	column interval_excludes_zero
+		dataType: boolean
+		lineageTag: 1b29cc88-b568-4b19-6054-00d02ac76b8c
+		summarizeBy: none
+		sourceColumn: interval_excludes_zero
+
+		annotation SummarizationSetBy = User
+
+	column display
+		dataType: string
+		lineageTag: e74aeaad-3649-fdfc-8896-c2a757c58d47
+		summarizeBy: none
+		sourceColumn: display
+
+		annotation SummarizationSetBy = User
+
+	column chart_label =
+			VAR r = headline_results[result]
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        CONTAINSSTRING ( r, "Share of" ), "P3 share priced in at open",
+			        CONTAINSSTRING ( r, "Open to day 20" ), "P3 drift, open to day 20",
+			        CONTAINSSTRING ( r, "tradeable day-1" ), "P2 guide up, tradeable day 1",
+			        CONTAINSSTRING ( r, "total day-1" ), "P2 guide up, total day 1",
+			        CONTAINSSTRING ( r, "Beat own" ), "P1 beat vs. met/missed, day 20",
+			        headline_results[question]
+			    )
+		dataType: string
+		lineageTag: fbecc12f-b970-59e1-1880-6aa321aab926
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition headline_results = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\headline_results.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"estimate", "ci95_lo", "ci95_hi", "interval_excludes_zero"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"question", type text}, {"result", type text}, {"estimate", type number}, {"ci95_lo", type number}, {"ci95_hi", type number}, {"n", type text}, {"interval_excludes_zero", type logical}, {"display", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

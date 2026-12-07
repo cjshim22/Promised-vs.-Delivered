@@ -1,0 +1,88 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "ba6d3c8ec533bd6f37e2",
+  "position": {
+    "x": 232,
+    "y": 896,
+    "z": 12000,
+    "height": 200,
+    "width": 408,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "multiRowCard",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "[Guide up: total day 1]"
+                }
+              },
+              "queryRef": "_Measures.[Guide up: total day 1]",
+              "nativeQueryRef": "[Guide up: total day 1]"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "[Guide up: tradeable day 1]"
+                }
+              },
+              "queryRef": "_Measures.[Guide up: tradeable day 1]",
+              "nativeQueryRef": "[Guide up: tradeable day 1]"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "[Guide up: tradeable day 20]"
+                }
+              },
+              "queryRef": "_Measures.[Guide up: tradeable day 20]",
+              "nativeQueryRef": "[Guide up: tradeable day 20]"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Past releases with next guide up'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

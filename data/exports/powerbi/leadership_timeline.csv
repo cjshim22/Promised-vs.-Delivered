@@ -1,0 +1,259 @@
+ticker,date,kind,event_id,release_id,detail,rev_outcome,tone,order_in_company
+ADI,2024-11-26,earnings release,,ADI_0000006281-24-000202,"FY2024 Q4: revenue vs prior guide n/a, tone cautious",,cautious,1
+ADI,2025-02-19,earnings release,,ADI_0000006281-25-000022,"FY2025 Q1: revenue vs prior guide met, tone confident",met,confident,2
+ADI,2025-05-22,earnings release,,ADI_0000006281-25-000124,"FY2025 Q2: revenue vs prior guide beat, tone confident",beat,confident,3
+ADI,2025-08-20,earnings release,,ADI_0000006281-25-000142,"FY2025 Q3: revenue vs prior guide beat, tone confident",beat,confident,4
+ADI,2025-11-25,earnings release,,ADI_0000006281-25-000151,"FY2025 Q4: revenue vs prior guide met, tone confident",met,confident,5
+ADI,2026-02-18,earnings release,,ADI_0000006281-26-000015,"FY2026 Q1: revenue vs prior guide met, tone confident",met,confident,6
+ADI,2026-05-20,earnings release,,ADI_0000006281-26-000050,"FY2026 Q2: revenue vs prior guide beat, tone confident",beat,confident,7
+ADI,2026-08-19,earnings release,,ADI_0000006281-26-000072,"FY2026 Q3: revenue vs prior guide beat, tone confident",beat,confident,8
+ADI,2026-11-24,earnings release,,ADI_0000006281-26-000087,"FY2026 Q4: revenue vs prior guide met, tone confident",met,confident,9
+AMAT,2024-11-14,earnings release,,AMAT_0000006951-24-000037,"FY2024 Q4: revenue vs prior guide n/a, tone confident",,confident,1
+AMAT,2025-02-13,earnings release,,AMAT_0000006951-25-000005,"FY2025 Q1: revenue vs prior guide met, tone neutral",met,neutral,2
+AMAT,2025-05-15,earnings release,,AMAT_0000006951-25-000017,"FY2025 Q2: revenue vs prior guide met, tone confident",met,confident,3
+AMAT,2025-08-14,earnings release,,AMAT_0000006951-25-000032,"FY2025 Q3: revenue vs prior guide met, tone cautious",met,cautious,4
+AMAT,2025-11-13,earnings release,,AMAT_0001628280-25-051998,"FY2025 Q4: revenue vs prior guide met, tone confident",met,confident,5
+AMAT,2026-02-12,earnings release,,AMAT_0001628280-26-007661,"FY2026 Q1: revenue vs prior guide met, tone confident",met,confident,6
+AMAT,2026-05-14,earnings release,,AMAT_0001628280-26-035071,"FY2026 Q2: revenue vs prior guide met, tone confident",met,confident,7
+AMAT,2026-08-13,earnings release,,AMAT_0001628280-26-056699,"FY2026 Q3: revenue vs prior guide met, tone confident",met,confident,8
+AMAT,2026-11-12,earnings release,,AMAT_0001628280-26-073360,"FY2026 Q4: revenue vs prior guide met, tone confident",met,confident,9
+AMD,2024-07-22,leadership (secondary),0000002488-24-000115,,"Victor Peng: PRESIDENT departure (permanent, not_applicable, planned)",,,1
+AMD,2024-10-29,earnings release,,AMD_0000002488-24-000161,"FY2024 Q3: revenue vs prior guide n/a, tone confident",,confident,2
+AMD,2025-02-04,earnings release,,AMD_0000002488-25-000009,"FY2024 Q4: revenue vs prior guide met, tone confident",met,confident,3
+AMD,2025-05-06,earnings release,,AMD_0000002488-25-000045,"FY2025 Q1: revenue vs prior guide beat, tone confident",beat,confident,4
+AMD,2025-08-05,earnings release,,AMD_0000002488-25-000106,"FY2025 Q2: revenue vs prior guide met, tone confident",met,confident,5
+AMD,2025-11-04,earnings release,,AMD_0000002488-25-000163,"FY2025 Q3: revenue vs prior guide beat, tone confident",beat,confident,6
+AMD,2026-02-03,earnings release,,AMD_0000002488-26-000014,"FY2025 Q4: revenue vs prior guide beat, tone confident",beat,confident,7
+AMD,2026-05-05,earnings release,,AMD_0000002488-26-000072,"FY2026 Q1: revenue vs prior guide beat, tone confident",beat,confident,8
+AMD,2026-08-04,earnings release,,AMD_0000002488-26-000121,"FY2026 Q2: revenue vs prior guide beat, tone confident",beat,confident,9
+AMD,2026-11-03,earnings release,,AMD_0000002488-26-000188,"FY2026 Q3: revenue vs prior guide beat, tone confident",beat,confident,10
+AMKR,2024-10-28,earnings release,,AMKR_0001047127-24-000200,"FY2024 Q3: revenue vs prior guide n/a, tone neutral",,neutral,1
+AMKR,2025-02-10,earnings release,,AMKR_0001047127-25-000005,"FY2024 Q4: revenue vs prior guide met, tone neutral",met,neutral,2
+AMKR,2025-04-28,earnings release,,AMKR_0001047127-25-000084,"FY2025 Q1: revenue vs prior guide met, tone cautious",met,cautious,3
+AMKR,2025-07-28,earnings release,,AMKR_0001047127-25-000164,"FY2025 Q2: revenue vs prior guide beat, tone confident",beat,confident,4
+AMKR,2025-10-27,earnings release,,AMKR_0001047127-25-000187,"FY2025 Q3: revenue vs prior guide beat, tone neutral",beat,neutral,5
+AMKR,2025-10-27,leadership (primary),0001047127-25-000187,,"Giel Rutten: CEO+PRESIDENT departure (permanent, not_applicable, planned); Kevin Engel: CEO+PRESIDENT role_change (permanent, internal, planned)",,,6
+AMKR,2026-02-09,earnings release,,AMKR_0001047127-26-000007,"FY2025 Q4: revenue vs prior guide beat, tone confident",beat,confident,7
+AMKR,2026-04-27,earnings release,,AMKR_0001047127-26-000017,"FY2026 Q1: revenue vs prior guide met, tone confident",met,confident,8
+AMKR,2026-07-27,earnings release,,AMKR_0001047127-26-000043,"FY2026 Q2: revenue vs prior guide beat, tone confident",beat,confident,9
+AMKR,2026-10-26,earnings release,,AMKR_0001047127-26-000049,"FY2026 Q3: revenue vs prior guide met, tone confident",met,confident,10
+AVGO,2024-09-05,earnings release,,AVGO_0001730168-24-000095,"FY2024 Q3: revenue vs prior guide n/a, tone confident",,confident,1
+AVGO,2024-12-12,earnings release,,AVGO_0001730168-24-000125,"FY2024 Q4: revenue vs prior guide met, tone confident",met,confident,2
+AVGO,2025-03-06,earnings release,,AVGO_0001730168-25-000009,"FY2025 Q1: revenue vs prior guide beat, tone confident",beat,confident,3
+AVGO,2025-06-05,earnings release,,AVGO_0001730168-25-000061,"FY2025 Q2: revenue vs prior guide beat, tone confident",beat,confident,4
+AVGO,2025-09-04,earnings release,,AVGO_0001730168-25-000094,"FY2025 Q3: revenue vs prior guide beat, tone confident",beat,confident,5
+AVGO,2025-12-11,earnings release,,AVGO_0001730168-25-000116,"FY2025 Q4: revenue vs prior guide beat, tone confident",beat,confident,6
+AVGO,2026-03-04,earnings release,,AVGO_0001730168-26-000011,"FY2026 Q1: revenue vs prior guide beat, tone confident",beat,confident,7
+AVGO,2026-04-02,leadership (primary),0001193125-26-140574,,"Kirsten M. Spears: CFO departure (permanent, not_applicable, planned); Amie Thuener: CFO appointment (permanent, external, planned)",,,8
+AVGO,2026-06-03,earnings release,,AVGO_0001730168-26-000051,"FY2026 Q2: revenue vs prior guide beat, tone confident",beat,confident,9
+AVGO,2026-09-02,earnings release,,AVGO_0001730168-26-000076,"FY2026 Q3: revenue vs prior guide beat, tone confident",beat,confident,10
+CRUS,2024-11-04,earnings release,,CRUS_0000772406-24-000066,"FY2025 Q2: revenue vs prior guide n/a, tone confident",,confident,1
+CRUS,2025-02-04,earnings release,,CRUS_0000772406-25-000006,"FY2025 Q3: revenue vs prior guide beat, tone neutral",beat,neutral,2
+CRUS,2025-02-04,leadership (primary),0000772406-25-000006,,"Jeff Woolard: CFO appointment (permanent, external, planned); Ulf Habermann: CFO departure (interim, not_applicable, planned)",,,3
+CRUS,2025-05-06,earnings release,,CRUS_0000772406-25-000010,"FY2025 Q4: revenue vs prior guide beat, tone neutral",beat,neutral,4
+CRUS,2025-08-05,earnings release,,CRUS_0000772406-25-000033,"FY2026 Q1: revenue vs prior guide beat, tone confident",beat,confident,5
+CRUS,2025-11-04,earnings release,,CRUS_0000772406-25-000040,"FY2026 Q2: revenue vs prior guide met, tone neutral",met,neutral,6
+CRUS,2026-02-03,earnings release,,CRUS_0000772406-26-000004,"FY2026 Q3: revenue vs prior guide beat, tone neutral",beat,neutral,7
+CRUS,2026-05-06,earnings release,,CRUS_0000772406-26-000012,"FY2026 Q4: revenue vs prior guide met, tone confident",met,confident,8
+CRUS,2026-08-05,earnings release,,CRUS_0000772406-26-000036,"FY2027 Q1: revenue vs prior guide met, tone confident",met,confident,9
+CRUS,2026-11-04,earnings release,,CRUS_0000772406-26-000053,"FY2027 Q2: revenue vs prior guide met, tone neutral",met,neutral,10
+DIOD,2024-11-07,earnings release,,DIOD_0000950170-24-123494,"FY2024 Q3: revenue vs prior guide n/a, tone neutral",,neutral,1
+DIOD,2025-02-11,earnings release,,DIOD_0000950170-25-018068,"FY2024 Q4: revenue vs prior guide met, tone confident",met,confident,2
+DIOD,2025-05-08,earnings release,,DIOD_0000950170-25-067151,"FY2025 Q1: revenue vs prior guide met, tone confident",met,confident,3
+DIOD,2025-05-14,leadership (primary),0000950170-25-070946,,"Gary Yu: CEO+PRESIDENT role_change (permanent, internal, planned); Dr. Keh-Shew Lu: CEO departure (permanent, not_applicable, planned)",,,4
+DIOD,2025-08-07,earnings release,,DIOD_0000950170-25-105227,"FY2025 Q2: revenue vs prior guide beat, tone confident",beat,confident,5
+DIOD,2025-11-06,earnings release,,DIOD_0001193125-25-270059,"FY2025 Q3: revenue vs prior guide met, tone confident",met,confident,6
+DIOD,2026-02-10,earnings release,,DIOD_0001193125-26-044898,"FY2025 Q4: revenue vs prior guide beat, tone confident",beat,confident,7
+DIOD,2026-05-07,earnings release,,DIOD_0001193125-26-212347,"FY2026 Q1: revenue vs prior guide met, tone confident",met,confident,8
+DIOD,2026-08-05,earnings release,,DIOD_0001193125-26-335408,"FY2026 Q2: revenue vs prior guide met, tone confident",met,confident,9
+DIOD,2026-11-05,earnings release,,DIOD_0001193125-26-450100,"FY2026 Q3: revenue vs prior guide beat, tone confident",beat,confident,10
+ENTG,2024-11-04,earnings release,,ENTG_0001101302-24-000071,"FY2024 Q3: revenue vs prior guide n/a, tone neutral",,neutral,1
+ENTG,2025-02-06,earnings release,,ENTG_0001101302-25-000010,"FY2024 Q4: revenue vs prior guide beat, tone neutral",beat,neutral,2
+ENTG,2025-05-07,earnings release,,ENTG_0001101302-25-000056,"FY2025 Q1: revenue vs prior guide missed, tone neutral",missed,neutral,3
+ENTG,2025-05-12,leadership (primary),0001140361-25-018384,,"Bertrand Loy: CEO+PRESIDENT departure (permanent, not_applicable, planned); David Reeder: CEO+PRESIDENT appointment (permanent, internal, planned)",,,4
+ENTG,2025-07-30,earnings release,,ENTG_0001101302-25-000075,"FY2025 Q2: revenue vs prior guide beat, tone neutral",beat,neutral,5
+ENTG,2025-10-30,earnings release,,ENTG_0001101302-25-000099,"FY2025 Q3: revenue vs prior guide met, tone confident",met,confident,6
+ENTG,2026-01-20,leadership (primary),0001140361-26-001577,,"Linda LaGorga: CFO departure (permanent, not_applicable, planned); Michael Sauer: CFO appointment (interim, internal, planned)",,,7
+ENTG,2026-02-10,earnings release,,ENTG_0001101302-26-000009,"FY2025 Q4: revenue vs prior guide met, tone confident",met,confident,8
+ENTG,2026-04-30,earnings release,,ENTG_0001101302-26-000099,"FY2026 Q1: revenue vs prior guide met, tone confident",met,confident,9
+ENTG,2026-04-30,leadership (primary),0001140361-26-018008,,"Sukhi Nagesh: CFO appointment (permanent, external, planned); Michael Sauer: CFO departure (interim, not_applicable, planned)",,,10
+ENTG,2026-08-04,earnings release,,ENTG_0001101302-26-000146,"FY2026 Q2: revenue vs prior guide beat, tone confident",beat,confident,11
+ENTG,2026-10-29,earnings release,,ENTG_0001101302-26-000159,"FY2026 Q3: revenue vs prior guide beat, tone confident",beat,confident,12
+INTC,2024-10-31,earnings release,,INTC_0000050863-24-000147,"FY2024 Q3: revenue vs prior guide n/a, tone neutral",,neutral,1
+INTC,2024-12-03,leadership (primary),0000050863-24-000173,,"Patrick Gelsinger: CEO departure (permanent, not_applicable, sudden); Michelle Johnston Holthaus: CEO appointment (interim, internal, sudden); David Zinsner: CEO appointment (interim, internal, sudden)",,,2
+INTC,2025-01-30,earnings release,,INTC_0000050863-25-000004,"FY2024 Q4: revenue vs prior guide met, tone cautious",met,cautious,3
+INTC,2025-03-14,leadership (primary),0000050863-25-000036,,"Lip-Bu Tan: CEO appointment (permanent, external, planned); Michelle Johnston Holthaus: CEO departure (interim, not_applicable, planned); David Zinsner: CEO departure (interim, not_applicable, planned)",,,4
+INTC,2025-04-24,earnings release,,INTC_0000050863-25-000070,"FY2025 Q1: revenue vs prior guide met, tone cautious",met,cautious,5
+INTC,2025-07-24,earnings release,,INTC_0000050863-25-000107,"FY2025 Q2: revenue vs prior guide beat, tone neutral",beat,neutral,6
+INTC,2025-10-23,earnings release,,INTC_0000050863-25-000169,"FY2025 Q3: revenue vs prior guide beat, tone confident",beat,confident,7
+INTC,2026-01-22,earnings release,,INTC_0000050863-26-000009,"FY2025 Q4: revenue vs prior guide met, tone cautious",met,cautious,8
+INTC,2026-04-23,earnings release,,INTC_0000050863-26-000077,"FY2026 Q1: revenue vs prior guide beat, tone confident",beat,confident,9
+INTC,2026-07-23,earnings release,,INTC_0000050863-26-000155,"FY2026 Q2: revenue vs prior guide beat, tone confident",beat,confident,10
+INTC,2026-10-29,earnings release,,INTC_0000050863-26-000188,"FY2026 Q3: revenue vs prior guide met, tone neutral",met,neutral,11
+KLAC,2024-10-30,earnings release,,KLAC_0000319201-24-000024,"FY2025 Q1: revenue vs prior guide n/a, tone confident",,confident,1
+KLAC,2025-01-30,earnings release,,KLAC_0000319201-25-000004,"FY2025 Q2: revenue vs prior guide met, tone confident",met,confident,2
+KLAC,2025-04-30,earnings release,,KLAC_0000319201-25-000009,"FY2025 Q3: revenue vs prior guide met, tone confident",met,confident,3
+KLAC,2025-07-31,earnings release,,KLAC_0000319201-25-000020,"FY2025 Q4: revenue vs prior guide met, tone confident",met,confident,4
+KLAC,2025-10-29,earnings release,,KLAC_0000319201-25-000031,"FY2026 Q1: revenue vs prior guide met, tone confident",met,confident,5
+KLAC,2026-01-29,earnings release,,KLAC_0000319201-26-000006,"FY2026 Q2: revenue vs prior guide met, tone confident",met,confident,6
+KLAC,2026-04-29,earnings release,,KLAC_0000319201-26-000014,"FY2026 Q3: revenue vs prior guide met, tone confident",met,confident,7
+KLAC,2026-07-28,earnings release,,KLAC_0000319201-26-000024,"FY2026 Q4: revenue vs prior guide met, tone confident",met,confident,8
+KLAC,2026-10-28,earnings release,,KLAC_0000319201-26-000032,"FY2027 Q1: revenue vs prior guide met, tone confident",met,confident,9
+LRCX,2024-10-23,earnings release,,LRCX_0000707549-24-000125,"FY2025 Q1: revenue vs prior guide n/a, tone confident",,confident,1
+LRCX,2025-01-29,earnings release,,LRCX_0000707549-25-000009,"FY2025 Q2: revenue vs prior guide met, tone confident",met,confident,2
+LRCX,2025-04-23,earnings release,,LRCX_0000707549-25-000051,"FY2025 Q3: revenue vs prior guide met, tone confident",met,confident,3
+LRCX,2025-07-30,earnings release,,LRCX_0000707549-25-000068,"FY2025 Q4: revenue vs prior guide met, tone confident",met,confident,4
+LRCX,2025-10-22,earnings release,,LRCX_0000707549-25-000082,"FY2026 Q1: revenue vs prior guide met, tone confident",met,confident,5
+LRCX,2026-01-28,earnings release,,LRCX_0000707549-26-000006,"FY2026 Q2: revenue vs prior guide met, tone confident",met,confident,6
+LRCX,2026-02-03,leadership (secondary),0000707549-26-000012,,"Patrick J. Lord, Ph.D.: COO departure (permanent, not_applicable, planned); Seshasayee (Sesha) Varadarajan: COO appointment (permanent, internal, planned)",,,7
+LRCX,2026-04-22,earnings release,,LRCX_0000707549-26-000020,"FY2026 Q3: revenue vs prior guide met, tone confident",met,confident,8
+LRCX,2026-07-29,earnings release,,LRCX_0000707549-26-000033,"FY2026 Q4: revenue vs prior guide met, tone confident",met,confident,9
+LRCX,2026-10-21,earnings release,,LRCX_0000707549-26-000052,"FY2027 Q1: revenue vs prior guide met, tone confident",met,confident,10
+LSCC,2024-09-16,leadership (primary),0001437749-24-029278,,"Ford Tamer: CEO+PRESIDENT appointment (permanent, external, planned); Esam Elashmawi: CEO departure (interim, not_applicable, planned)",,,1
+LSCC,2024-10-11,leadership (primary),0001437749-24-031116,,"Sherri Luther: CFO departure (permanent, not_applicable, sudden); Tonya Stevens: CFO appointment (interim, internal, sudden)",,,2
+LSCC,2024-11-04,earnings release,,LSCC_0001437749-24-033132,"FY2024 Q3: revenue vs prior guide n/a, tone cautious",,cautious,3
+LSCC,2025-02-10,earnings release,,LSCC_0001437749-25-003302,"FY2024 Q4: revenue vs prior guide met, tone confident",met,confident,4
+LSCC,2025-02-10,leadership (primary),0001437749-25-003302,,"Lorenzo A. Flores: CFO appointment (permanent, external, sudden); Tonya Stevens: CFO departure (interim, not_applicable, planned)",,,5
+LSCC,2025-05-05,earnings release,,LSCC_0001437749-25-014533,"FY2025 Q1: revenue vs prior guide met, tone neutral",met,neutral,6
+LSCC,2025-08-04,earnings release,,LSCC_0001437749-25-024604,"FY2025 Q2: revenue vs prior guide met, tone confident",met,confident,7
+LSCC,2025-11-03,earnings release,,LSCC_0001437749-25-032839,"FY2025 Q3: revenue vs prior guide met, tone confident",met,confident,8
+LSCC,2026-02-10,earnings release,,LSCC_0001437749-26-003634,"FY2025 Q4: revenue vs prior guide met, tone confident",met,confident,9
+LSCC,2026-05-04,earnings release,,LSCC_0001437749-26-014654,"FY2026 Q1: revenue vs prior guide met, tone confident",met,confident,10
+LSCC,2026-08-04,earnings release,,LSCC_0001437749-26-025650,"FY2026 Q2: revenue vs prior guide beat, tone confident",beat,confident,11
+LSCC,2026-11-02,earnings release,,LSCC_0001437749-26-034452,"FY2026 Q3: revenue vs prior guide beat, tone confident",beat,confident,12
+MCHP,2024-11-05,earnings release,,MCHP_0000827054-24-000205,"FY2025 Q2: revenue vs prior guide n/a, tone cautious",,cautious,1
+MCHP,2024-11-20,leadership (primary),0000827054-24-000221,,"Ganesh Moorthy: CEO+PRESIDENT departure (permanent, not_applicable, sudden); Steve Sanghi: CEO+PRESIDENT appointment (interim, internal, sudden)",,,2
+MCHP,2025-02-06,earnings release,,MCHP_0000827054-25-000018,"FY2025 Q3: revenue vs prior guide met, tone cautious",met,cautious,3
+MCHP,2025-05-08,earnings release,,MCHP_0000827054-25-000061,"FY2025 Q4: revenue vs prior guide met, tone confident",met,confident,4
+MCHP,2025-08-07,earnings release,,MCHP_0000827054-25-000132,"FY2026 Q1: revenue vs prior guide beat, tone confident",beat,confident,5
+MCHP,2025-11-06,earnings release,,MCHP_0000827054-25-000182,"FY2026 Q2: revenue vs prior guide met, tone confident",met,confident,6
+MCHP,2026-02-05,earnings release,,MCHP_0000827054-26-000008,"FY2026 Q3: revenue vs prior guide beat, tone confident",beat,confident,7
+MCHP,2026-05-07,earnings release,,MCHP_0000827054-26-000012,"FY2026 Q4: revenue vs prior guide beat, tone confident",beat,confident,8
+MCHP,2026-07-24,leadership (secondary),0000827054-26-000031,,"Richard J. Simoncic: COO departure (permanent, not_applicable, planned)",,,9
+MCHP,2026-08-06,earnings release,,MCHP_0000827054-26-000037,"FY2027 Q1: revenue vs prior guide beat, tone confident",beat,confident,10
+MCHP,2026-11-05,earnings release,,MCHP_0000827054-26-000061,"FY2027 Q2: revenue vs prior guide beat, tone confident",beat,confident,11
+MPWR,2024-10-30,earnings release,,MPWR_0001437749-24-032609,"FY2024 Q3: revenue vs prior guide n/a, tone neutral",,neutral,1
+MPWR,2025-02-06,earnings release,,MPWR_0001437749-25-003024,"FY2024 Q4: revenue vs prior guide beat, tone neutral",beat,neutral,2
+MPWR,2025-05-01,earnings release,,MPWR_0001437749-25-014082,"FY2025 Q1: revenue vs prior guide beat, tone neutral",beat,neutral,3
+MPWR,2025-07-31,earnings release,,MPWR_0001437749-25-024185,"FY2025 Q2: revenue vs prior guide beat, tone confident",beat,confident,4
+MPWR,2025-10-30,earnings release,,MPWR_0001437749-25-032411,"FY2025 Q3: revenue vs prior guide beat, tone neutral",beat,neutral,5
+MPWR,2026-02-05,earnings release,,MPWR_0001437749-26-003191,"FY2025 Q4: revenue vs prior guide beat, tone confident",beat,confident,6
+MPWR,2026-02-05,leadership (primary),0001437749-26-003191,,"Bernie Blegen: CFO departure (permanent, not_applicable, planned); Rob Dean: CFO appointment (interim, internal, unclear)",,,7
+MPWR,2026-04-30,earnings release,,MPWR_0001437749-26-014182,"FY2026 Q1: revenue vs prior guide beat, tone confident",beat,confident,8
+MPWR,2026-07-30,earnings release,,MPWR_0001628280-26-051029,"FY2026 Q2: revenue vs prior guide beat, tone confident",beat,confident,9
+MPWR,2026-10-29,earnings release,,MPWR_0001628280-26-068202,"FY2026 Q3: revenue vs prior guide beat, tone confident",beat,confident,10
+MPWR,2026-10-29,leadership (primary),0001628280-26-068202,,"Tony Balow: CFO appointment (permanent, internal, sudden); Robert Dean: CFO departure (interim, not_applicable, unclear)",,,11
+MRVL,2024-12-03,earnings release,,MRVL_0001835632-24-000197,"FY2025 Q3: revenue vs prior guide n/a, tone confident",,confident,1
+MRVL,2025-03-05,earnings release,,MRVL_0001835632-25-000051,"FY2025 Q4: revenue vs prior guide met, tone confident",met,confident,2
+MRVL,2025-04-14,leadership (secondary),0001193125-25-079772,,"Raghib Hussain: PRESIDENT departure (permanent, not_applicable, planned)",,,3
+MRVL,2025-05-29,earnings release,,MRVL_0001835632-25-000115,"FY2026 Q1: revenue vs prior guide met, tone confident",met,confident,4
+MRVL,2025-07-17,leadership (secondary),0001193125-25-160597,,"Chris Koopmans: COO+PRESIDENT role_change (permanent, internal, sudden)",,,5
+MRVL,2025-08-28,earnings release,,MRVL_0001835632-25-000187,"FY2026 Q2: revenue vs prior guide met, tone confident",met,confident,6
+MRVL,2025-12-02,earnings release,,MRVL_0001835632-25-000193,"FY2026 Q3: revenue vs prior guide met, tone confident",met,confident,7
+MRVL,2026-03-05,earnings release,,MRVL_0001835632-26-000006,"FY2026 Q4: revenue vs prior guide met, tone confident",met,confident,8
+MRVL,2026-05-27,earnings release,,MRVL_0001835632-26-000014,"FY2027 Q1: revenue vs prior guide met, tone confident",met,confident,9
+MRVL,2026-06-11,leadership (primary),0001193125-26-267688,,"Willem Meintjes: CFO departure (permanent, not_applicable, sudden); Daniel Durn: CFO appointment (permanent, internal, sudden)",,,10
+MRVL,2026-08-27,earnings release,,MRVL_0001835632-26-000022,"FY2027 Q2: revenue vs prior guide met, tone confident",met,confident,11
+MU,2024-09-25,earnings release,,MU_0000723125-24-000023,"FY2024 Q4: revenue vs prior guide n/a, tone confident",,confident,1
+MU,2024-12-18,earnings release,,MU_0000723125-24-000046,"FY2025 Q1: revenue vs prior guide met, tone confident",met,confident,2
+MU,2025-03-20,earnings release,,MU_0000723125-25-000006,"FY2025 Q2: revenue vs prior guide met, tone confident",met,confident,3
+MU,2025-06-25,earnings release,,MU_0000723125-25-000019,"FY2025 Q3: revenue vs prior guide beat, tone confident",beat,confident,4
+MU,2025-09-23,earnings release,,MU_0000723125-25-000024,"FY2025 Q4: revenue vs prior guide beat, tone confident",beat,confident,5
+MU,2025-12-17,earnings release,,MU_0000723125-25-000044,"FY2026 Q1: revenue vs prior guide beat, tone confident",beat,confident,6
+MU,2026-03-18,earnings release,,MU_0000723125-26-000004,"FY2026 Q2: revenue vs prior guide beat, tone confident",beat,confident,7
+MU,2026-06-24,earnings release,,MU_0000723125-26-000013,"FY2026 Q3: revenue vs prior guide beat, tone confident",beat,confident,8
+MU,2026-08-26,leadership (secondary),0001104659-26-101067,,"Manish Bhatia: COO+PRESIDENT appointment (permanent, internal, sudden); Scott DeBoer: PRESIDENT appointment (permanent, internal, sudden)",,,9
+MU,2026-09-30,earnings release,,MU_0000723125-26-000018,"FY2026 Q4: revenue vs prior guide beat, tone confident",beat,confident,10
+NVDA,2024-11-20,earnings release,,NVDA_0001045810-24-000315,"FY2025 Q3: revenue vs prior guide n/a, tone confident",,confident,1
+NVDA,2025-02-26,earnings release,,NVDA_0001045810-25-000021,"FY2025 Q4: revenue vs prior guide beat, tone confident",beat,confident,2
+NVDA,2025-05-28,earnings release,,NVDA_0001045810-25-000115,"FY2026 Q1: revenue vs prior guide beat, tone confident",beat,confident,3
+NVDA,2025-08-27,earnings release,,NVDA_0001045810-25-000207,"FY2026 Q2: revenue vs prior guide beat, tone confident",beat,confident,4
+NVDA,2025-11-19,earnings release,,NVDA_0001045810-25-000228,"FY2026 Q3: revenue vs prior guide beat, tone confident",beat,confident,5
+NVDA,2026-02-25,earnings release,,NVDA_0001045810-26-000019,"FY2026 Q4: revenue vs prior guide beat, tone confident",beat,confident,6
+NVDA,2026-05-20,earnings release,,NVDA_0001045810-26-000051,"FY2027 Q1: revenue vs prior guide beat, tone confident",beat,confident,7
+NVDA,2026-08-26,earnings release,,NVDA_0001045810-26-000073,"FY2027 Q2: revenue vs prior guide beat, tone confident",beat,confident,8
+NVDA,2026-11-12,leadership (primary),0001045810-26-000082,,"Jen-Hsun Huang: CEO+PRESIDENT departure (permanent, not_applicable, sudden); Colette M. Kress: CEO appointment (interim, internal, sudden)",,,9
+NVDA,2026-11-17,earnings release,,NVDA_0001045810-26-000088,"FY2027 Q3: revenue vs prior guide beat, tone confident",beat,confident,10
+NVDA,2026-11-23,leadership (primary),0001045810-26-000090,,"Jen-Hsun Huang: CEO+PRESIDENT appointment (permanent, internal, sudden); Colette Kress: CEO departure (interim, not_applicable, sudden)",,,11
+NXPI,2024-11-05,earnings release,,NXPI_0001413447-24-000087,"FY2024 Q3: revenue vs prior guide n/a, tone cautious",,cautious,1
+NXPI,2025-02-04,earnings release,,NXPI_0001413447-25-000009,"FY2024 Q4: revenue vs prior guide met, tone cautious",met,cautious,2
+NXPI,2025-04-28,earnings release,,NXPI_0001413447-25-000027,"FY2025 Q1: revenue vs prior guide met, tone cautious",met,cautious,3
+NXPI,2025-04-28,leadership (primary),0001413447-25-000027,,"Kurt Sievers: CEO+PRESIDENT departure (permanent, not_applicable, planned); Rafael Sotomayor: CEO+PRESIDENT appointment (permanent, internal, planned)",,,4
+NXPI,2025-07-22,earnings release,,NXPI_0001413447-25-000103,"FY2025 Q2: revenue vs prior guide met, tone confident",met,confident,5
+NXPI,2025-10-28,earnings release,,NXPI_0001413447-25-000118,"FY2025 Q3: revenue vs prior guide met, tone confident",met,confident,6
+NXPI,2026-02-03,earnings release,,NXPI_0001413447-26-000003,"FY2025 Q4: revenue vs prior guide met, tone confident",met,confident,7
+NXPI,2026-04-28,earnings release,,NXPI_0001413447-26-000032,"FY2026 Q1: revenue vs prior guide met, tone confident",met,confident,8
+NXPI,2026-07-28,earnings release,,NXPI_0001413447-26-000044,"FY2026 Q2: revenue vs prior guide met, tone confident",met,confident,9
+NXPI,2026-10-27,earnings release,,NXPI_0001413447-26-000057,"FY2026 Q3: revenue vs prior guide met, tone confident",met,confident,10
+ON,2024-10-28,earnings release,,ON_0001193125-24-244677,"FY2024 Q3: revenue vs prior guide n/a, tone neutral",,neutral,1
+ON,2025-02-10,earnings release,,ON_0001193125-25-023201,"FY2024 Q4: revenue vs prior guide met, tone cautious",met,cautious,2
+ON,2025-05-05,earnings release,,ON_0001140361-25-017228,"FY2025 Q1: revenue vs prior guide met, tone neutral",met,neutral,3
+ON,2025-08-04,earnings release,,ON_0001140361-25-028492,"FY2025 Q2: revenue vs prior guide met, tone neutral",met,neutral,4
+ON,2025-11-03,earnings release,,ON_0001140361-25-040094,"FY2025 Q3: revenue vs prior guide met, tone neutral",met,neutral,5
+ON,2026-02-09,earnings release,,ON_0001140361-26-004405,"FY2025 Q4: revenue vs prior guide met, tone neutral",met,neutral,6
+ON,2026-05-04,earnings release,,ON_0001140361-26-018868,"FY2026 Q1: revenue vs prior guide met, tone confident",met,confident,7
+ON,2026-08-03,earnings release,,ON_0001140361-26-030989,"FY2026 Q2: revenue vs prior guide met, tone confident",met,confident,8
+ON,2026-11-02,earnings release,,ON_0001140361-26-041580,"FY2026 Q3: revenue vs prior guide met, tone confident",met,confident,9
+QCOM,2024-11-06,earnings release,,QCOM_0000804328-24-000074,"FY2024 Q4: revenue vs prior guide n/a, tone confident",,confident,1
+QCOM,2025-02-05,earnings release,,QCOM_0000804328-25-000010,"FY2025 Q1: revenue vs prior guide beat, tone confident",beat,confident,2
+QCOM,2025-04-30,earnings release,,QCOM_0000804328-25-000029,"FY2025 Q2: revenue vs prior guide met, tone neutral",met,neutral,3
+QCOM,2025-07-30,earnings release,,QCOM_0000804328-25-000044,"FY2025 Q3: revenue vs prior guide met, tone confident",met,confident,4
+QCOM,2025-11-05,earnings release,,QCOM_0000804328-25-000084,"FY2025 Q4: revenue vs prior guide beat, tone confident",beat,confident,5
+QCOM,2026-02-04,earnings release,,QCOM_0000804328-26-000016,"FY2026 Q1: revenue vs prior guide met, tone cautious",met,cautious,6
+QCOM,2026-04-29,earnings release,,QCOM_0000804328-26-000060,"FY2026 Q2: revenue vs prior guide met, tone cautious",met,cautious,7
+QCOM,2026-07-29,earnings release,,QCOM_0000804328-26-000085,"FY2026 Q3: revenue vs prior guide met, tone neutral",met,neutral,8
+QCOM,2026-11-04,earnings release,,QCOM_0000804328-26-000127,"FY2026 Q4: revenue vs prior guide met, tone confident",met,confident,9
+RMBS,2024-10-28,earnings release,,RMBS_0000917273-24-000104,"FY2024 Q3: revenue vs prior guide n/a, tone confident",,confident,1
+RMBS,2025-02-03,earnings release,,RMBS_0000917273-25-000003,"FY2024 Q4: revenue vs prior guide n/a, tone confident",,confident,2
+RMBS,2025-04-28,earnings release,,RMBS_0000917273-25-000072,"FY2025 Q1: revenue vs prior guide n/a, tone confident",,confident,3
+RMBS,2025-07-28,earnings release,,RMBS_0000950170-25-099166,"FY2025 Q2: revenue vs prior guide n/a, tone confident",,confident,4
+RMBS,2025-10-27,earnings release,,RMBS_0001193125-25-251595,"FY2025 Q3: revenue vs prior guide n/a, tone confident",,confident,5
+RMBS,2026-02-02,earnings release,,RMBS_0001193125-26-033624,"FY2025 Q4: revenue vs prior guide n/a, tone confident",,confident,6
+RMBS,2026-02-10,leadership (primary),0001193125-26-044677,,"Desmond Lynch: CFO departure (permanent, not_applicable, sudden); John Allen: CFO appointment (interim, internal, sudden)",,,7
+RMBS,2026-04-27,earnings release,,RMBS_0001193125-26-182076,"FY2026 Q1: revenue vs prior guide n/a, tone confident",,confident,8
+RMBS,2026-04-29,leadership (primary),0001193125-26-192210,,"Sumeet Gagneja: CFO appointment (permanent, external, sudden); John Allen: CFO departure (interim, not_applicable, planned)",,,9
+RMBS,2026-07-27,earnings release,,RMBS_0001193125-26-318063,"FY2026 Q2: revenue vs prior guide n/a, tone confident",,confident,10
+RMBS,2026-10-26,earnings release,,RMBS_0001193125-26-431918,"FY2026 Q3: revenue vs prior guide beat, tone confident",beat,confident,11
+SLAB,2024-11-04,earnings release,,SLAB_0001628280-24-045001,"FY2024 Q3: revenue vs prior guide n/a, tone cautious",,cautious,1
+SLAB,2025-02-04,earnings release,,SLAB_0001038074-25-000002,"FY2024 Q4: revenue vs prior guide met, tone confident",met,confident,2
+SLAB,2025-05-13,earnings release,,SLAB_0001038074-25-000007,"FY2025 Q1: revenue vs prior guide met, tone confident",met,confident,3
+SLAB,2025-08-05,earnings release,,SLAB_0001038074-25-000012,"FY2025 Q2: revenue vs prior guide met, tone confident",met,confident,4
+SLAB,2025-11-04,earnings release,,SLAB_0001038074-25-000021,"FY2025 Q3: revenue vs prior guide met, tone confident",met,confident,5
+SLAB,2026-02-04,earnings release,,SLAB_0001038074-26-000002,"FY2025 Q4: revenue vs prior guide met, tone confident",met,confident,6
+SLAB,2026-05-05,earnings release,,SLAB_0001038074-26-000018,"FY2026 Q1: revenue vs prior guide n/a, tone confident",,confident,7
+SLAB,2026-08-11,earnings release,,SLAB_0001038074-26-000027,"FY2026 Q2: revenue vs prior guide n/a, tone confident",,confident,8
+SLAB,2026-11-10,earnings release,,SLAB_0001038074-26-000033,"FY2026 Q3: revenue vs prior guide n/a, tone confident",,confident,9
+SWKS,2024-11-12,earnings release,,SWKS_0000004127-24-000100,"FY2024 Q4: revenue vs prior guide n/a, tone neutral",,neutral,1
+SWKS,2025-02-05,earnings release,,SWKS_0000004127-25-000009,"FY2025 Q1: revenue vs prior guide met, tone neutral",met,neutral,2
+SWKS,2025-02-06,leadership (primary),0000004127-25-000012,,"Philip G. Brace: CEO+PRESIDENT appointment (permanent, external, planned); Liam K. Griffin: CEO+PRESIDENT departure (permanent, not_applicable, planned)",,,3
+SWKS,2025-05-07,earnings release,,SWKS_0000004127-25-000038,"FY2025 Q2: revenue vs prior guide met, tone neutral",met,neutral,4
+SWKS,2025-05-07,leadership (primary),0000004127-25-000039,,"Mark P. Dentinger: CFO appointment (permanent, external, planned); Kris Sennesael: CFO departure (permanent, not_applicable, sudden); Philip G. Brace: CFO appointment (interim, internal, sudden)",,,5
+SWKS,2025-05-29,leadership (primary),0000004127-25-000064,,"Robert A. Schriesheim: CFO appointment (interim, internal, sudden)",,,6
+SWKS,2025-08-05,earnings release,,SWKS_0000004127-25-000072,"FY2025 Q3: revenue vs prior guide beat, tone confident",beat,confident,7
+SWKS,2025-08-25,leadership (primary),0000004127-25-000077,,"Philip Carter: CFO appointment (permanent, external, planned); Robert A. Schriesheim: CFO departure (interim, not_applicable, planned)",,,8
+SWKS,2025-11-04,earnings release,,SWKS_0000004127-25-000082,"FY2025 Q4: revenue vs prior guide beat, tone neutral",beat,neutral,9
+SWKS,2026-02-03,earnings release,,SWKS_0000004127-26-000005,"FY2026 Q1: revenue vs prior guide beat, tone neutral",beat,neutral,10
+SWKS,2026-05-05,earnings release,,SWKS_0000004127-26-000014,"FY2026 Q2: revenue vs prior guide beat, tone confident",beat,confident,11
+SWKS,2026-07-28,earnings release,,SWKS_0000004127-26-000047,"FY2026 Q3: revenue vs prior guide met, tone confident",met,confident,12
+SWKS,2026-11-03,earnings release,,SWKS_0000004127-26-000052,"FY2026 Q4: revenue vs prior guide met, tone neutral",met,neutral,13
+TER,2024-10-24,earnings release,,TER_0000950170-24-116845,"FY2024 Q3: revenue vs prior guide n/a, tone confident",,confident,1
+TER,2025-01-30,earnings release,,TER_0000950170-25-010781,"FY2024 Q4: revenue vs prior guide met, tone confident",met,confident,2
+TER,2025-04-29,earnings release,,TER_0000950170-25-059568,"FY2025 Q1: revenue vs prior guide met, tone cautious",met,cautious,3
+TER,2025-07-30,earnings release,,TER_0000950170-25-099876,"FY2025 Q2: revenue vs prior guide met, tone confident",met,confident,4
+TER,2025-09-02,leadership (secondary),0001193125-25-194047,,"Ujjwal Kumar: PRESIDENT departure (permanent, not_applicable, sudden)",,,5
+TER,2025-10-28,leadership (primary),0001193125-25-253857,,"Michelle Turner: CFO appointment (permanent, external, sudden); Sanjay Mehta: CFO departure (permanent, not_applicable, sudden)",,,6
+TER,2025-10-29,earnings release,,TER_0001193125-25-254602,"FY2025 Q3: revenue vs prior guide met, tone confident",met,confident,7
+TER,2026-02-03,earnings release,,TER_0001193125-26-034348,"FY2025 Q4: revenue vs prior guide beat, tone confident",beat,confident,8
+TER,2026-04-29,earnings release,,TER_0001193125-26-188706,"FY2026 Q1: revenue vs prior guide beat, tone confident",beat,confident,9
+TER,2026-07-29,earnings release,,TER_0001193125-26-321933,"FY2026 Q2: revenue vs prior guide beat, tone confident",beat,confident,10
+TER,2026-10-28,earnings release,,TER_0001193125-26-434981,"FY2026 Q3: revenue vs prior guide beat, tone confident",beat,confident,11
+TXN,2024-10-22,earnings release,,TXN_0000097476-24-000040,"FY2024 Q3: revenue vs prior guide n/a, tone neutral",,neutral,1
+TXN,2025-01-23,earnings release,,TXN_0000097476-25-000003,"FY2024 Q4: revenue vs prior guide beat, tone neutral",beat,neutral,2
+TXN,2025-04-23,earnings release,,TXN_0000097476-25-000025,"FY2025 Q1: revenue vs prior guide beat, tone neutral",beat,neutral,3
+TXN,2025-07-22,earnings release,,TXN_0000097476-25-000033,"FY2025 Q2: revenue vs prior guide met, tone confident",met,confident,4
+TXN,2025-10-21,earnings release,,TXN_0000097476-25-000056,"FY2025 Q3: revenue vs prior guide met, tone neutral",met,neutral,5
+TXN,2026-01-27,earnings release,,TXN_0000097476-26-000003,"FY2025 Q4: revenue vs prior guide met, tone neutral",met,neutral,6
+TXN,2026-04-22,earnings release,,TXN_0000097476-26-000097,"FY2026 Q1: revenue vs prior guide beat, tone confident",beat,confident,7
+TXN,2026-06-02,leadership (primary),0000950103-26-008325,,"Julie Knecht: CFO appointment (permanent, internal, planned); Rafael Lizardi: CFO departure (permanent, not_applicable, planned)",,,8
+TXN,2026-07-22,earnings release,,TXN_0000097476-26-000148,"FY2026 Q2: revenue vs prior guide beat, tone confident",beat,confident,9
+TXN,2026-10-21,earnings release,,TXN_0000097476-26-000165,"FY2026 Q3: revenue vs prior guide met, tone confident",met,confident,10

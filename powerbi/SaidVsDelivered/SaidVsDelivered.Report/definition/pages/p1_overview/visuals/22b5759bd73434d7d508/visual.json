@@ -1,0 +1,250 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "22b5759bd73434d7d508",
+  "position": {
+    "x": 232,
+    "y": 854,
+    "z": 9000,
+    "height": 300,
+    "width": 760,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "exploratory_checks"
+                    }
+                  },
+                  "Property": "metric"
+                }
+              },
+              "queryRef": "exploratory_checks.metric",
+              "nativeQueryRef": "metric",
+              "displayName": "Metric"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "exploratory_checks"
+                    }
+                  },
+                  "Property": "version"
+                }
+              },
+              "queryRef": "exploratory_checks.version",
+              "nativeQueryRef": "version",
+              "displayName": "Version"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "exploratory_checks"
+                    }
+                  },
+                  "Property": "companies"
+                }
+              },
+              "queryRef": "exploratory_checks.companies",
+              "nativeQueryRef": "companies",
+              "displayName": "Companies"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "exploratory_checks"
+                    }
+                  },
+                  "Property": "n_beat"
+                }
+              },
+              "queryRef": "exploratory_checks.n_beat",
+              "nativeQueryRef": "n_beat",
+              "displayName": "n beat"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "exploratory_checks"
+                    }
+                  },
+                  "Property": "n_met_or_missed"
+                }
+              },
+              "queryRef": "exploratory_checks.n_met_or_missed",
+              "nativeQueryRef": "n_met_or_missed",
+              "displayName": "n met or missed"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "exploratory_checks"
+                    }
+                  },
+                  "Property": "display"
+                }
+              },
+              "queryRef": "exploratory_checks.display",
+              "nativeQueryRef": "display",
+              "displayName": "Difference [likely range]"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "140.0D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "exploratory_checks.metric"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "190.0D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "exploratory_checks.version"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "75.0D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "exploratory_checks.companies"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "55.0D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "exploratory_checks.n_beat"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "75.0D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "exploratory_checks.n_met_or_missed"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "170.0D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "exploratory_checks.display"
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Extra check: is the \"beat\" result really about the company? (exploratory)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,56 @@
+table companies
+	lineageTag: 6ae3ae6e-eb8f-9d7e-6071-4db3a84aab5a
+
+	column ticker
+		dataType: string
+		lineageTag: 9f6bced8-e297-09c1-d971-fc821e57a66a
+		summarizeBy: none
+		sourceColumn: ticker
+
+		annotation SummarizationSetBy = User
+
+	column name
+		dataType: string
+		lineageTag: 19ec2cc7-6e14-9350-fe8b-dc3b849b1935
+		summarizeBy: none
+		sourceColumn: name
+
+		annotation SummarizationSetBy = User
+
+	column segment
+		dataType: string
+		lineageTag: 2809a4a0-81a1-d343-1855-a82f7dbd04b9
+		summarizeBy: none
+		sourceColumn: segment
+
+		annotation SummarizationSetBy = User
+
+	column pilot
+		dataType: string
+		lineageTag: 222c6f48-eb5e-da51-43bc-ea569e3e5a6f
+		summarizeBy: none
+		sourceColumn: pilot
+
+		annotation SummarizationSetBy = User
+
+	column peers
+		dataType: string
+		lineageTag: 0627cc22-477a-d0f7-7618-07840c2f7cce
+		summarizeBy: none
+		sourceColumn: peers
+
+		annotation SummarizationSetBy = User
+
+	partition companies = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\companies.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Promoted,
+				    Typed = Table.TransformColumnTypes(Blanks, {{"ticker", type text}, {"name", type text}, {"segment", type text}, {"pilot", type text}, {"peers", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

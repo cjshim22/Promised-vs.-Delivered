@@ -1,0 +1,36 @@
+table,column,meaning
+ALL,*,"Research tool, not investment advice. Beat / met / missed is versus the company's own prior guidance; there are no Wall Street consensus estimates."
+ALL,returns,"Decimals: 0.012 = +1.2%. Excess return = stock minus benchmark (SMH main, SPY check) over the same window."
+companies,ticker,Company ticker; joins to every other table.
+companies,segment,"Business group used in the study (e.g. fabless, equipment, idm)."
+companies,pilot,1 = one of the 8 pilot companies the method was built on.
+releases,release_id,"One earnings release (8-K Item 2.02 exhibit). Key for reactions, themes, deep dive."
+releases,session,"bmo = before the open, amc = after the close, intraday = during market hours (SEC acceptance time, New York)."
+releases,rev_outcome,"Revenue in THIS release vs. the revenue guide given one quarter earlier: beat (above range), met (inside), missed (below). Blank = not scorable."
+releases,seq_guide_dir,Next-quarter revenue guide midpoint vs. revenue just reported: up / flat (within ±1%) / down.
+releases,tone,Claude's read of management tone: confident / neutral / cautious. tone_evidence is the quote.
+releases,one_off,Major one-off under the written rule (METHODOLOGY 4). Left out of the default view.
+releases,one_off_claude,Claude's raw flag (the candidate list the rule was applied to).
+releases,in_default_sample,"TRUE if the release is in the default view: before open or after close, and not a one-off."
+releases,total_d1_SMH,Total: from the last close before the release to the close of day 1.
+releases,tradeable_d1_SMH,Tradeable: from the first market open after the release to the close of day 1 (what a reader could actually have gotten).
+releases,gap_d1_SMH,Opening gap = total day 1 minus tradeable day 1 (the part already priced in at the open).
+releases,*_d20_*,Same measures to the close 20 trading days after day 0.
+prices,close,"Daily closing price, $ (Yahoo Finance via the local price cache; free, no AI)."
+prices,index_company,Close indexed to 100 on the first day; index_bench is the same for SMH.
+prices,relative_to_bench,Company index / SMH index x 100: above 100 = ahead of the chip ETF since the start.
+prices,release_close,Close on an earnings release's day 0 (blank on other days); used as the chart marker.
+releases,volume_ratio,Day-0 volume / average volume of the 30 sessions before.
+reactions_long,*,"Every reaction measure in long form: measure (total/tradeable), benchmark (SMH/SPY/raw), horizon_days (0, 1, 5, 20)."
+guidance,*,One row per guidance number. outcome = beat/met/missed/pending/not_comparable; note says why when not scored. Only single-quarter guides are scored.
+company_scorecard,*,"Per company, metric and basis (GAAP / non-GAAP): scored guides and outcomes. Rates are blank when n < 10 (not enough data)."
+group_summary,*,Pre-computed group averages with n and 95% company-clustered bootstrap interval. kind = primary or exploratory. Use 'display' for cards; never average 'mean' again.
+primary_differences,*,Headline comparisons of the pre-registered questions P1 and P2 (group A minus group B) with n and 95% interval. interval_excludes_zero = TRUE means the difference is clear at the 95% level.
+headline_results,*,"One row per pre-registered question (P1, P2, P3) with the primary measure, n, 95% interval and a ready-made display string. Default view (one-offs out)."
+exploratory_checks,*,"EXPLORATORY robustness check: P1 (beat vs. met-or-missed) using only companies with both kinds of release, before and after removing each company's own average. Shows how much of P1 is a between-company split."
+deepdive_context,*,"Per release: comparison averages that LEAVE THAT RELEASE OUT, by group (all / same rev_outcome / same seq_guide_dir) and metric, with n and interval; plus the company's track record known before the release."
+deepdive_context,prior_*,Revenue guides of this company whose result was known before this release.
+themes,*,One row per theme Claude tagged in a release (for slicers).
+leadership_changes,*,CEO/CFO (primary) and COO/president (secondary) changes from 8-K Item 5.02. Case studies only: too few to generalize.
+leadership_events,*,"One row per leadership event (case study): who changed, announcement-day total excess return vs SMH (day 0, day 1; confounded = filed on an earnings day), and revenue-guide results and tone for up to 4 releases before vs. after."
+leadership_timeline,*,Each company's earnings releases and leadership events in date order (kind tells which). For the case-study timeline visual.

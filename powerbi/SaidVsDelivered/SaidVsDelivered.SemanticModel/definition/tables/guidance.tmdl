@@ -1,0 +1,178 @@
+table guidance
+	lineageTag: 5464e4c7-0b50-b4c8-0376-4ad435eaa8db
+
+	column item_id
+		dataType: string
+		lineageTag: 6badf147-2ed2-8301-e1cd-8a29a1dcc929
+		summarizeBy: none
+		sourceColumn: item_id
+
+		annotation SummarizationSetBy = User
+
+	column release_id
+		dataType: string
+		lineageTag: fc2682a3-9f36-76da-0c1c-10eeb87e9cb5
+		summarizeBy: none
+		sourceColumn: release_id
+
+		annotation SummarizationSetBy = User
+
+	column ticker
+		dataType: string
+		lineageTag: d59d0d43-2b8d-64ba-f30f-22b309535c2d
+		summarizeBy: none
+		sourceColumn: ticker
+
+		annotation SummarizationSetBy = User
+
+	column metric
+		dataType: string
+		lineageTag: f11aaaa1-7bc9-adcb-7fbc-af48db794c9c
+		summarizeBy: none
+		sourceColumn: metric
+
+		annotation SummarizationSetBy = User
+
+	column basis
+		dataType: string
+		lineageTag: a8b3991b-1bf9-4221-747d-c87bd7b8182f
+		summarizeBy: none
+		sourceColumn: basis
+
+		annotation SummarizationSetBy = User
+
+	column period
+		dataType: string
+		lineageTag: 17e076b2-6ff3-3493-1453-6f9d976924ad
+		summarizeBy: none
+		sourceColumn: period
+
+		annotation SummarizationSetBy = User
+
+	column low
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 76c8fd3c-48c6-289f-f55d-61308ede1e4c
+		summarizeBy: none
+		sourceColumn: low
+
+		annotation SummarizationSetBy = User
+
+	column high
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 38d959e2-2d65-ce2d-fbd9-4efa121cef72
+		summarizeBy: none
+		sourceColumn: high
+
+		annotation SummarizationSetBy = User
+
+	column unit
+		dataType: string
+		lineageTag: a11e2905-cda3-08a0-7241-96f73027e820
+		summarizeBy: none
+		sourceColumn: unit
+
+		annotation SummarizationSetBy = User
+
+	column published_in_quarter
+		dataType: string
+		lineageTag: 2e9278e9-2834-8006-49ed-64ca2b6efc75
+		summarizeBy: none
+		sourceColumn: published_in_quarter
+
+		annotation SummarizationSetBy = User
+
+	column outcome
+		dataType: string
+		lineageTag: 115bafc5-f8fa-0d1e-2c16-66571091ccdd
+		summarizeBy: none
+		sourceColumn: outcome
+
+		annotation SummarizationSetBy = User
+
+	column actual_release_id
+		dataType: string
+		lineageTag: b72e15fb-4b79-7ebf-bc66-ad8acd2722e2
+		summarizeBy: none
+		sourceColumn: actual_release_id
+
+		annotation SummarizationSetBy = User
+
+	column actual_value
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3e527476-6227-2ab3-d9e2-fa4b18da3730
+		summarizeBy: none
+		sourceColumn: actual_value
+
+		annotation SummarizationSetBy = User
+
+	column note
+		dataType: string
+		lineageTag: 10ab136c-f01a-978a-6348-8aac3742b4f7
+		summarizeBy: none
+		sourceColumn: note
+
+		annotation SummarizationSetBy = User
+
+	column target_quarter
+		dataType: string
+		lineageTag: 272baee3-0409-2980-fb2d-87bf381da96f
+		summarizeBy: none
+		sourceColumn: target_quarter
+
+		annotation SummarizationSetBy = User
+
+	column mid
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 79f66a60-9922-4acd-1595-c419bc1253a1
+		summarizeBy: none
+		sourceColumn: mid
+
+		annotation SummarizationSetBy = User
+
+	column is_scored
+		dataType: boolean
+		lineageTag: 7f44a66a-a7b5-797a-74df-c1e26f08f8b0
+		summarizeBy: none
+		sourceColumn: is_scored
+
+		annotation SummarizationSetBy = User
+
+	column surprise_vs_mid =
+			IF (
+			    guidance[metric] = "revenue" && guidance[is_scored] && NOT ISBLANK ( guidance[actual_value] ),
+			    DIVIDE ( guidance[actual_value] - guidance[mid], guidance[mid] )
+			)
+		dataType: double
+		formatString: +0.0%;-0.0%;0.0%
+		lineageTag: 9bca6429-a277-876b-1dbe-0f69c23ab38a
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column surprise_bucket =
+			VAR s = guidance[surprise_vs_mid]
+			RETURN IF ( ISBLANK ( s ), BLANK (), MIN ( MAX ( ROUNDDOWN ( s * 100, 0 ), -4 ), 10 ) / 100 )
+		dataType: double
+		formatString: +0%;-0%;0%
+		lineageTag: caa5cf84-a9fd-7598-4068-f69d972bc519
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition guidance = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\guidance.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"low", "high", "actual_value", "mid", "is_scored"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"item_id", type text}, {"release_id", type text}, {"ticker", type text}, {"metric", type text}, {"basis", type text}, {"period", type text}, {"low", type number}, {"high", type number}, {"unit", type text}, {"published_in_quarter", type text}, {"outcome", type text}, {"actual_release_id", type text}, {"actual_value", type number}, {"note", type text}, {"target_quarter", type text}, {"mid", type number}, {"is_scored", type logical}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

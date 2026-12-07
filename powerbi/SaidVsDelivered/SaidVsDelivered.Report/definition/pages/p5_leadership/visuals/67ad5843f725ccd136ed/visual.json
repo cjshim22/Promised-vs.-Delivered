@@ -1,0 +1,224 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "67ad5843f725ccd136ed",
+  "position": {
+    "x": 232,
+    "y": 598,
+    "z": 8000,
+    "height": 330,
+    "width": 1248,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "leadership_events"
+                    }
+                  },
+                  "Property": "ticker"
+                }
+              },
+              "queryRef": "leadership_events.ticker",
+              "nativeQueryRef": "ticker",
+              "displayName": "Ticker"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "leadership_events"
+                    }
+                  },
+                  "Property": "filing_date"
+                }
+              },
+              "queryRef": "leadership_events.filing_date",
+              "nativeQueryRef": "filing_date",
+              "displayName": "Filed"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "leadership_events"
+                    }
+                  },
+                  "Property": "before_beat"
+                }
+              },
+              "queryRef": "leadership_events.before_beat",
+              "nativeQueryRef": "before_beat",
+              "displayName": "Beat before"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "leadership_events"
+                    }
+                  },
+                  "Property": "before_met"
+                }
+              },
+              "queryRef": "leadership_events.before_met",
+              "nativeQueryRef": "before_met",
+              "displayName": "Met before"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "leadership_events"
+                    }
+                  },
+                  "Property": "before_missed"
+                }
+              },
+              "queryRef": "leadership_events.before_missed",
+              "nativeQueryRef": "before_missed",
+              "displayName": "Missed before"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "leadership_events"
+                    }
+                  },
+                  "Property": "after_beat"
+                }
+              },
+              "queryRef": "leadership_events.after_beat",
+              "nativeQueryRef": "after_beat",
+              "displayName": "Beat after"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "leadership_events"
+                    }
+                  },
+                  "Property": "after_met"
+                }
+              },
+              "queryRef": "leadership_events.after_met",
+              "nativeQueryRef": "after_met",
+              "displayName": "Met after"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "leadership_events"
+                    }
+                  },
+                  "Property": "after_missed"
+                }
+              },
+              "queryRef": "leadership_events.after_missed",
+              "nativeQueryRef": "after_missed",
+              "displayName": "Missed after"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "leadership_events"
+                    }
+                  },
+                  "Property": "before_tone"
+                }
+              },
+              "queryRef": "leadership_events.before_tone",
+              "nativeQueryRef": "before_tone",
+              "displayName": "Tone before"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "leadership_events"
+                    }
+                  },
+                  "Property": "after_tone"
+                }
+              },
+              "queryRef": "leadership_events.after_tone",
+              "nativeQueryRef": "after_tone",
+              "displayName": "Tone after"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Guides before vs. after (same company, up to 4 releases each side; counts, not rates)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

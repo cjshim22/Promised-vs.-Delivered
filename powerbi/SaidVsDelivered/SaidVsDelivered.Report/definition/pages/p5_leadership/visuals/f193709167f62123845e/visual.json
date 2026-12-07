@@ -1,0 +1,164 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "f193709167f62123845e",
+  "position": {
+    "x": 232,
+    "y": 252,
+    "z": 7000,
+    "height": 330,
+    "width": 1248,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "leadership_events"
+                    }
+                  },
+                  "Property": "ticker"
+                }
+              },
+              "queryRef": "leadership_events.ticker",
+              "nativeQueryRef": "ticker",
+              "displayName": "Ticker"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "leadership_events"
+                    }
+                  },
+                  "Property": "filing_date"
+                }
+              },
+              "queryRef": "leadership_events.filing_date",
+              "nativeQueryRef": "filing_date",
+              "displayName": "Filed"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "leadership_events"
+                    }
+                  },
+                  "Property": "summary"
+                }
+              },
+              "queryRef": "leadership_events.summary",
+              "nativeQueryRef": "summary",
+              "displayName": "Summary"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "leadership_events"
+                    }
+                  },
+                  "Property": "announce_total_d0_SMH"
+                }
+              },
+              "queryRef": "leadership_events.announce_total_d0_SMH",
+              "nativeQueryRef": "announce_total_d0_SMH",
+              "displayName": "Day 0 vs SMH"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "leadership_events"
+                    }
+                  },
+                  "Property": "announce_total_d1_SMH"
+                }
+              },
+              "queryRef": "leadership_events.announce_total_d1_SMH",
+              "nativeQueryRef": "announce_total_d1_SMH",
+              "displayName": "Day 1 vs SMH"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "leadership_events"
+                    }
+                  },
+                  "Property": "announce_confounded_by_earnings"
+                }
+              },
+              "queryRef": "leadership_events.announce_confounded_by_earnings",
+              "nativeQueryRef": "announce_confounded_by_earnings",
+              "displayName": "Confounded by earnings"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Events (confounded = filed on an earnings day, so the move mixes both)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

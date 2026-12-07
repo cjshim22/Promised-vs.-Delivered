@@ -1,0 +1,97 @@
+table prices
+	lineageTag: 4046a3ff-2e97-b4da-3990-65a3eea16caf
+
+	column ticker
+		dataType: string
+		lineageTag: 1c1d8c4b-78de-57ef-bb9b-939e906f59e6
+		summarizeBy: none
+		sourceColumn: ticker
+
+		annotation SummarizationSetBy = User
+
+	column date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 06197d62-b2fc-5b48-f6cd-571c712fd625
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column close
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 404d4d5d-b61c-b510-9331-0d8e0f00760a
+		summarizeBy: none
+		sourceColumn: close
+
+		annotation SummarizationSetBy = User
+
+	column bench_close
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b0b95652-0f53-649d-57f8-847358bb7079
+		summarizeBy: none
+		sourceColumn: bench_close
+
+		annotation SummarizationSetBy = User
+
+	column index_company
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 264064e3-e01c-0847-c51d-d413f8fc6de3
+		summarizeBy: none
+		sourceColumn: index_company
+
+		annotation SummarizationSetBy = User
+
+	column index_bench
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4f574a1a-c4c6-8606-09fa-1dbabbbf0724
+		summarizeBy: none
+		sourceColumn: index_bench
+
+		annotation SummarizationSetBy = User
+
+	column relative_to_bench
+		dataType: double
+		formatString: #,0.00
+		lineageTag: eb0c18b6-d08c-ad4e-6105-0af601d7b78d
+		summarizeBy: none
+		sourceColumn: relative_to_bench
+
+		annotation SummarizationSetBy = User
+
+	column release_label
+		dataType: string
+		lineageTag: 15e12175-6611-e42f-839b-7880e970988e
+		summarizeBy: none
+		sourceColumn: release_label
+
+		annotation SummarizationSetBy = User
+
+	column release_close
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 11154101-c297-d304-0dfd-50b28583c9ae
+		summarizeBy: none
+		sourceColumn: release_close
+
+		annotation SummarizationSetBy = User
+
+	partition prices = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\prices.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"date", "close", "bench_close", "index_company", "index_bench", "relative_to_bench", "release_close"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"ticker", type text}, {"date", type date}, {"close", type number}, {"bench_close", type number}, {"index_company", type number}, {"index_bench", type number}, {"relative_to_bench", type number}, {"release_label", type text}, {"release_close", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

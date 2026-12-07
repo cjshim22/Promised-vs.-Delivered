@@ -1,0 +1,417 @@
+table deepdive_context
+	lineageTag: 42a19736-1a85-724b-0398-045cc513b9aa
+
+	column release_id
+		dataType: string
+		lineageTag: f06d779b-96ea-d510-b1fa-d2fd4ac365ed
+		summarizeBy: none
+		sourceColumn: release_id
+
+		annotation SummarizationSetBy = User
+
+	column ticker
+		dataType: string
+		lineageTag: 2bc18c9c-69f4-a112-0518-34a2ee4fa650
+		summarizeBy: none
+		sourceColumn: ticker
+
+		annotation SummarizationSetBy = User
+
+	column acceptance_et
+		dataType: string
+		lineageTag: 0138cb64-a3f0-2c94-8448-bea51ac6c39b
+		summarizeBy: none
+		sourceColumn: acceptance_et
+
+		annotation SummarizationSetBy = User
+
+	column prior_guides_scored
+		dataType: int64
+		formatString: 0
+		lineageTag: 32f9e034-107e-d506-3463-b6e7649e5013
+		summarizeBy: none
+		sourceColumn: prior_guides_scored
+
+		annotation SummarizationSetBy = User
+
+	column prior_beat
+		dataType: int64
+		formatString: 0
+		lineageTag: 50602b32-bf08-43bc-7ff4-424c61c6f929
+		summarizeBy: none
+		sourceColumn: prior_beat
+
+		annotation SummarizationSetBy = User
+
+	column prior_met
+		dataType: int64
+		formatString: 0
+		lineageTag: 3f9a0453-010c-51f3-8af8-51fbd354c51e
+		summarizeBy: none
+		sourceColumn: prior_met
+
+		annotation SummarizationSetBy = User
+
+	column prior_missed
+		dataType: int64
+		formatString: 0
+		lineageTag: 8b629655-6ca0-e150-a15a-d22eae9c07e8
+		summarizeBy: none
+		sourceColumn: prior_missed
+
+		annotation SummarizationSetBy = User
+
+	column prior_beat_rate
+		dataType: string
+		lineageTag: 92455764-21cd-f135-6fd3-e4a81170926f
+		summarizeBy: none
+		sourceColumn: prior_beat_rate
+
+		annotation SummarizationSetBy = User
+
+	column all__total_d1_SMH__n
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 8a129d3f-a805-343a-a807-1a1bdb22f6a9
+		summarizeBy: none
+		sourceColumn: all__total_d1_SMH__n
+
+		annotation SummarizationSetBy = User
+
+	column all__total_d1_SMH__mean
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 4ed095b4-b29f-66d2-8684-21f5bc5b8c96
+		summarizeBy: none
+		sourceColumn: all__total_d1_SMH__mean
+
+		annotation SummarizationSetBy = User
+
+	column all__total_d1_SMH__ci_lo
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 177c3f7d-1a61-293f-c1e8-1c6fbb4c4d2a
+		summarizeBy: none
+		sourceColumn: all__total_d1_SMH__ci_lo
+
+		annotation SummarizationSetBy = User
+
+	column all__total_d1_SMH__ci_hi
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 1672d4a2-4dc6-a22d-3b5b-3eb5bc538711
+		summarizeBy: none
+		sourceColumn: all__total_d1_SMH__ci_hi
+
+		annotation SummarizationSetBy = User
+
+	column all__tradeable_d1_SMH__n
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 7b44a915-c493-00fb-02cc-4d7325752a74
+		summarizeBy: none
+		sourceColumn: all__tradeable_d1_SMH__n
+
+		annotation SummarizationSetBy = User
+
+	column all__tradeable_d1_SMH__mean
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 0acc3574-0ef3-b6cd-c88f-9d853a5edd22
+		summarizeBy: none
+		sourceColumn: all__tradeable_d1_SMH__mean
+
+		annotation SummarizationSetBy = User
+
+	column all__tradeable_d1_SMH__ci_lo
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 5832fc76-83ee-be3f-d55b-703294ef6ed9
+		summarizeBy: none
+		sourceColumn: all__tradeable_d1_SMH__ci_lo
+
+		annotation SummarizationSetBy = User
+
+	column all__tradeable_d1_SMH__ci_hi
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 7e60ac50-f92f-0263-6370-8d43dacaa35e
+		summarizeBy: none
+		sourceColumn: all__tradeable_d1_SMH__ci_hi
+
+		annotation SummarizationSetBy = User
+
+	column all__tradeable_d20_SMH__n
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 5a487cf6-33c4-b1a0-5fae-d348cdc59eba
+		summarizeBy: none
+		sourceColumn: all__tradeable_d20_SMH__n
+
+		annotation SummarizationSetBy = User
+
+	column all__tradeable_d20_SMH__mean
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 07983883-cc24-d3a8-9b9f-c8d63cc9851c
+		summarizeBy: none
+		sourceColumn: all__tradeable_d20_SMH__mean
+
+		annotation SummarizationSetBy = User
+
+	column all__tradeable_d20_SMH__ci_lo
+		dataType: double
+		formatString: 0.0%
+		lineageTag: addfa4f7-9d53-6411-1407-8d5e99d7cafe
+		summarizeBy: none
+		sourceColumn: all__tradeable_d20_SMH__ci_lo
+
+		annotation SummarizationSetBy = User
+
+	column all__tradeable_d20_SMH__ci_hi
+		dataType: double
+		formatString: 0.0%
+		lineageTag: d6365996-3cb7-b8b9-dda5-12eecd4f2254
+		summarizeBy: none
+		sourceColumn: all__tradeable_d20_SMH__ci_hi
+
+		annotation SummarizationSetBy = User
+
+	column same_rev_outcome__total_d1_SMH__n
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 715a9fd7-94d4-3bbb-84bc-d626511ba6ac
+		summarizeBy: none
+		sourceColumn: same_rev_outcome__total_d1_SMH__n
+
+		annotation SummarizationSetBy = User
+
+	column same_rev_outcome__total_d1_SMH__mean
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 71381392-690f-2aa6-e58c-76c1a7beafd1
+		summarizeBy: none
+		sourceColumn: same_rev_outcome__total_d1_SMH__mean
+
+		annotation SummarizationSetBy = User
+
+	column same_rev_outcome__total_d1_SMH__ci_lo
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 65179722-25a9-107b-94f1-e111267148ce
+		summarizeBy: none
+		sourceColumn: same_rev_outcome__total_d1_SMH__ci_lo
+
+		annotation SummarizationSetBy = User
+
+	column same_rev_outcome__total_d1_SMH__ci_hi
+		dataType: double
+		formatString: 0.0%
+		lineageTag: fc0e4bb0-0e4a-5a98-c698-a592a64b7e7d
+		summarizeBy: none
+		sourceColumn: same_rev_outcome__total_d1_SMH__ci_hi
+
+		annotation SummarizationSetBy = User
+
+	column same_rev_outcome__tradeable_d1_SMH__n
+		dataType: double
+		formatString: #,0.00
+		lineageTag: cc31ac98-5dbf-8b05-6d5f-6204d7524d0a
+		summarizeBy: none
+		sourceColumn: same_rev_outcome__tradeable_d1_SMH__n
+
+		annotation SummarizationSetBy = User
+
+	column same_rev_outcome__tradeable_d1_SMH__mean
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 1c239ec7-dfaf-5e83-ceb2-50a44768ba12
+		summarizeBy: none
+		sourceColumn: same_rev_outcome__tradeable_d1_SMH__mean
+
+		annotation SummarizationSetBy = User
+
+	column same_rev_outcome__tradeable_d1_SMH__ci_lo
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 86961725-b7fe-c173-0317-1dc9afe60bd5
+		summarizeBy: none
+		sourceColumn: same_rev_outcome__tradeable_d1_SMH__ci_lo
+
+		annotation SummarizationSetBy = User
+
+	column same_rev_outcome__tradeable_d1_SMH__ci_hi
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 56718bd1-e1f8-3db0-639a-fe54b39beb13
+		summarizeBy: none
+		sourceColumn: same_rev_outcome__tradeable_d1_SMH__ci_hi
+
+		annotation SummarizationSetBy = User
+
+	column same_rev_outcome__tradeable_d20_SMH__n
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 636c8ed5-4efb-deb0-5350-8b79a096e6e3
+		summarizeBy: none
+		sourceColumn: same_rev_outcome__tradeable_d20_SMH__n
+
+		annotation SummarizationSetBy = User
+
+	column same_rev_outcome__tradeable_d20_SMH__mean
+		dataType: double
+		formatString: 0.0%
+		lineageTag: af87d536-2c97-493f-ed44-c3449a5f872d
+		summarizeBy: none
+		sourceColumn: same_rev_outcome__tradeable_d20_SMH__mean
+
+		annotation SummarizationSetBy = User
+
+	column same_rev_outcome__tradeable_d20_SMH__ci_lo
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 7319dd1a-42e3-f717-0406-9da9ec507035
+		summarizeBy: none
+		sourceColumn: same_rev_outcome__tradeable_d20_SMH__ci_lo
+
+		annotation SummarizationSetBy = User
+
+	column same_rev_outcome__tradeable_d20_SMH__ci_hi
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 1010e02a-1a3e-70ce-ef6a-50d4a73ea861
+		summarizeBy: none
+		sourceColumn: same_rev_outcome__tradeable_d20_SMH__ci_hi
+
+		annotation SummarizationSetBy = User
+
+	column same_guide_dir__total_d1_SMH__n
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 644c7688-4af3-7b16-cb3f-e558a1fb4f83
+		summarizeBy: none
+		sourceColumn: same_guide_dir__total_d1_SMH__n
+
+		annotation SummarizationSetBy = User
+
+	column same_guide_dir__total_d1_SMH__mean
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 9b7b482d-d272-6146-f483-749dacedb438
+		summarizeBy: none
+		sourceColumn: same_guide_dir__total_d1_SMH__mean
+
+		annotation SummarizationSetBy = User
+
+	column same_guide_dir__total_d1_SMH__ci_lo
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 2ef0048d-64c6-29af-c94e-d9ef6f05e675
+		summarizeBy: none
+		sourceColumn: same_guide_dir__total_d1_SMH__ci_lo
+
+		annotation SummarizationSetBy = User
+
+	column same_guide_dir__total_d1_SMH__ci_hi
+		dataType: double
+		formatString: 0.0%
+		lineageTag: d7cd1eef-3fd1-c11a-d5a4-a062fc8ac8ed
+		summarizeBy: none
+		sourceColumn: same_guide_dir__total_d1_SMH__ci_hi
+
+		annotation SummarizationSetBy = User
+
+	column same_guide_dir__tradeable_d1_SMH__n
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 59c925bf-3e48-85af-f7bc-0b0274617771
+		summarizeBy: none
+		sourceColumn: same_guide_dir__tradeable_d1_SMH__n
+
+		annotation SummarizationSetBy = User
+
+	column same_guide_dir__tradeable_d1_SMH__mean
+		dataType: double
+		formatString: 0.0%
+		lineageTag: a9bd71c7-a783-36c4-3fc8-23434f2c4e59
+		summarizeBy: none
+		sourceColumn: same_guide_dir__tradeable_d1_SMH__mean
+
+		annotation SummarizationSetBy = User
+
+	column same_guide_dir__tradeable_d1_SMH__ci_lo
+		dataType: double
+		formatString: 0.0%
+		lineageTag: a0d3852a-0900-3b70-b7c6-a554b732f21b
+		summarizeBy: none
+		sourceColumn: same_guide_dir__tradeable_d1_SMH__ci_lo
+
+		annotation SummarizationSetBy = User
+
+	column same_guide_dir__tradeable_d1_SMH__ci_hi
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 50f3dde5-9b4a-81a9-f3bc-070cfdd3e1e0
+		summarizeBy: none
+		sourceColumn: same_guide_dir__tradeable_d1_SMH__ci_hi
+
+		annotation SummarizationSetBy = User
+
+	column same_guide_dir__tradeable_d20_SMH__n
+		dataType: double
+		formatString: #,0.00
+		lineageTag: aea01529-08ea-c3f7-c4d9-f1bc9819adf1
+		summarizeBy: none
+		sourceColumn: same_guide_dir__tradeable_d20_SMH__n
+
+		annotation SummarizationSetBy = User
+
+	column same_guide_dir__tradeable_d20_SMH__mean
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 36a22180-e495-a724-7c20-bf404ccc80d1
+		summarizeBy: none
+		sourceColumn: same_guide_dir__tradeable_d20_SMH__mean
+
+		annotation SummarizationSetBy = User
+
+	column same_guide_dir__tradeable_d20_SMH__ci_lo
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 5b0ceb11-69c3-faf0-61c9-b361680b760a
+		summarizeBy: none
+		sourceColumn: same_guide_dir__tradeable_d20_SMH__ci_lo
+
+		annotation SummarizationSetBy = User
+
+	column same_guide_dir__tradeable_d20_SMH__ci_hi
+		dataType: double
+		formatString: 0.0%
+		lineageTag: d3f4d8ba-6736-6b4d-6080-4a5ddfd085de
+		summarizeBy: none
+		sourceColumn: same_guide_dir__tradeable_d20_SMH__ci_hi
+
+		annotation SummarizationSetBy = User
+
+	column pct_rank_tradeable_d20_vs_others
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a93b836d-0fe5-7736-4a92-6951afc05caf
+		summarizeBy: none
+		sourceColumn: pct_rank_tradeable_d20_vs_others
+
+		annotation SummarizationSetBy = User
+
+	partition deepdive_context = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\deepdive_context.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"prior_guides_scored", "prior_beat", "prior_met", "prior_missed", "all__total_d1_SMH__n", "all__total_d1_SMH__mean", "all__total_d1_SMH__ci_lo", "all__total_d1_SMH__ci_hi", "all__tradeable_d1_SMH__n", "all__tradeable_d1_SMH__mean", "all__tradeable_d1_SMH__ci_lo", "all__tradeable_d1_SMH__ci_hi", "all__tradeable_d20_SMH__n", "all__tradeable_d20_SMH__mean", "all__tradeable_d20_SMH__ci_lo", "all__tradeable_d20_SMH__ci_hi", "same_rev_outcome__total_d1_SMH__n", "same_rev_outcome__total_d1_SMH__mean", "same_rev_outcome__total_d1_SMH__ci_lo", "same_rev_outcome__total_d1_SMH__ci_hi", "same_rev_outcome__tradeable_d1_SMH__n", "same_rev_outcome__tradeable_d1_SMH__mean", "same_rev_outcome__tradeable_d1_SMH__ci_lo", "same_rev_outcome__tradeable_d1_SMH__ci_hi", "same_rev_outcome__tradeable_d20_SMH__n", "same_rev_outcome__tradeable_d20_SMH__mean", "same_rev_outcome__tradeable_d20_SMH__ci_lo", "same_rev_outcome__tradeable_d20_SMH__ci_hi", "same_guide_dir__total_d1_SMH__n", "same_guide_dir__total_d1_SMH__mean", "same_guide_dir__total_d1_SMH__ci_lo", "same_guide_dir__total_d1_SMH__ci_hi", "same_guide_dir__tradeable_d1_SMH__n", "same_guide_dir__tradeable_d1_SMH__mean", "same_guide_dir__tradeable_d1_SMH__ci_lo", "same_guide_dir__tradeable_d1_SMH__ci_hi", "same_guide_dir__tradeable_d20_SMH__n", "same_guide_dir__tradeable_d20_SMH__mean", "same_guide_dir__tradeable_d20_SMH__ci_lo", "same_guide_dir__tradeable_d20_SMH__ci_hi", "pct_rank_tradeable_d20_vs_others"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"release_id", type text}, {"ticker", type text}, {"acceptance_et", type text}, {"prior_guides_scored", Int64.Type}, {"prior_beat", Int64.Type}, {"prior_met", Int64.Type}, {"prior_missed", Int64.Type}, {"prior_beat_rate", type text}, {"all__total_d1_SMH__n", type number}, {"all__total_d1_SMH__mean", type number}, {"all__total_d1_SMH__ci_lo", type number}, {"all__total_d1_SMH__ci_hi", type number}, {"all__tradeable_d1_SMH__n", type number}, {"all__tradeable_d1_SMH__mean", type number}, {"all__tradeable_d1_SMH__ci_lo", type number}, {"all__tradeable_d1_SMH__ci_hi", type number}, {"all__tradeable_d20_SMH__n", type number}, {"all__tradeable_d20_SMH__mean", type number}, {"all__tradeable_d20_SMH__ci_lo", type number}, {"all__tradeable_d20_SMH__ci_hi", type number}, {"same_rev_outcome__total_d1_SMH__n", type number}, {"same_rev_outcome__total_d1_SMH__mean", type number}, {"same_rev_outcome__total_d1_SMH__ci_lo", type number}, {"same_rev_outcome__total_d1_SMH__ci_hi", type number}, {"same_rev_outcome__tradeable_d1_SMH__n", type number}, {"same_rev_outcome__tradeable_d1_SMH__mean", type number}, {"same_rev_outcome__tradeable_d1_SMH__ci_lo", type number}, {"same_rev_outcome__tradeable_d1_SMH__ci_hi", type number}, {"same_rev_outcome__tradeable_d20_SMH__n", type number}, {"same_rev_outcome__tradeable_d20_SMH__mean", type number}, {"same_rev_outcome__tradeable_d20_SMH__ci_lo", type number}, {"same_rev_outcome__tradeable_d20_SMH__ci_hi", type number}, {"same_guide_dir__total_d1_SMH__n", type number}, {"same_guide_dir__total_d1_SMH__mean", type number}, {"same_guide_dir__total_d1_SMH__ci_lo", type number}, {"same_guide_dir__total_d1_SMH__ci_hi", type number}, {"same_guide_dir__tradeable_d1_SMH__n", type number}, {"same_guide_dir__tradeable_d1_SMH__mean", type number}, {"same_guide_dir__tradeable_d1_SMH__ci_lo", type number}, {"same_guide_dir__tradeable_d1_SMH__ci_hi", type number}, {"same_guide_dir__tradeable_d20_SMH__n", type number}, {"same_guide_dir__tradeable_d20_SMH__mean", type number}, {"same_guide_dir__tradeable_d20_SMH__ci_lo", type number}, {"same_guide_dir__tradeable_d20_SMH__ci_hi", type number}, {"pct_rank_tradeable_d20_vs_others", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

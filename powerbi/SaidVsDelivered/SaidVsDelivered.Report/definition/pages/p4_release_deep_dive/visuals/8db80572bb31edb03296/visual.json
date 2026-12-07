@@ -1,0 +1,149 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "8db80572bb31edb03296",
+  "position": {
+    "x": 232,
+    "y": 548,
+    "z": 8000,
+    "height": 110,
+    "width": 1248,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "releases"
+                    }
+                  },
+                  "Property": "session"
+                }
+              },
+              "queryRef": "releases.session",
+              "nativeQueryRef": "session",
+              "displayName": "Session"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "releases"
+                    }
+                  },
+                  "Property": "total_d1_SMH"
+                }
+              },
+              "queryRef": "releases.total_d1_SMH",
+              "nativeQueryRef": "total_d1_SMH",
+              "displayName": "Total day 1 vs SMH"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "releases"
+                    }
+                  },
+                  "Property": "tradeable_d1_SMH"
+                }
+              },
+              "queryRef": "releases.tradeable_d1_SMH",
+              "nativeQueryRef": "tradeable_d1_SMH",
+              "displayName": "Tradeable day 1 vs SMH"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "releases"
+                    }
+                  },
+                  "Property": "gap_d1_SMH"
+                }
+              },
+              "queryRef": "releases.gap_d1_SMH",
+              "nativeQueryRef": "gap_d1_SMH",
+              "displayName": "Opening gap vs SMH"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "releases"
+                    }
+                  },
+                  "Property": "volume_ratio"
+                }
+              },
+              "queryRef": "releases.volume_ratio",
+              "nativeQueryRef": "volume_ratio",
+              "displayName": "Volume vs. normal"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Day-1 detail'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

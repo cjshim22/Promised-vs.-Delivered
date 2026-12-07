@@ -1,0 +1,13 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.0.0/schema.json",
+  "pageOrder": [
+    "p1_overview",
+    "p2a_company",
+    "p2b_next_release",
+    "p2_said_vs_delivered",
+    "p3_market_reaction",
+    "p4_release_deep_dive",
+    "p5_leadership"
+  ],
+  "activePageName": "p1_overview"
+}

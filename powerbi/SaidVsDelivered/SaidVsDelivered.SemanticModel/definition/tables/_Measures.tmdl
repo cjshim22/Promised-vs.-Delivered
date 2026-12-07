@@ -1,0 +1,553 @@
+table _Measures
+	lineageTag: 43e80361-0b33-bc23-49b7-371c9d344708
+
+	measure Releases = COUNTROWS ( releases )
+		formatString: 0
+		displayFolder: 1 Counts
+		lineageTag: 7ff02b6a-1bc5-a82a-a48c-6c6a92862fb1
+
+	measure 'Releases (default view)' = CALCULATE ( [Releases], releases[in_default_sample] = TRUE () )
+		formatString: 0
+		displayFolder: 1 Counts
+		lineageTag: e2c0b15b-774c-e60c-c361-c2398426096d
+
+	measure Companies = DISTINCTCOUNT ( releases[ticker] )
+		formatString: 0
+		displayFolder: 1 Counts
+		lineageTag: 8bd7cead-9a1c-0179-43f7-a7cc5abde348
+
+	measure 'Guides scored' = CALCULATE ( COUNTROWS ( guidance ), guidance[outcome] IN { "beat", "met", "missed" } )
+		formatString: 0
+		displayFolder: 1 Counts
+		lineageTag: 7498245a-37f1-ca57-f232-34cc4d779cd0
+
+	measure 'Guides beat' = CALCULATE ( COUNTROWS ( guidance ), guidance[outcome] = "beat" )
+		formatString: 0
+		displayFolder: 1 Counts
+		lineageTag: 24029e3e-e6f3-6dc9-bacb-6fff13980f2d
+
+	measure 'Guides met' = CALCULATE ( COUNTROWS ( guidance ), guidance[outcome] = "met" )
+		formatString: 0
+		displayFolder: 1 Counts
+		lineageTag: 4a676215-7f36-d6f7-1ca3-89ea879a0711
+
+	measure 'Guides missed' = CALCULATE ( COUNTROWS ( guidance ), guidance[outcome] = "missed" )
+		formatString: 0
+		displayFolder: 1 Counts
+		lineageTag: 5bb1a738-1033-a33d-3eb8-66f8905fd1fd
+
+	measure 'Revenue guides scored' = CALCULATE ( [Guides scored], guidance[metric] = "revenue" )
+		formatString: 0
+		displayFolder: 1 Counts
+		lineageTag: f2e74617-2655-dd60-ef80-a7a75be5ae63
+
+	measure 'Beat rate (n>=10)' =
+			VAR n = [Guides scored]
+			RETURN IF ( n >= 10, DIVIDE ( [Guides beat], n ), BLANK () )
+		formatString: 0%
+		displayFolder: 1 Counts
+		lineageTag: 43c2cd17-6450-3605-90e9-6528614761cc
+
+	measure 'Beat rate label' =
+			VAR n = [Guides scored]
+			RETURN
+			    IF (
+			        n < 10,
+			        "not enough data (n=" & n & ")",
+			        FORMAT ( [Beat rate (n>=10)], "0%" ) & " beat (n=" & n & ")"
+			    )
+		displayFolder: 1 Counts
+		lineageTag: 9abbf0db-f756-df73-b9f9-479c91d97ead
+
+	measure 'Revenue beat rate label' = CALCULATE ( [Beat rate label], guidance[metric] = "revenue" )
+		displayFolder: 1 Counts
+		lineageTag: 71f50146-77b5-4cc8-70fe-d9a04c19b2aa
+
+	measure 'Scorecard beat' = SUM ( company_scorecard[beat] )
+		formatString: 0
+		displayFolder: 1 Counts
+		lineageTag: 5ace5b0b-6322-23c4-861d-125dc9921271
+
+	measure 'Scorecard met' = SUM ( company_scorecard[met] )
+		formatString: 0
+		displayFolder: 1 Counts
+		lineageTag: 88383c4d-fde3-9fca-c297-6800665ced2f
+
+	measure 'Scorecard missed' = SUM ( company_scorecard[missed] )
+		formatString: 0
+		displayFolder: 1 Counts
+		lineageTag: 592d570d-ec79-b30e-eeb0-6fe70824bbda
+
+	measure 'n Tradeable d20' = COUNT ( releases[tradeable_d20_SMH] )
+		formatString: 0
+		displayFolder: 2 Live averages (exploratory)
+		lineageTag: 10c61857-7357-208a-4444-a4b787825a1d
+
+	measure 'Avg Tradeable d20' =
+			VAR n = [n Tradeable d20]
+			RETURN IF ( n >= 10, AVERAGE ( releases[tradeable_d20_SMH] ), BLANK () )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 2 Live averages (exploratory)
+		lineageTag: c5fda707-f71b-5569-2fb5-dd15098c3701
+
+	measure 'n Tradeable d1' = COUNT ( releases[tradeable_d1_SMH] )
+		formatString: 0
+		displayFolder: 2 Live averages (exploratory)
+		lineageTag: d0087fab-5378-995c-9d12-6ae95ae526e9
+
+	measure 'Avg Tradeable d1' =
+			VAR n = [n Tradeable d1]
+			RETURN IF ( n >= 10, AVERAGE ( releases[tradeable_d1_SMH] ), BLANK () )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 2 Live averages (exploratory)
+		lineageTag: 58bf6293-0131-61b7-d5bd-f2c65f555962
+
+	measure 'n Total d1' = COUNT ( releases[total_d1_SMH] )
+		formatString: 0
+		displayFolder: 2 Live averages (exploratory)
+		lineageTag: 527bc6be-28fa-2cdd-df6c-ae7bc867995e
+
+	measure 'Avg Total d1' =
+			VAR n = [n Total d1]
+			RETURN IF ( n >= 10, AVERAGE ( releases[total_d1_SMH] ), BLANK () )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 2 Live averages (exploratory)
+		lineageTag: 80a2c358-f54f-5f44-45c9-46f857c60cdc
+
+	measure 'Avg Tradeable d20 label' =
+			VAR n = [n Tradeable d20]
+			RETURN
+			    IF (
+			        n < 10,
+			        "not enough data (n=" & n & ")",
+			        FORMAT ( [Avg Tradeable d20], "+0.0%;-0.0%" ) & " (n=" & n & ")"
+			    )
+		displayFolder: 2 Live averages (exploratory)
+		lineageTag: f15cb83c-dbbc-76fd-c2e4-ed4cb36a0f35
+
+	measure 'Share priced in (live)' =
+			VAR t =
+			    FILTER (
+			        releases,
+			        releases[in_default_sample] = TRUE ()
+			            && NOT ISBLANK ( releases[total_d1_SMH] ) && NOT ISBLANK ( releases[tradeable_d1_SMH] )
+			    )
+			VAR n = COUNTROWS ( t )
+			VAR num = SUMX ( t, ( releases[total_d1_SMH] - releases[tradeable_d1_SMH] ) * SIGN ( releases[total_d1_SMH] ) )
+			VAR den = SUMX ( t, ABS ( releases[total_d1_SMH] ) )
+			RETURN IF ( n >= 10, DIVIDE ( num, den ), BLANK () )
+		formatString: 0.0%
+		displayFolder: 2 Live averages (exploratory)
+		lineageTag: 82a30deb-e98a-aee8-c57c-c4c17a4cddf7
+
+	measure 'Scatter opening gap' = IF ( SELECTEDVALUE ( releases[in_default_sample] ) = TRUE (), SELECTEDVALUE ( releases[gap_d1_SMH] ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 2 Live averages (exploratory)
+		lineageTag: 565bbd91-65c2-8aa9-05d1-c2e7f2de6e51
+
+	measure 'Scatter move after open' = IF ( SELECTEDVALUE ( releases[in_default_sample] ) = TRUE (), SELECTEDVALUE ( releases[tradeable_d1_SMH] ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 2 Live averages (exploratory)
+		lineageTag: 2b79863a-64cc-2991-2e97-3c21e0a8f3a2
+
+	measure 'Headline estimate' =
+			VAR r = SELECTEDVALUE ( headline_results[result] )
+			RETURN IF ( COUNTROWS ( headline_results ) = 1 && NOT CONTAINSSTRING ( r, "Share of" ), SELECTEDVALUE ( headline_results[estimate] ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 3 Pre-computed results
+		lineageTag: 492104d7-0364-1cd0-e2ba-c9fec4a60434
+
+	measure 'Headline 95% low' = IF ( COUNTROWS ( headline_results ) = 1, SELECTEDVALUE ( headline_results[ci95_lo] ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 3 Pre-computed results
+		lineageTag: 094e733a-6bc6-10cc-52ee-e8eea58706d9
+
+	measure 'Headline 95% high' = IF ( COUNTROWS ( headline_results ) = 1, SELECTEDVALUE ( headline_results[ci95_hi] ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 3 Pre-computed results
+		lineageTag: 1f816b58-2085-d6f1-cee9-995488043e98
+
+	measure 'Already priced in (P3)' =
+			CALCULATE (
+			    SELECTEDVALUE ( headline_results[display] ),
+			    FILTER ( ALL ( headline_results ), CONTAINSSTRING ( headline_results[result], "Share of" ) )
+			)
+		displayFolder: 3 Pre-computed results
+		lineageTag: 9159315a-45d9-6e51-f0da-c76641913379
+
+	measure 'Group mean' =
+			IF (
+			    COUNTROWS ( group_summary ) = 1 && SELECTEDVALUE ( group_summary[n] ) >= 10,
+			    SELECTEDVALUE ( group_summary[mean] )
+			)
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 3 Pre-computed results
+		lineageTag: aae6756e-e7a4-82ee-dbf9-14794fabed74
+
+	measure 'Group 95% low' = IF ( COUNTROWS ( group_summary ) = 1, SELECTEDVALUE ( group_summary[ci95_lo] ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 3 Pre-computed results
+		lineageTag: 63adde7c-1db8-fbfe-f3fc-46c29033df3b
+
+	measure 'Group 95% high' = IF ( COUNTROWS ( group_summary ) = 1, SELECTEDVALUE ( group_summary[ci95_hi] ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 3 Pre-computed results
+		lineageTag: 12715b19-e3b3-66dd-9f35-c42595b2f2d4
+
+	measure 'Group n' = IF ( COUNTROWS ( group_summary ) = 1, SELECTEDVALUE ( group_summary[n] ) )
+		formatString: 0
+		displayFolder: 3 Pre-computed results
+		lineageTag: 7b564362-71ce-e8fb-31f4-a702ac166012
+
+	measure 'Selected release' = SELECTEDVALUE ( releases[release_label], "Pick one release in the slicer" )
+		displayFolder: 4 Release deep dive
+		lineageTag: 1d29c609-0e30-06ff-5818-c28f2ea95b4b
+
+	measure 'Promised (guide given last quarter)' =
+			VAR rid = SELECTEDVALUE ( releases[release_id] )
+			VAR g =
+			    CALCULATETABLE (
+			        guidance,
+			        REMOVEFILTERS ( releases ),
+			        guidance[actual_release_id] = rid,
+			        guidance[metric] = "revenue"
+			    )
+			VAR lo = MAXX ( g, guidance[low] )
+			VAR hi = MAXX ( g, guidance[high] )
+			RETURN IF ( ISBLANK ( lo ), "no earlier revenue guide", FORMAT ( lo, "$#,0" ) & "M – " & FORMAT ( hi, "$#,0" ) & "M" )
+		displayFolder: 4 Release deep dive
+		lineageTag: b99b2a65-723b-fbeb-f9f8-f87dfda47bc6
+
+	measure 'Delivered (revenue)' =
+			VAR v = SELECTEDVALUE ( releases[revenue_musd] )
+			RETURN IF ( ISBLANK ( v ), "n/a", FORMAT ( v, "$#,0" ) & "M" )
+		displayFolder: 4 Release deep dive
+		lineageTag: 847123ce-3839-44a3-17fa-c74edcba34c8
+
+	measure 'Result vs guide' = COALESCE ( SELECTEDVALUE ( releases[rev_outcome] ), "not scored" )
+		displayFolder: 4 Release deep dive
+		lineageTag: 524f015f-1d55-7967-5895-458ece55466a
+
+	measure 'Next-quarter guide' =
+			VAR lo = SELECTEDVALUE ( releases[next_q_rev_guide_low_musd] )
+			VAR hi = SELECTEDVALUE ( releases[next_q_rev_guide_high_musd] )
+			RETURN
+			    IF (
+			        ISBLANK ( lo ),
+			        "none given",
+			        FORMAT ( lo, "$#,0" ) & "M – " & FORMAT ( hi, "$#,0" ) & "M (" & SELECTEDVALUE ( releases[seq_guide_dir] ) & ")"
+			    )
+		displayFolder: 4 Release deep dive
+		lineageTag: 4965553c-f6fa-6e39-6445-3a17d4d7e66d
+
+	measure Tone = COALESCE ( SELECTEDVALUE ( releases[tone] ), "-" )
+		displayFolder: 4 Release deep dive
+		lineageTag: ffdb8f00-18d4-8d43-a121-0349b9f4789a
+
+	measure 'Tone evidence' = COALESCE ( SELECTEDVALUE ( releases[tone_evidence] ), "-" )
+		displayFolder: 4 Release deep dive
+		lineageTag: ab47b73b-2228-ab70-9f38-5c608360edd7
+
+	measure 'One-off items' = COALESCE ( SELECTEDVALUE ( releases[one_off_description] ), "none flagged" )
+		displayFolder: 4 Release deep dive
+		lineageTag: 828a4fea-135a-3b7a-8a32-32373a17eb58
+
+	measure 'Track record going in' =
+			VAR n = SELECTEDVALUE ( deepdive_context[prior_guides_scored] )
+			RETURN
+			    n & " earlier guides: " & SELECTEDVALUE ( deepdive_context[prior_beat] ) & " beat, "
+			        & SELECTEDVALUE ( deepdive_context[prior_met] ) & " met, "
+			        & SELECTEDVALUE ( deepdive_context[prior_missed] ) & " missed"
+		displayFolder: 4 Release deep dive
+		lineageTag: 402a4ef1-176a-9c95-fbc9-6a1377a0947e
+
+	measure 'Similar releases d20 (left out)' =
+			VAR n = SELECTEDVALUE ( deepdive_context[same_rev_outcome__tradeable_d20_SMH__n] )
+			VAR m = SELECTEDVALUE ( deepdive_context[same_rev_outcome__tradeable_d20_SMH__mean] )
+			VAR lo = SELECTEDVALUE ( deepdive_context[same_rev_outcome__tradeable_d20_SMH__ci_lo] )
+			VAR hi = SELECTEDVALUE ( deepdive_context[same_rev_outcome__tradeable_d20_SMH__ci_hi] )
+			RETURN
+			    IF (
+			        ISBLANK ( m ),
+			        "not enough data (n=" & n & ")",
+			        FORMAT ( m, "+0.0%;-0.0%" ) & " [" & FORMAT ( lo, "+0.0%;-0.0%" ) & ", "
+			            & FORMAT ( hi, "+0.0%;-0.0%" ) & "] (n=" & n & ")"
+			    )
+		displayFolder: 4 Release deep dive
+		lineageTag: a726dd0e-2316-c50b-b44c-6e649e1b7193
+
+	measure 'All releases d20 (left out)' =
+			VAR n = SELECTEDVALUE ( deepdive_context[all__tradeable_d20_SMH__n] )
+			VAR m = SELECTEDVALUE ( deepdive_context[all__tradeable_d20_SMH__mean] )
+			VAR lo = SELECTEDVALUE ( deepdive_context[all__tradeable_d20_SMH__ci_lo] )
+			VAR hi = SELECTEDVALUE ( deepdive_context[all__tradeable_d20_SMH__ci_hi] )
+			RETURN
+			    IF (
+			        ISBLANK ( m ),
+			        "not enough data (n=" & n & ")",
+			        FORMAT ( m, "+0.0%;-0.0%" ) & " [" & FORMAT ( lo, "+0.0%;-0.0%" ) & ", "
+			            & FORMAT ( hi, "+0.0%;-0.0%" ) & "] (n=" & n & ")"
+			    )
+		displayFolder: 4 Release deep dive
+		lineageTag: 96b24f58-3076-579f-94e1-d468cd68f61a
+
+	measure 'This release d20' =
+			VAR v = SELECTEDVALUE ( releases[tradeable_d20_SMH] )
+			RETURN IF ( ISBLANK ( v ), "not yet (under 20 trading days)", FORMAT ( v, "+0.0%;-0.0%" ) )
+		displayFolder: 4 Release deep dive
+		lineageTag: e6dbadbb-e1b4-abf5-92df-6fb2a874f90c
+
+	measure 'Promised: low end' = CALCULATE ( MAX ( guidance[low] ), guidance[metric] = "revenue" )
+		formatString: $#,0
+		displayFolder: 6 Company track record
+		lineageTag: 75261e6c-6bbb-c64a-3f06-222c7760c8f7
+
+	measure 'Promised: high end' = CALCULATE ( MAX ( guidance[high] ), guidance[metric] = "revenue" )
+		formatString: $#,0
+		displayFolder: 6 Company track record
+		lineageTag: 3e03d2f9-4811-f1e1-7717-c10709672f42
+
+	measure 'Delivered (actual)' = CALCULATE ( MAX ( guidance[actual_value] ), guidance[metric] = "revenue" )
+		formatString: $#,0
+		displayFolder: 6 Company track record
+		lineageTag: 3d1ec889-590d-ca7b-5558-4f4e02beac92
+
+	measure 'Surprise vs midpoint' = IF ( HASONEVALUE ( guidance[item_id] ), MAX ( guidance[surprise_vs_mid] ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 6 Company track record
+		lineageTag: 9c1c60cc-8981-1f15-1ba3-a8692a35bf8c
+
+	measure 'Company reaction total d1' = IF ( HASONEVALUE ( releases[release_id] ), SELECTEDVALUE ( releases[total_d1_SMH] ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 6 Company track record
+		lineageTag: 2318a1de-833c-5078-9e16-dbdbe0cbf0e4
+
+	measure 'Company reaction tradeable d20' = IF ( HASONEVALUE ( releases[release_id] ), SELECTEDVALUE ( releases[tradeable_d20_SMH] ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 6 Company track record
+		lineageTag: 89820996-3398-b113-4b3a-626b482acd98
+
+	measure 'Company record label' =
+			VAR c = SELECTEDVALUE ( companies[ticker], "pick one company" )
+			VAR rev = FILTER ( guidance, guidance[metric] = "revenue" )
+			VAR b = COUNTROWS ( FILTER ( rev, guidance[outcome] = "beat" ) ) + 0
+			VAR m = COUNTROWS ( FILTER ( rev, guidance[outcome] = "met" ) ) + 0
+			VAR x = COUNTROWS ( FILTER ( rev, guidance[outcome] = "missed" ) ) + 0
+			RETURN c & ": " & b & " beat, " & m & " met, " & x & " missed (n=" & ( b + m + x ) & ")"
+		displayFolder: 6 Company track record
+		lineageTag: 20e88c4e-390c-2bab-ac52-c60efd7d0410
+
+	measure 'Median revenue surprise' =
+			VAR t = FILTER ( guidance, NOT ISBLANK ( guidance[surprise_vs_mid] ) )
+			RETURN IF ( COUNTROWS ( t ) >= 10, MEDIANX ( t, guidance[surprise_vs_mid] ) )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 1 Counts
+		lineageTag: 3aa9ef8b-c2a2-9519-d67c-5157ad1dddfc
+
+	measure 'Median surprise label' =
+			VAR t = FILTER ( guidance, NOT ISBLANK ( guidance[surprise_vs_mid] ) )
+			VAR n = COUNTROWS ( t ) + 0
+			RETURN IF ( n < 10, "not enough data (n=" & n & ")", FORMAT ( [Median revenue surprise], "+0.0%;-0.0%" ) & " above the midpoint (n=" & n & ")" )
+		displayFolder: 1 Counts
+		lineageTag: 52d64640-d0be-5ca8-7a76-cc7424b81a60
+
+	measure 'Open guide label' =
+			VAR t = FILTER ( guidance, guidance[metric] = "revenue" && guidance[outcome] = "pending" )
+			VAR q = MAXX ( t, guidance[target_quarter] )
+			VAR r = FILTER ( t, guidance[target_quarter] = q )
+			VAR lo = MINX ( r, guidance[low] )
+			VAR hi = MAXX ( r, guidance[high] )
+			VAR pub = MAXX ( r, guidance[published_in_quarter] )
+			RETURN IF ( NOT HASONEVALUE ( companies[ticker] ), "Pick one company",
+			    IF ( ISBLANK ( q ), "No open revenue guide in the data",
+			        q & ": " & FORMAT ( lo, "$#,0" ) & "M to " & FORMAT ( hi, "$#,0" ) & "M (given with " & pub & " results)" ) )
+		displayFolder: 7 Next release
+		lineageTag: abe1fd9d-860f-a698-ef2e-886b1d7e833e
+
+	measure 'Open guide thresholds' =
+			VAR t = FILTER ( guidance, guidance[metric] = "revenue" && guidance[outcome] = "pending" )
+			VAR q = MAXX ( t, guidance[target_quarter] )
+			VAR r = FILTER ( t, guidance[target_quarter] = q )
+			VAR l = MINX ( r, guidance[low] )
+			VAR h = MAXX ( r, guidance[high] )
+			VAR lo = IF ( l = h, l * 0.995, l )
+			VAR hi = IF ( l = h, h * 1.005, h )
+			RETURN IF ( HASONEVALUE ( companies[ticker] ) && NOT ISBLANK ( q ),
+			    "Beat: above " & FORMAT ( hi, "$#,0" ) & "M.   Met: " & FORMAT ( lo, "$#,0" ) & "M to " & FORMAT ( hi, "$#,0" ) & "M.   Missed: below " & FORMAT ( lo, "$#,0" ) & "M." )
+		displayFolder: 7 Next release
+		lineageTag: 27e8a5ee-3674-0f29-e22a-c70e99c2746a
+
+	measure 'Last release label' =
+			VAR last = TOPN ( 1, releases, releases[filing_date], DESC )
+			VAR fp = MAXX ( last, releases[fiscal_period] )
+			VAR fd = MAXX ( last, releases[filing_date] )
+			VAR o = MAXX ( last, releases[rev_outcome] )
+			VAR d = MAXX ( last, releases[seq_guide_dir] )
+			VAR tn = MAXX ( last, releases[tone] )
+			RETURN IF ( HASONEVALUE ( companies[ticker] ),
+			    fp & " (filed " & FORMAT ( fd, "yyyy-mm-dd" ) & "): revenue " & IF ( o = "", "not scored", o ) & " vs. its guide; next-quarter guide "
+			        & IF ( d = "", "n/a", d ) & "; tone " & IF ( tn = "", "n/a", tn ) & "." )
+		displayFolder: 7 Next release
+		lineageTag: 45eab8d2-5b2a-e868-daaa-735735410c77
+
+	measure 'Revenue guides beat' = CALCULATE ( COUNTROWS ( guidance ), guidance[metric] = "revenue", guidance[outcome] = "beat" ) + 0
+		formatString: 0
+		displayFolder: 1 Counts
+		lineageTag: b21fa31f-f3b3-fd0f-a6ca-220ebfa4012e
+
+	measure 'Revenue guides met' = CALCULATE ( COUNTROWS ( guidance ), guidance[metric] = "revenue", guidance[outcome] = "met" ) + 0
+		formatString: 0
+		displayFolder: 1 Counts
+		lineageTag: a42f4de6-9bc0-6dab-e66d-b4a1c60bf566
+
+	measure 'Revenue guides missed' = CALCULATE ( COUNTROWS ( guidance ), guidance[metric] = "revenue", guidance[outcome] = "missed" ) + 0
+		formatString: 0
+		displayFolder: 1 Counts
+		lineageTag: c95b4849-2b91-8266-23e7-6aeb61cbaf9f
+
+	measure 'Close price' = IF ( HASONEVALUE ( companies[ticker] ), MAX ( prices[close] ) )
+		formatString: $#,0.00
+		displayFolder: 6 Company track record
+		lineageTag: 9a6abfeb-577e-eb2b-0348-b89c0700e7e0
+
+	measure 'Earnings day' = IF ( HASONEVALUE ( companies[ticker] ), MAX ( prices[release_close] ) )
+		formatString: $#,0.00
+		displayFolder: 6 Company track record
+		lineageTag: 343e8ae1-7740-5409-e818-a4d07fb9e4d6
+
+	measure 'Company (indexed)' = IF ( HASONEVALUE ( companies[ticker] ), MAX ( prices[index_company] ) )
+		formatString: 0
+		displayFolder: 6 Company track record
+		lineageTag: 6b367048-1774-94ce-2b76-652dffe0fe9e
+
+	measure 'SMH chip ETF (indexed)' = IF ( HASONEVALUE ( companies[ticker] ), MAX ( prices[index_bench] ) )
+		formatString: 0
+		displayFolder: 6 Company track record
+		lineageTag: 9f89f54a-d221-1fa9-e5ac-d2487b927cd4
+
+	measure 'Revenue surprise (quarter)' = MAX ( guidance[surprise_vs_mid] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 7 Next release
+		lineageTag: aa6e1316-6558-6c02-48d3-f6aa1f1cad10
+
+	measure 'Beat: total day 1' = CALCULATE ( MAX ( group_summary[display] ), group_summary[view] = "default (one-offs left out)", group_summary[dimension] = "Revenue vs. prior guide (P1)", group_summary[group] = "beat", group_summary[metric] = "Total day 1 vs SMH" )
+		displayFolder: 7 Next release
+		lineageTag: 472467e1-352a-fe81-50d8-b62ffe064de0
+
+	measure 'Beat: tradeable day 1' = CALCULATE ( MAX ( group_summary[display] ), group_summary[view] = "default (one-offs left out)", group_summary[dimension] = "Revenue vs. prior guide (P1)", group_summary[group] = "beat", group_summary[metric] = "Tradeable day 1 vs SMH" )
+		displayFolder: 7 Next release
+		lineageTag: 5f1ed036-bca9-2539-961f-6a27bf476d38
+
+	measure 'Beat: tradeable day 20' = CALCULATE ( MAX ( group_summary[display] ), group_summary[view] = "default (one-offs left out)", group_summary[dimension] = "Revenue vs. prior guide (P1)", group_summary[group] = "beat", group_summary[metric] = "Tradeable day 20 vs SMH" )
+		displayFolder: 7 Next release
+		lineageTag: 4a8662b3-f982-3fad-6783-431bf1b224f7
+
+	measure 'Met: total day 1' = CALCULATE ( MAX ( group_summary[display] ), group_summary[view] = "default (one-offs left out)", group_summary[dimension] = "Revenue vs. prior guide (P1)", group_summary[group] = "met", group_summary[metric] = "Total day 1 vs SMH" )
+		displayFolder: 7 Next release
+		lineageTag: 889c1b40-2d9d-60d4-00a6-9dc1e9e1fff8
+
+	measure 'Met: tradeable day 1' = CALCULATE ( MAX ( group_summary[display] ), group_summary[view] = "default (one-offs left out)", group_summary[dimension] = "Revenue vs. prior guide (P1)", group_summary[group] = "met", group_summary[metric] = "Tradeable day 1 vs SMH" )
+		displayFolder: 7 Next release
+		lineageTag: 6c455490-a71c-6662-fdbc-dc4c52a4c677
+
+	measure 'Met: tradeable day 20' = CALCULATE ( MAX ( group_summary[display] ), group_summary[view] = "default (one-offs left out)", group_summary[dimension] = "Revenue vs. prior guide (P1)", group_summary[group] = "met", group_summary[metric] = "Tradeable day 20 vs SMH" )
+		displayFolder: 7 Next release
+		lineageTag: c83a1b79-8c97-09f6-9cc5-215d6e60ab5a
+
+	measure 'Missed: total day 1' = CALCULATE ( MAX ( group_summary[display] ), group_summary[view] = "default (one-offs left out)", group_summary[dimension] = "Revenue vs. prior guide (P1)", group_summary[group] = "missed", group_summary[metric] = "Total day 1 vs SMH" )
+		displayFolder: 7 Next release
+		lineageTag: bd71cdfb-50cd-45d7-862c-895b6f6381dc
+
+	measure 'Missed: tradeable day 1' = CALCULATE ( MAX ( group_summary[display] ), group_summary[view] = "default (one-offs left out)", group_summary[dimension] = "Revenue vs. prior guide (P1)", group_summary[group] = "missed", group_summary[metric] = "Tradeable day 1 vs SMH" )
+		displayFolder: 7 Next release
+		lineageTag: 76733bdd-b4c3-d2b2-3a68-2ae5e6eb3cf8
+
+	measure 'Missed: tradeable day 20' = CALCULATE ( MAX ( group_summary[display] ), group_summary[view] = "default (one-offs left out)", group_summary[dimension] = "Revenue vs. prior guide (P1)", group_summary[group] = "missed", group_summary[metric] = "Tradeable day 20 vs SMH" )
+		displayFolder: 7 Next release
+		lineageTag: 9e31fd9f-0274-27fa-13c7-257110d03684
+
+	measure 'Guide up: total day 1' = CALCULATE ( MAX ( group_summary[display] ), group_summary[view] = "default (one-offs left out)", group_summary[dimension] = "Next-quarter guide direction (P2)", group_summary[group] = "up", group_summary[metric] = "Total day 1 vs SMH" )
+		displayFolder: 7 Next release
+		lineageTag: ad61fa8b-ca27-d155-2f72-3fbe88471382
+
+	measure 'Guide up: tradeable day 1' = CALCULATE ( MAX ( group_summary[display] ), group_summary[view] = "default (one-offs left out)", group_summary[dimension] = "Next-quarter guide direction (P2)", group_summary[group] = "up", group_summary[metric] = "Tradeable day 1 vs SMH" )
+		displayFolder: 7 Next release
+		lineageTag: 0c7d88dc-b68b-0772-3d6a-25530f114fbf
+
+	measure 'Guide up: tradeable day 20' = CALCULATE ( MAX ( group_summary[display] ), group_summary[view] = "default (one-offs left out)", group_summary[dimension] = "Next-quarter guide direction (P2)", group_summary[group] = "up", group_summary[metric] = "Tradeable day 20 vs SMH" )
+		displayFolder: 7 Next release
+		lineageTag: 287d6c63-a7ad-ebba-f4b2-57ad24876d04
+
+	measure 'Guide flat: total day 1' = CALCULATE ( MAX ( group_summary[display] ), group_summary[view] = "default (one-offs left out)", group_summary[dimension] = "Next-quarter guide direction (P2)", group_summary[group] = "flat", group_summary[metric] = "Total day 1 vs SMH" )
+		displayFolder: 7 Next release
+		lineageTag: 50157fe2-440d-e2fc-be5b-5eaefdbc028f
+
+	measure 'Guide flat: tradeable day 1' = CALCULATE ( MAX ( group_summary[display] ), group_summary[view] = "default (one-offs left out)", group_summary[dimension] = "Next-quarter guide direction (P2)", group_summary[group] = "flat", group_summary[metric] = "Tradeable day 1 vs SMH" )
+		displayFolder: 7 Next release
+		lineageTag: 599a3eab-cf0f-d8f4-fdbf-db4a791a0d06
+
+	measure 'Guide flat: tradeable day 20' = CALCULATE ( MAX ( group_summary[display] ), group_summary[view] = "default (one-offs left out)", group_summary[dimension] = "Next-quarter guide direction (P2)", group_summary[group] = "flat", group_summary[metric] = "Tradeable day 20 vs SMH" )
+		displayFolder: 7 Next release
+		lineageTag: 06d0e0a5-254b-b928-c991-8d05d07e26f3
+
+	measure 'Guide down: total day 1' = CALCULATE ( MAX ( group_summary[display] ), group_summary[view] = "default (one-offs left out)", group_summary[dimension] = "Next-quarter guide direction (P2)", group_summary[group] = "down", group_summary[metric] = "Total day 1 vs SMH" )
+		displayFolder: 7 Next release
+		lineageTag: 6135233b-7c35-0385-f252-06ab78c06cb3
+
+	measure 'Guide down: tradeable day 1' = CALCULATE ( MAX ( group_summary[display] ), group_summary[view] = "default (one-offs left out)", group_summary[dimension] = "Next-quarter guide direction (P2)", group_summary[group] = "down", group_summary[metric] = "Tradeable day 1 vs SMH" )
+		displayFolder: 7 Next release
+		lineageTag: 9e112601-1151-3488-6e99-3cd858869647
+
+	measure 'Guide down: tradeable day 20' = CALCULATE ( MAX ( group_summary[display] ), group_summary[view] = "default (one-offs left out)", group_summary[dimension] = "Next-quarter guide direction (P2)", group_summary[group] = "down", group_summary[metric] = "Tradeable day 20 vs SMH" )
+		displayFolder: 7 Next release
+		lineageTag: 5f10d3d4-0b44-0022-fcac-bbc3ab4ae950
+
+	measure 'Leadership events' = COUNTROWS ( leadership_events )
+		formatString: 0
+		displayFolder: 5 Leadership
+		lineageTag: e2829ad9-ff55-c4b6-f0aa-a2f293774d1b
+
+	measure 'CEO/CFO events' = CALCULATE ( [Leadership events], leadership_events[tier] = "primary" )
+		formatString: 0
+		displayFolder: 5 Leadership
+		lineageTag: 4eebb01e-7453-6a8a-573d-6974be415ff3
+
+	measure 'Guides beat before' = SUM ( leadership_events[before_beat] )
+		formatString: 0
+		displayFolder: 5 Leadership
+		lineageTag: eb0927f4-40e1-89a1-9cf1-30e88b49fd19
+
+	measure 'Guides beat after' = SUM ( leadership_events[after_beat] )
+		formatString: 0
+		displayFolder: 5 Leadership
+		lineageTag: 9ce6022d-5fa6-9583-46d8-c723c98bce5c
+
+	measure 'Guides scored before' = SUM ( leadership_events[before_guides_scored] )
+		formatString: 0
+		displayFolder: 5 Leadership
+		lineageTag: c3afeae4-06f0-fd1c-c43c-5104f7ab0064
+
+	measure 'Guides scored after' = SUM ( leadership_events[after_guides_scored] )
+		formatString: 0
+		displayFolder: 5 Leadership
+		lineageTag: c7ac8163-e98a-e21a-3251-13861deeb141
+
+	column Column1
+		dataType: string
+		isHidden
+		lineageTag: cfc433e1-41de-c1c9-cfb0-1a4634e9a77a
+		summarizeBy: none
+		sourceColumn: Column1
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Column1 = text], {})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

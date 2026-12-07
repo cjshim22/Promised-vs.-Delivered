@@ -1,0 +1,109 @@
+table group_summary
+	lineageTag: 4afa242e-0766-0665-eda1-7f4b777fab2e
+
+	column view
+		dataType: string
+		lineageTag: 856d918e-b8cd-20b1-72fc-dd5a95749fe6
+		summarizeBy: none
+		sourceColumn: view
+
+		annotation SummarizationSetBy = User
+
+	column dimension
+		dataType: string
+		lineageTag: 9f60eaf9-fc60-231b-0c52-977af5f23a0f
+		summarizeBy: none
+		sourceColumn: dimension
+
+		annotation SummarizationSetBy = User
+
+	column group
+		dataType: string
+		lineageTag: 1b2b7445-c707-7070-fa3b-653a7de76c04
+		summarizeBy: none
+		sourceColumn: group
+
+		annotation SummarizationSetBy = User
+
+	column kind
+		dataType: string
+		lineageTag: 61e43a1a-d54d-58f5-854c-a79a020e9fbc
+		summarizeBy: none
+		sourceColumn: kind
+
+		annotation SummarizationSetBy = User
+
+	column metric
+		dataType: string
+		lineageTag: a95da8ee-ef2d-6b0d-1d0e-8f9f0ae180ee
+		summarizeBy: none
+		sourceColumn: metric
+
+		annotation SummarizationSetBy = User
+
+	column n
+		dataType: int64
+		formatString: 0
+		lineageTag: 4dc9a2a1-b7eb-bdb0-3f14-8a7fbf6416ca
+		summarizeBy: none
+		sourceColumn: n
+
+		annotation SummarizationSetBy = User
+
+	column mean
+		dataType: double
+		formatString: 0.0%
+		lineageTag: eb83e049-31ca-a015-efe3-7939fea78fd8
+		summarizeBy: none
+		sourceColumn: mean
+
+		annotation SummarizationSetBy = User
+
+	column ci95_lo
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 21edc43d-2c1c-4ec2-48f0-6aec4625c38b
+		summarizeBy: none
+		sourceColumn: ci95_lo
+
+		annotation SummarizationSetBy = User
+
+	column ci95_hi
+		dataType: double
+		formatString: 0.0%
+		lineageTag: dd55a0c1-8573-59ed-44d3-08bb49db6636
+		summarizeBy: none
+		sourceColumn: ci95_hi
+
+		annotation SummarizationSetBy = User
+
+	column n_companies
+		dataType: int64
+		formatString: 0
+		lineageTag: e225b4b4-32d6-5116-7549-f67891f5ca57
+		summarizeBy: none
+		sourceColumn: n_companies
+
+		annotation SummarizationSetBy = User
+
+	column display
+		dataType: string
+		lineageTag: 0c2d9dfb-891f-3ed9-ddfe-5293ec03c778
+		summarizeBy: none
+		sourceColumn: display
+
+		annotation SummarizationSetBy = User
+
+	partition group_summary = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\group_summary.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"n", "mean", "ci95_lo", "ci95_hi", "n_companies"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"view", type text}, {"dimension", type text}, {"group", type text}, {"kind", type text}, {"metric", type text}, {"n", Int64.Type}, {"mean", type number}, {"ci95_lo", type number}, {"ci95_hi", type number}, {"n_companies", Int64.Type}, {"display", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,5 @@
+check,metric,version,companies,n_beat,n_met_or_missed,difference,ci95_lo,ci95_hi,interval_excludes_zero,display
+P1 within company (exploratory),Tradeable day 20 vs SMH,"same companies, pooled",13,49,39,-0.029137731863582095,-0.07982888347055885,0.027209712131347447,False,"-2.9% [-8.0%, +2.7%]"
+P1 within company (exploratory),Tradeable day 20 vs SMH,each company's own average removed,13,49,39,-0.01516214553905439,-0.056739657628935354,0.03426351180277941,False,"-1.5% [-5.7%, +3.4%]"
+P1 within company (exploratory),Tradeable day 1 vs SMH,"same companies, pooled",14,52,46,-0.019634523136485157,-0.03753650645811811,-0.0008371958244292486,True,"-2.0% [-3.8%, -0.1%]"
+P1 within company (exploratory),Tradeable day 1 vs SMH,each company's own average removed,14,52,46,-0.012017757986807596,-0.031305780562033904,0.006225209970241093,False,"-1.2% [-3.1%, +0.6%]"

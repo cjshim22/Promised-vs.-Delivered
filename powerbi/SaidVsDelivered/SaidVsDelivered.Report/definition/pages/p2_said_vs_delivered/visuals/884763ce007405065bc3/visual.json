@@ -1,0 +1,224 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "884763ce007405065bc3",
+  "position": {
+    "x": 232,
+    "y": 1162,
+    "z": 8000,
+    "height": 460,
+    "width": 1248,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "ticker"
+                }
+              },
+              "queryRef": "guidance.ticker",
+              "nativeQueryRef": "ticker",
+              "displayName": "Ticker"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "published_in_quarter"
+                }
+              },
+              "queryRef": "guidance.published_in_quarter",
+              "nativeQueryRef": "published_in_quarter",
+              "displayName": "Published in"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "metric"
+                }
+              },
+              "queryRef": "guidance.metric",
+              "nativeQueryRef": "metric",
+              "displayName": "Metric"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "basis"
+                }
+              },
+              "queryRef": "guidance.basis",
+              "nativeQueryRef": "basis",
+              "displayName": "Basis"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "low"
+                }
+              },
+              "queryRef": "guidance.low",
+              "nativeQueryRef": "low",
+              "displayName": "Promised: low"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "high"
+                }
+              },
+              "queryRef": "guidance.high",
+              "nativeQueryRef": "high",
+              "displayName": "Promised: high"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "actual_value"
+                }
+              },
+              "queryRef": "guidance.actual_value",
+              "nativeQueryRef": "actual_value",
+              "displayName": "Delivered: actual"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "surprise_vs_mid"
+                }
+              },
+              "queryRef": "guidance.surprise_vs_mid",
+              "nativeQueryRef": "surprise_vs_mid",
+              "displayName": "Delivered vs. middle of promise"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "outcome"
+                }
+              },
+              "queryRef": "guidance.outcome",
+              "nativeQueryRef": "outcome",
+              "displayName": "Result"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "note"
+                }
+              },
+              "queryRef": "guidance.note",
+              "nativeQueryRef": "note",
+              "displayName": "Note"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Every guide and how it turned out (filtered by the Company slicer)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

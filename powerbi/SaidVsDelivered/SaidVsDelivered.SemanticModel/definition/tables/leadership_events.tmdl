@@ -1,0 +1,208 @@
+table leadership_events
+	lineageTag: ecf0a250-3f4f-7f7c-35d2-247ef23a5197
+
+	column event_id
+		dataType: string
+		lineageTag: 17d80bcc-e225-77d6-a610-2ed37cff3853
+		summarizeBy: none
+		sourceColumn: event_id
+
+		annotation SummarizationSetBy = User
+
+	column ticker
+		dataType: string
+		lineageTag: 7000fbd9-379c-fd85-e75f-ac54d666784b
+		summarizeBy: none
+		sourceColumn: ticker
+
+		annotation SummarizationSetBy = User
+
+	column filing_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 224a5377-ce4c-790b-ee86-be67b945a09a
+		summarizeBy: none
+		sourceColumn: filing_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column tier
+		dataType: string
+		lineageTag: 0e3ee3e0-c6cf-e16c-0c48-ca97a232f414
+		summarizeBy: none
+		sourceColumn: tier
+
+		annotation SummarizationSetBy = User
+
+	column label
+		dataType: string
+		lineageTag: 80a5d17a-1960-81aa-77c1-804a18df2284
+		summarizeBy: none
+		sourceColumn: label
+
+		annotation SummarizationSetBy = User
+
+	column summary
+		dataType: string
+		lineageTag: d9ce35a4-3db9-9b5f-ec15-aad35bbd386f
+		summarizeBy: none
+		sourceColumn: summary
+
+		annotation SummarizationSetBy = User
+
+	column n_changes
+		dataType: int64
+		formatString: 0
+		lineageTag: cb7b5b44-ea2d-63cf-a6b1-be16a0f2930b
+		summarizeBy: none
+		sourceColumn: n_changes
+
+		annotation SummarizationSetBy = User
+
+	column announce_total_d0_SMH
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 961b4534-7992-b0f3-929e-c799b917d496
+		summarizeBy: none
+		sourceColumn: announce_total_d0_SMH
+
+		annotation SummarizationSetBy = User
+
+	column announce_total_d1_SMH
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 11be95b3-55d7-ba18-4ddd-daa128e84036
+		summarizeBy: none
+		sourceColumn: announce_total_d1_SMH
+
+		annotation SummarizationSetBy = User
+
+	column announce_confounded_by_earnings
+		dataType: boolean
+		lineageTag: 24efb235-dc62-5e71-4010-7b03b9bc34cd
+		summarizeBy: none
+		sourceColumn: announce_confounded_by_earnings
+
+		annotation SummarizationSetBy = User
+
+	column before_releases
+		dataType: int64
+		formatString: 0
+		lineageTag: 93d5f016-5c00-5dbc-fe0f-5734ca2b40bd
+		summarizeBy: none
+		sourceColumn: before_releases
+
+		annotation SummarizationSetBy = User
+
+	column before_guides_scored
+		dataType: int64
+		formatString: 0
+		lineageTag: e1fa501e-e52e-122b-9f2d-ddb43aa90ee1
+		summarizeBy: none
+		sourceColumn: before_guides_scored
+
+		annotation SummarizationSetBy = User
+
+	column before_beat
+		dataType: int64
+		formatString: 0
+		lineageTag: 88041d84-d8e5-ee27-7214-82cf83ff4d89
+		summarizeBy: none
+		sourceColumn: before_beat
+
+		annotation SummarizationSetBy = User
+
+	column before_met
+		dataType: int64
+		formatString: 0
+		lineageTag: 09949b76-b2a6-956c-ed54-27cb010aa9af
+		summarizeBy: none
+		sourceColumn: before_met
+
+		annotation SummarizationSetBy = User
+
+	column before_missed
+		dataType: int64
+		formatString: 0
+		lineageTag: a02ed7ed-77e7-60fe-751b-e72f3a15fd05
+		summarizeBy: none
+		sourceColumn: before_missed
+
+		annotation SummarizationSetBy = User
+
+	column before_tone
+		dataType: string
+		lineageTag: 5d0076b0-4e2f-2b85-99f6-db88476bb4ac
+		summarizeBy: none
+		sourceColumn: before_tone
+
+		annotation SummarizationSetBy = User
+
+	column after_releases
+		dataType: int64
+		formatString: 0
+		lineageTag: f4a5d63e-d77a-a36b-bad3-0c6f41f62f5b
+		summarizeBy: none
+		sourceColumn: after_releases
+
+		annotation SummarizationSetBy = User
+
+	column after_guides_scored
+		dataType: int64
+		formatString: 0
+		lineageTag: 96be0c23-5414-bedc-2f65-bfdc51b38a8f
+		summarizeBy: none
+		sourceColumn: after_guides_scored
+
+		annotation SummarizationSetBy = User
+
+	column after_beat
+		dataType: int64
+		formatString: 0
+		lineageTag: cd056852-c4f8-97b8-36f9-6feef8fa583a
+		summarizeBy: none
+		sourceColumn: after_beat
+
+		annotation SummarizationSetBy = User
+
+	column after_met
+		dataType: int64
+		formatString: 0
+		lineageTag: 2444c059-7626-ffdf-eaed-8923093451c2
+		summarizeBy: none
+		sourceColumn: after_met
+
+		annotation SummarizationSetBy = User
+
+	column after_missed
+		dataType: int64
+		formatString: 0
+		lineageTag: d820d9d9-849a-5421-5c7d-cb1a71fd589b
+		summarizeBy: none
+		sourceColumn: after_missed
+
+		annotation SummarizationSetBy = User
+
+	column after_tone
+		dataType: string
+		lineageTag: 82027d60-3e04-000d-e506-6cb955b4ffde
+		summarizeBy: none
+		sourceColumn: after_tone
+
+		annotation SummarizationSetBy = User
+
+	partition leadership_events = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\leadership_events.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"filing_date", "n_changes", "announce_total_d0_SMH", "announce_total_d1_SMH", "announce_confounded_by_earnings", "before_releases", "before_guides_scored", "before_beat", "before_met", "before_missed", "after_releases", "after_guides_scored", "after_beat", "after_met", "after_missed"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"event_id", type text}, {"ticker", type text}, {"filing_date", type date}, {"tier", type text}, {"label", type text}, {"summary", type text}, {"n_changes", Int64.Type}, {"announce_total_d0_SMH", type number}, {"announce_total_d1_SMH", type number}, {"announce_confounded_by_earnings", type logical}, {"before_releases", Int64.Type}, {"before_guides_scored", Int64.Type}, {"before_beat", Int64.Type}, {"before_met", Int64.Type}, {"before_missed", Int64.Type}, {"before_tone", type text}, {"after_releases", Int64.Type}, {"after_guides_scored", Int64.Type}, {"after_beat", Int64.Type}, {"after_met", Int64.Type}, {"after_missed", Int64.Type}, {"after_tone", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

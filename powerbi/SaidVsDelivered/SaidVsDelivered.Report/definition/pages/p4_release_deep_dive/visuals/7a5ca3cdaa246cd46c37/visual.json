@@ -1,0 +1,179 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "7a5ca3cdaa246cd46c37",
+  "position": {
+    "x": 232,
+    "y": 674,
+    "z": 9000,
+    "height": 330,
+    "width": 1248,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "metric"
+                }
+              },
+              "queryRef": "guidance.metric",
+              "nativeQueryRef": "metric",
+              "displayName": "Metric"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "basis"
+                }
+              },
+              "queryRef": "guidance.basis",
+              "nativeQueryRef": "basis",
+              "displayName": "Basis"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "period"
+                }
+              },
+              "queryRef": "guidance.period",
+              "nativeQueryRef": "period",
+              "displayName": "Period"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "low"
+                }
+              },
+              "queryRef": "guidance.low",
+              "nativeQueryRef": "low",
+              "displayName": "Low"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "high"
+                }
+              },
+              "queryRef": "guidance.high",
+              "nativeQueryRef": "high",
+              "displayName": "High"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "outcome"
+                }
+              },
+              "queryRef": "guidance.outcome",
+              "nativeQueryRef": "outcome",
+              "displayName": "Outcome"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "note"
+                }
+              },
+              "queryRef": "guidance.note",
+              "nativeQueryRef": "note",
+              "displayName": "Note"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Guidance given in this release'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

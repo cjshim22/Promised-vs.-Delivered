@@ -1,0 +1,32 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_ProTooling = ["DevMode"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["DataFolder", "companies", "releases", "headline_results", "primary_differences", "group_summary", "company_scorecard", "guidance", "deepdive_context", "leadership_events", "leadership_timeline", "leadership_changes", "data_dictionary", "exploratory_checks", "prices", "_Measures"]
+
+ref table companies
+ref table releases
+ref table headline_results
+ref table primary_differences
+ref table group_summary
+ref table company_scorecard
+ref table guidance
+ref table deepdive_context
+ref table leadership_events
+ref table leadership_timeline
+ref table leadership_changes
+ref table data_dictionary
+ref table exploratory_checks
+ref table prices
+ref table _Measures
+
+ref cultureInfo en-US
+

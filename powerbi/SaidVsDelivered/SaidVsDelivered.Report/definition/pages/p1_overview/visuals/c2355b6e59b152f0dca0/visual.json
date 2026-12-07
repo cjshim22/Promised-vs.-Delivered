@@ -1,0 +1,221 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "c2355b6e59b152f0dca0",
+  "position": {
+    "x": 232,
+    "y": 608,
+    "z": 7000,
+    "height": 230,
+    "width": 1248,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "headline_results"
+                    }
+                  },
+                  "Property": "question"
+                }
+              },
+              "queryRef": "headline_results.question",
+              "nativeQueryRef": "question",
+              "displayName": "Question"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "headline_results"
+                    }
+                  },
+                  "Property": "result"
+                }
+              },
+              "queryRef": "headline_results.result",
+              "nativeQueryRef": "result",
+              "displayName": "What we measured"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "headline_results"
+                    }
+                  },
+                  "Property": "display"
+                }
+              },
+              "queryRef": "headline_results.display",
+              "nativeQueryRef": "display",
+              "displayName": "Result [likely range]"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "headline_results"
+                    }
+                  },
+                  "Property": "n"
+                }
+              },
+              "queryRef": "headline_results.n",
+              "nativeQueryRef": "n",
+              "displayName": "Cases (n)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "headline_results"
+                    }
+                  },
+                  "Property": "interval_excludes_zero"
+                }
+              },
+              "queryRef": "headline_results.interval_excludes_zero",
+              "nativeQueryRef": "interval_excludes_zero",
+              "displayName": "Clear result?"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "80.0D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "headline_results.question"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "620.0D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "headline_results.result"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "230.0D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "headline_results.display"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "100.0D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "headline_results.n"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "110.0D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "headline_results.interval_excludes_zero"
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'The three questions in detail (a result is clear when its likely range does not include 0%)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

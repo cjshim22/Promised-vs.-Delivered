@@ -1,0 +1,102 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "7640964aed4643e0afb0",
+  "position": {
+    "x": 232,
+    "y": 186,
+    "z": 4000,
+    "height": 230,
+    "width": 620,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "multiRowCard",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Promised (guide given last quarter)"
+                }
+              },
+              "queryRef": "_Measures.Promised (guide given last quarter)",
+              "nativeQueryRef": "Promised (guide given last quarter)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Delivered (revenue)"
+                }
+              },
+              "queryRef": "_Measures.Delivered (revenue)",
+              "nativeQueryRef": "Delivered (revenue)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Result vs guide"
+                }
+              },
+              "queryRef": "_Measures.Result vs guide",
+              "nativeQueryRef": "Result vs guide"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Next-quarter guide"
+                }
+              },
+              "queryRef": "_Measures.Next-quarter guide",
+              "nativeQueryRef": "Next-quarter guide"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Promised vs. delivered'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

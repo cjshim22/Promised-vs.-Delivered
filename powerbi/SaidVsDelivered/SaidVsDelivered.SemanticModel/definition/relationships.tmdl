@@ -1,0 +1,34 @@
+relationship 30869b93-96f7-678d-5e7f-d8a2c039ff7a
+	fromColumn: releases.ticker
+	toColumn: companies.ticker
+
+relationship 1a5e8ded-363f-e79b-bd0e-7d0336383f7b
+	fromColumn: company_scorecard.ticker
+	toColumn: companies.ticker
+
+relationship 2a2e5084-c8c9-9a50-7b08-e2838f104523
+	fromColumn: leadership_events.ticker
+	toColumn: companies.ticker
+
+relationship 42fffa2a-db1c-0540-de91-852229659dd6
+	fromColumn: leadership_timeline.ticker
+	toColumn: companies.ticker
+
+relationship c24ea1a4-5b1d-2bb8-ec0d-35e509f99c86
+	fromColumn: leadership_changes.ticker
+	toColumn: companies.ticker
+
+relationship cd829598-f370-7946-fb96-bf42889f0d9b
+	fromCardinality: one
+	crossFilteringBehavior: bothDirections
+	fromColumn: deepdive_context.release_id
+	toColumn: releases.release_id
+
+relationship cb577470-72f9-edd2-dd64-e5d6c075d1cc
+	fromColumn: guidance.release_id
+	toColumn: releases.release_id
+
+relationship c6fdfd08-d1b0-000b-e68f-03013846ce42
+	fromColumn: prices.ticker
+	toColumn: companies.ticker
+

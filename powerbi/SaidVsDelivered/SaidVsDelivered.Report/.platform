@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "SaidVsDelivered"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "bdfb14ab-a080-4c17-8eeb-8a30ab8bac44"
+  }
+}

@@ -1,0 +1,131 @@
+table leadership_changes
+	lineageTag: 4e07c0b9-9f13-03c6-0f5d-2234c45bf9df
+
+	column ticker
+		dataType: string
+		lineageTag: 76ffddca-a571-d815-566e-31cfa14a838e
+		summarizeBy: none
+		sourceColumn: ticker
+
+		annotation SummarizationSetBy = User
+
+	column filing_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: bd6ce1a4-9a2e-9493-3d36-10f700bfc63c
+		summarizeBy: none
+		sourceColumn: filing_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column accession
+		dataType: string
+		lineageTag: 7fe17277-eafe-3a08-8206-55fb85862568
+		summarizeBy: none
+		sourceColumn: accession
+
+		annotation SummarizationSetBy = User
+
+	column event_tier
+		dataType: string
+		lineageTag: 4feed9f6-a25a-4ec1-a973-033a0bed9a33
+		summarizeBy: none
+		sourceColumn: event_tier
+
+		annotation SummarizationSetBy = User
+
+	column person
+		dataType: string
+		lineageTag: 8e4042ea-229d-f28e-f6c9-382ef78907c4
+		summarizeBy: none
+		sourceColumn: person
+
+		annotation SummarizationSetBy = User
+
+	column roles
+		dataType: string
+		lineageTag: 371eb7d1-969f-0f6c-b67d-5cfdccd7afc6
+		summarizeBy: none
+		sourceColumn: roles
+
+		annotation SummarizationSetBy = User
+
+	column change
+		dataType: string
+		lineageTag: 05b74db3-cd5c-3e98-2f3e-769e16d43f28
+		summarizeBy: none
+		sourceColumn: change
+
+		annotation SummarizationSetBy = User
+
+	column interim
+		dataType: string
+		lineageTag: 7fdfc1b2-2dc0-5f63-7493-b9b17c85a3af
+		summarizeBy: none
+		sourceColumn: interim
+
+		annotation SummarizationSetBy = User
+
+	column origin
+		dataType: string
+		lineageTag: 247c6a38-06ce-9ff3-6a74-a7dba6670551
+		summarizeBy: none
+		sourceColumn: origin
+
+		annotation SummarizationSetBy = User
+
+	column timing
+		dataType: string
+		lineageTag: 815edbd3-40aa-bc93-2010-b5a4ad569bb6
+		summarizeBy: none
+		sourceColumn: timing
+
+		annotation SummarizationSetBy = User
+
+	column effective_date
+		dataType: string
+		lineageTag: 0169aa04-ee9d-803f-52b5-d6fffa9151a1
+		summarizeBy: none
+		sourceColumn: effective_date
+
+		annotation SummarizationSetBy = User
+
+	column reason_stated
+		dataType: string
+		lineageTag: 06af73cd-bff0-44a3-f411-4ef699bd8367
+		summarizeBy: none
+		sourceColumn: reason_stated
+
+		annotation SummarizationSetBy = User
+
+	column change_tier
+		dataType: string
+		lineageTag: b6b2d351-997c-5368-7cbe-f25ee9d5a31b
+		summarizeBy: none
+		sourceColumn: change_tier
+
+		annotation SummarizationSetBy = User
+
+	column label
+		dataType: string
+		lineageTag: c692d773-7fac-fc9e-e238-9c4ed74d6fd9
+		summarizeBy: none
+		sourceColumn: label
+
+		annotation SummarizationSetBy = User
+
+	partition leadership_changes = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\leadership_changes.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"filing_date"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"ticker", type text}, {"filing_date", type date}, {"accession", type text}, {"event_tier", type text}, {"person", type text}, {"roles", type text}, {"change", type text}, {"interim", type text}, {"origin", type text}, {"timing", type text}, {"effective_date", type text}, {"reason_stated", type text}, {"change_tier", type text}, {"label", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,102 @@
+table company_scorecard
+	lineageTag: b8834ecb-c912-7a55-0549-9659261ca3f4
+
+	column ticker
+		dataType: string
+		lineageTag: e31ba204-ea97-833f-d639-96c7def278bf
+		summarizeBy: none
+		sourceColumn: ticker
+
+		annotation SummarizationSetBy = User
+
+	column metric
+		dataType: string
+		lineageTag: 3a34b6ad-abb8-08d5-f443-f329cb26d174
+		summarizeBy: none
+		sourceColumn: metric
+
+		annotation SummarizationSetBy = User
+
+	column basis
+		dataType: string
+		lineageTag: fd0c159c-77f6-7808-42a7-75d68fb08d4b
+		summarizeBy: none
+		sourceColumn: basis
+
+		annotation SummarizationSetBy = User
+
+	column n_scored
+		dataType: int64
+		formatString: 0
+		lineageTag: 53eda419-d84a-1bda-5ab2-f662e8146890
+		summarizeBy: none
+		sourceColumn: n_scored
+
+		annotation SummarizationSetBy = User
+
+	column beat
+		dataType: int64
+		formatString: 0
+		lineageTag: 05e33aef-81d9-a316-2b4e-74488278a32e
+		summarizeBy: none
+		sourceColumn: beat
+
+		annotation SummarizationSetBy = User
+
+	column met
+		dataType: int64
+		formatString: 0
+		lineageTag: 7c7700a3-dab0-d91e-317f-14d94754ee4b
+		summarizeBy: none
+		sourceColumn: met
+
+		annotation SummarizationSetBy = User
+
+	column missed
+		dataType: int64
+		formatString: 0
+		lineageTag: 76c9eab6-62b1-6d4d-3447-a08eac619c4a
+		summarizeBy: none
+		sourceColumn: missed
+
+		annotation SummarizationSetBy = User
+
+	column beat_rate
+		dataType: string
+		formatString: 0.0%
+		lineageTag: b22efcc9-a495-8e44-7526-2d47b1efbfe0
+		summarizeBy: none
+		sourceColumn: beat_rate
+
+		annotation SummarizationSetBy = User
+
+	column met_or_beat_rate
+		dataType: string
+		formatString: 0.0%
+		lineageTag: cada4c9e-34c5-8ec7-2033-fe50d0bb2105
+		summarizeBy: none
+		sourceColumn: met_or_beat_rate
+
+		annotation SummarizationSetBy = User
+
+	column data_note
+		dataType: string
+		lineageTag: 8b17d5e2-4450-e0b1-c0c5-4f83bbed5bea
+		summarizeBy: none
+		sourceColumn: data_note
+
+		annotation SummarizationSetBy = User
+
+	partition company_scorecard = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\company_scorecard.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"n_scored", "beat", "met", "missed"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"ticker", type text}, {"metric", type text}, {"basis", type text}, {"n_scored", Int64.Type}, {"beat", Int64.Type}, {"met", Int64.Type}, {"missed", Int64.Type}, {"beat_rate", type text}, {"met_or_beat_rate", type text}, {"data_note", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

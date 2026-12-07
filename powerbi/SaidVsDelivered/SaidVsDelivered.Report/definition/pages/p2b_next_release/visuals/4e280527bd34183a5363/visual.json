@@ -1,0 +1,88 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "4e280527bd34183a5363",
+  "position": {
+    "x": 652,
+    "y": 680,
+    "z": 10000,
+    "height": 200,
+    "width": 408,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "multiRowCard",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "[Met: total day 1]"
+                }
+              },
+              "queryRef": "_Measures.[Met: total day 1]",
+              "nativeQueryRef": "[Met: total day 1]"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "[Met: tradeable day 1]"
+                }
+              },
+              "queryRef": "_Measures.[Met: tradeable day 1]",
+              "nativeQueryRef": "[Met: tradeable day 1]"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "[Met: tradeable day 20]"
+                }
+              },
+              "queryRef": "_Measures.[Met: tradeable day 20]",
+              "nativeQueryRef": "[Met: tradeable day 20]"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Past releases that met their guide'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

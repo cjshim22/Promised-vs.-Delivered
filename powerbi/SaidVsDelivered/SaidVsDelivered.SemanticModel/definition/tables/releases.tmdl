@@ -1,0 +1,336 @@
+table releases
+	lineageTag: a293e248-4b7b-96b1-84f2-8073b2f12712
+
+	column release_id
+		dataType: string
+		lineageTag: 502dab3c-1d71-7204-23f1-5967aa779cbc
+		summarizeBy: none
+		sourceColumn: release_id
+
+		annotation SummarizationSetBy = User
+
+	column ticker
+		dataType: string
+		lineageTag: 10c9b425-86ae-edc5-0ec3-f0aa0bc38b84
+		summarizeBy: none
+		sourceColumn: ticker
+
+		annotation SummarizationSetBy = User
+
+	column release_label
+		dataType: string
+		lineageTag: ac1905d6-94e4-58ab-f489-71e9e10894f0
+		summarizeBy: none
+		sourceColumn: release_label
+
+		annotation SummarizationSetBy = User
+
+	column filing_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 44b3a409-b7dc-743a-9a6c-be7519aa88f9
+		summarizeBy: none
+		sourceColumn: filing_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column acceptance_et
+		dataType: string
+		lineageTag: e3f26f3a-c7ab-58b1-fc1c-67ca10a4a8a1
+		summarizeBy: none
+		sourceColumn: acceptance_et
+
+		annotation SummarizationSetBy = User
+
+	column session
+		dataType: string
+		lineageTag: c18e1343-b8f4-82be-16d5-412359d39316
+		summarizeBy: none
+		sourceColumn: session
+
+		annotation SummarizationSetBy = User
+
+	column timing_flag
+		dataType: string
+		lineageTag: 7465c1e9-736a-773b-5f37-6cfba89dfd0f
+		summarizeBy: none
+		sourceColumn: timing_flag
+
+		annotation SummarizationSetBy = User
+
+	column day0
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 15a9c0b8-1fa0-5198-b117-69b956fc4caf
+		summarizeBy: none
+		sourceColumn: day0
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column segment
+		dataType: string
+		lineageTag: fbe7b768-3031-add7-a3c7-b42eebb8b1b1
+		summarizeBy: none
+		sourceColumn: segment
+
+		annotation SummarizationSetBy = User
+
+	column fiscal_period
+		dataType: string
+		lineageTag: c2e03d69-3b95-d606-3c7a-fd295aa94b27
+		summarizeBy: none
+		sourceColumn: fiscal_period
+
+		annotation SummarizationSetBy = User
+
+	column revenue_musd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b1ccd297-02b5-ff18-c766-d84e287b059e
+		summarizeBy: none
+		sourceColumn: revenue_musd
+
+		annotation SummarizationSetBy = User
+
+	column gross_margin_gaap_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d7b84878-5d6c-b4e0-9681-aa0dc7798b4e
+		summarizeBy: none
+		sourceColumn: gross_margin_gaap_pct
+
+		annotation SummarizationSetBy = User
+
+	column eps_diluted_gaap
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b00b7629-2e67-2cc4-b605-2cd1abe8112c
+		summarizeBy: none
+		sourceColumn: eps_diluted_gaap
+
+		annotation SummarizationSetBy = User
+
+	column eps_diluted_non_gaap
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0f486a38-def5-1315-9d24-3eefed831058
+		summarizeBy: none
+		sourceColumn: eps_diluted_non_gaap
+
+		annotation SummarizationSetBy = User
+
+	column rev_outcome
+		dataType: string
+		lineageTag: 1fef4eca-2183-3bbe-2104-80c01c874f60
+		summarizeBy: none
+		sourceColumn: rev_outcome
+
+		annotation SummarizationSetBy = User
+
+	column next_q_rev_guide_low_musd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4cd7d7b1-b83b-222b-b846-4a3803bc1e99
+		summarizeBy: none
+		sourceColumn: next_q_rev_guide_low_musd
+
+		annotation SummarizationSetBy = User
+
+	column next_q_rev_guide_high_musd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 32cbdef5-b92d-9485-7e3c-216c0d365fda
+		summarizeBy: none
+		sourceColumn: next_q_rev_guide_high_musd
+
+		annotation SummarizationSetBy = User
+
+	column next_q_rev_guide_mid_musd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 770a71a7-5448-52dd-3a95-f231db67db6a
+		summarizeBy: none
+		sourceColumn: next_q_rev_guide_mid_musd
+
+		annotation SummarizationSetBy = User
+
+	column seq_guide_dir
+		dataType: string
+		lineageTag: 68f2eb23-686c-a08d-48dd-ad4805e3ab4a
+		summarizeBy: none
+		sourceColumn: seq_guide_dir
+
+		annotation SummarizationSetBy = User
+
+	column guidance_direction_claude
+		dataType: string
+		lineageTag: 58712d19-bd13-0fd4-6843-54114d006048
+		summarizeBy: none
+		sourceColumn: guidance_direction_claude
+
+		annotation SummarizationSetBy = User
+
+	column tone
+		dataType: string
+		lineageTag: a190c4e4-e323-63a4-748d-9f7c22e458a0
+		summarizeBy: none
+		sourceColumn: tone
+
+		annotation SummarizationSetBy = User
+
+	column tone_evidence
+		dataType: string
+		lineageTag: cf5a1bb8-4d67-63d6-8bf4-433e98c1f9b1
+		summarizeBy: none
+		sourceColumn: tone_evidence
+
+		annotation SummarizationSetBy = User
+
+	column one_off
+		dataType: boolean
+		lineageTag: 88a396c7-3d49-b7ce-dab7-69a34c422829
+		summarizeBy: none
+		sourceColumn: one_off
+
+		annotation SummarizationSetBy = User
+
+	column one_off_claude
+		dataType: boolean
+		lineageTag: 23c82b9b-0f74-5bb5-c2e6-b380e2c0320c
+		summarizeBy: none
+		sourceColumn: one_off_claude
+
+		annotation SummarizationSetBy = User
+
+	column one_off_description
+		dataType: string
+		lineageTag: 0df3bb4f-dd42-e7bc-c831-e33b201fc2d2
+		summarizeBy: none
+		sourceColumn: one_off_description
+
+		annotation SummarizationSetBy = User
+
+	column in_default_sample
+		dataType: boolean
+		lineageTag: acd27d14-2fdb-624f-c291-205d87cfad79
+		summarizeBy: none
+		sourceColumn: in_default_sample
+
+		annotation SummarizationSetBy = User
+
+	column volume_ratio
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c7ac5619-161b-ff0b-d833-9af2300e836d
+		summarizeBy: none
+		sourceColumn: volume_ratio
+
+		annotation SummarizationSetBy = User
+
+	column total_d1_SMH
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 446fcae2-8218-44d6-02cd-845e88d80435
+		summarizeBy: none
+		sourceColumn: total_d1_SMH
+
+		annotation SummarizationSetBy = User
+
+	column tradeable_d1_SMH
+		dataType: double
+		formatString: 0.0%
+		lineageTag: eb5dcbdf-2e55-ee84-9702-9dd55bdd93ec
+		summarizeBy: none
+		sourceColumn: tradeable_d1_SMH
+
+		annotation SummarizationSetBy = User
+
+	column gap_d1_SMH
+		dataType: double
+		formatString: 0.0%
+		lineageTag: f31d4948-020d-a588-9a9a-3f1ed3ba8c73
+		summarizeBy: none
+		sourceColumn: gap_d1_SMH
+
+		annotation SummarizationSetBy = User
+
+	column total_d20_SMH
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 5251fd8f-9fd0-b64b-f029-49641efa6f00
+		summarizeBy: none
+		sourceColumn: total_d20_SMH
+
+		annotation SummarizationSetBy = User
+
+	column tradeable_d20_SMH
+		dataType: double
+		formatString: 0.0%
+		lineageTag: b5e32a8d-9a46-4706-2dbf-07dc677866b4
+		summarizeBy: none
+		sourceColumn: tradeable_d20_SMH
+
+		annotation SummarizationSetBy = User
+
+	column total_d1_SPY
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 8846d9be-e1fc-02d9-445c-a8af708d795a
+		summarizeBy: none
+		sourceColumn: total_d1_SPY
+
+		annotation SummarizationSetBy = User
+
+	column tradeable_d1_SPY
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 7b142991-6e97-5391-e072-b8765ae888b8
+		summarizeBy: none
+		sourceColumn: tradeable_d1_SPY
+
+		annotation SummarizationSetBy = User
+
+	column total_d20_SPY
+		dataType: double
+		formatString: 0.0%
+		lineageTag: efb29b27-8fe2-9195-0e5a-9cbfb19c1501
+		summarizeBy: none
+		sourceColumn: total_d20_SPY
+
+		annotation SummarizationSetBy = User
+
+	column tradeable_d20_SPY
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 8ac6d1dd-ab4e-2a3e-77f2-65d29fb13f50
+		summarizeBy: none
+		sourceColumn: tradeable_d20_SPY
+
+		annotation SummarizationSetBy = User
+
+	column exhibit_url
+		dataType: string
+		lineageTag: ec15975c-9d9d-d270-c56a-618005e0f504
+		summarizeBy: none
+		sourceColumn: exhibit_url
+		dataCategory: WebUrl
+
+		annotation SummarizationSetBy = User
+
+	partition releases = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\releases.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"filing_date", "day0", "revenue_musd", "gross_margin_gaap_pct", "eps_diluted_gaap", "eps_diluted_non_gaap", "next_q_rev_guide_low_musd", "next_q_rev_guide_high_musd", "next_q_rev_guide_mid_musd", "one_off", "one_off_claude", "in_default_sample", "volume_ratio", "total_d1_SMH", "tradeable_d1_SMH", "gap_d1_SMH", "total_d20_SMH", "tradeable_d20_SMH", "total_d1_SPY", "tradeable_d1_SPY", "total_d20_SPY", "tradeable_d20_SPY"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"release_id", type text}, {"ticker", type text}, {"release_label", type text}, {"filing_date", type date}, {"acceptance_et", type text}, {"session", type text}, {"timing_flag", type text}, {"day0", type date}, {"segment", type text}, {"fiscal_period", type text}, {"revenue_musd", type number}, {"gross_margin_gaap_pct", type number}, {"eps_diluted_gaap", type number}, {"eps_diluted_non_gaap", type number}, {"rev_outcome", type text}, {"next_q_rev_guide_low_musd", type number}, {"next_q_rev_guide_high_musd", type number}, {"next_q_rev_guide_mid_musd", type number}, {"seq_guide_dir", type text}, {"guidance_direction_claude", type text}, {"tone", type text}, {"tone_evidence", type text}, {"one_off", type logical}, {"one_off_claude", type logical}, {"one_off_description", type text}, {"in_default_sample", type logical}, {"volume_ratio", type number}, {"total_d1_SMH", type number}, {"tradeable_d1_SMH", type number}, {"gap_d1_SMH", type number}, {"total_d20_SMH", type number}, {"tradeable_d20_SMH", type number}, {"total_d1_SPY", type number}, {"tradeable_d1_SPY", type number}, {"total_d20_SPY", type number}, {"tradeable_d20_SPY", type number}, {"exhibit_url", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

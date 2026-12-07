@@ -1,0 +1,105 @@
+release_id,claude_flag,counts_as_major,reason,charge_pct_of_revenue
+AMAT_0000006951-25-000005,$644 million income tax expense ($0.79 per diluted share) from remeasurement of deferred tax assets due to new Singapore tax incentive agreements,no,tax item: not an event type on the methodology list,
+AMAT_0000006951-25-000032,$410 million valuation allowance against deferred tax assets (corporate alternative minimum tax credits) recorded in the quarter,no,tax item: not on the list,
+AMAT_0001628280-25-051998,Restructuring charges of $181 million related to a workforce reduction plan announced in Q4 FY2025,no,restructuring under 5% of quarterly revenue,2.7%
+AMAT_0001628280-26-007661,$253 million legal settlement with U.S. Commerce Department BIS over export controls compliance matter,no,legal settlement under 5% of quarterly revenue,3.6%
+AMAT_0001628280-26-035071,Agreement to acquire ASMPT's NEXX business; the six-month results include a $253 million BIS export-controls legal settlement (booked in the prior quarter),no,small acquisition; settlement was booked the prior quarter,
+AMAT_0001628280-26-073360,Accelerated share purchase agreement to raise investment in Besi to approximately 20 percent of its outstanding shares,no,"minority investment, not an acquisition",
+AMD_0000002488-24-000161,Agreement to acquire ZT Systems (expected to close in first half of 2025); completed acquisition of Silo AI,yes,"large acquisition announced (ZT Systems, ~$4.9B)",
+AMD_0000002488-25-000009,Restructuring charges of $186 million (2024 Restructuring Plan); pending ZT Systems acquisition,no,restructuring under 5% of revenue; acquisition already counted when announced,2.4%
+AMD_0000002488-25-000045,Closed acquisition of ZT Systems; about $800 million inventory and related reserve charges expected in Q2 due to new export controls,yes,large acquisition closed + export-control charge over 5% of revenue,10.8%
+AMD_0000002488-25-000106,Approximately $800 million inventory and related charges from U.S. export controls on MI308; agreement to sell ZT Systems manufacturing business to Sanmina for $3 billion,yes,export-control charge over 5% of revenue + divestiture agreement,10.4%
+AMD_0000002488-25-000163,Completed divestiture of ZT Systems data center infrastructure manufacturing business to Sanmina; OpenAI 6 gigawatt GPU partnership announced,yes,divestiture completed,
+AMD_0000002488-26-000014,Divestiture of ZT Systems' manufacturing business in Q4 2025 (loss from discontinued operations of $109M); ~$360M MI308 inventory reserve release,no,divestiture was the prior quarter; reserve release is not a listed event,
+AMD_0000002488-26-000188,"Agreements to acquire World Labs and Taalas announced; $1,097M GAAP warrant liability fair value charge",yes,charge over 5% of revenue + acquisitions announced,8.2%
+INTC_0000050863-24-000147,$15.9 billion of impairment charges (incl. $9.9B deferred tax valuation allowance) and $2.8 billion restructuring charges; plan to make Intel Foundry an independent subsidiary,yes,large impairment and restructuring,119.7%
+INTC_0000050863-25-000004,Interim co-CEOs leading company after CEO departure; CEO search ongoing; CHIPS Act award of up to $7.86 billion signed,yes,CEO change,
+INTC_0000050863-25-000070,Agreement to sell 51% of Altera to Silver Lake; completed final close of NAND sale to SK hynix; new restructuring initiative to cut costs,yes,major divestiture agreement (51% of Altera),
+INTC_0000050863-25-000107,$1.9 billion restructuring charges (about 15% core workforce reduction) plus ~$800 million impairment charges; Mobileye share sale,yes,restructuring + impairment over 5% of revenue,21.0%
+INTC_0000050863-25-000169,"Sale of 51% of Altera (deconsolidated Sept 12, 2025); $8.9B U.S. Government funding/equity deal, NVIDIA $5B and SoftBank $2B investments; accounting under SEC consultation",yes,government stake + divestiture closed,
+INTC_0000050863-26-000009,Completed $5.0 billion sale of Intel common stock to NVIDIA; Altera 51% sale and deconsolidation in Q3 2025; U.S. government equity stake,yes,large equity sale tied to government stake / NVIDIA investment,
+INTC_0000050863-26-000077,"Restructuring and other charges of $4.07 billion, primarily Mobileye goodwill impairment; also $1.09 billion mark-to-market loss on Escrowed Shares tied to U.S. government agreement",yes,impairment over 5% of revenue,30.0%
+INTC_0000050863-26-000155,"Loss of about $12.5 billion on mark-to-market of Escrowed Shares tied to U.S. Government agreement, driving large GAAP loss",yes,"mark-to-market loss tied to government stake, far over 5% of revenue",77.5%
+INTC_0000050863-26-000188,Completed a $23 billion public equity offering; plan to acquire Classiq; large escrowed shares mark-to-market effects tied to U.S. government stake,yes,$23B equity offering + acquisition,
+LRCX_0000707549-24-000125,"Ten-for-one stock split effective October 2, 2024",yes,stock split (on the list),
+LRCX_0000707549-26-000020,Workforce optimization charges of about $22.8 million excluded from non-GAAP results,no,restructuring under 5% of revenue,0.4%
+MPWR_0001437749-25-003024,"Recognition of a $1.3 billion tax benefit granted to a foreign subsidiary, boosting GAAP net income",no,tax item: not on the list,
+MU_0000723125-26-000013,Transformational multi-year Strategic Customer Agreements announced,no,customer agreements are not a listed event,
+MU_0000723125-26-000018,$500 million patent license charge in fiscal Q4 2026,no,charge under 5% of revenue,0.9%
+NVDA_0001045810-25-000115,$4.5 billion charge for H20 excess inventory and purchase obligations after U.S. export license requirement for China,yes,export-control charge over 5% of revenue,10.2%
+NVDA_0001045810-26-000019,Groq non-exclusive licensing agreement with $13.0 billion cash outflow; non-GAAP measures will include stock-based compensation from FY2027 Q1,yes,"$13B licensing deal, acquisition-sized",
+NVDA_0001045810-26-000051,Non-GAAP measures changed to include stock-based compensation; new $80.0B buyback authorization and dividend raised to $0.25 per share; new reporting segments; $15.9B equity securities gains in GAAP results,no,accounting definition change and buyback are not listed events,
+NVDA_0001045810-26-000088,Agreement to acquire Hugging Face; interim CEO (CFO Colette Kress) amid CEO search; $150 billion increase to share repurchase authorization,yes,CEO change + acquisition,
+TXN_0000097476-25-000056,Restructuring charges/other of $85 million in the quarter; EPS included a 10-cent reduction not in original guidance,no,restructuring under 5% of revenue,1.8%
+TXN_0000097476-26-000003,EPS included a 6-cent reduction not in original guidance; restructuring charges/other of $32 million in the quarter,no,small EPS item,0.7%
+TXN_0000097476-26-000148,Earnings per share included a 5-cent benefit that was not in the company's original guidance.,no,small EPS item,
+ADI_0000006281-26-000072,Acquisition of Empower Semiconductor (transaction costs $23.4M; $1.5B acquisition payments); sale of a subsidiary,yes,acquisition of Empower ($1.5B) is at least 25% of quarterly revenue,37.3%
+AMKR_0001047127-25-000005,Special cash dividend of about $100 million paid December 2024; CHIPS funding secured,no,special dividend and CHIPS funding are not listed events,
+AMKR_0001047127-25-000164,$32 million net benefit to operating income from a contingency payment related to the 2017 Nanium acquisition,no,small contingency benefit,2.1%
+AMKR_0001047127-25-000187,"CEO succession: Giel Rutten to retire at end of 2025; COO Kevin Engel to become CEO effective January 1, 2026",yes,CEO change announced,
+AVGO_0001730168-24-000095,"One-time non-cash tax provision of $4.5 billion from intra-group IP transfer to the US (supply chain realignment), driving GAAP net loss; also ten-for-one stock split completed July 12, 2024, and VMware integration/discontinued operations sale",yes,first release after the 10-for-1 stock split (tax item itself does not count),
+AVGO_0001730168-24-000125,Completed VMware acquisition integration; $4.5 billion one-time non-cash tax provision in prior quarter; ten-for-one stock split in July 2024,no,split and tax item were the prior quarter; integration is not a listed event,
+AVGO_0001730168-25-000116,One-time discrete non-cash tax benefit of $2.1 billion from lapses of statutes of limitations,no,tax item: not on the list,
+AVGO_0001730168-26-000011,New $10 billion share repurchase program authorized,no,buyback: not on the list,
+CRUS_0000772406-26-000053,"Acquisition-related costs of $6.9 million in the quarter, with $9 million more expected in Q3; new $500 million buyback authorization",no,small acquisition costs; buyback not on the list,1.2%
+DIOD_0000950170-25-067151,$5.8 million pre-tax impairment charge on an equity investment,no,charge under 5% of revenue,1.7%
+DIOD_0000950170-25-105227,Gain on disposal of a subsidiary ($13.7 million pre-tax) and $29.6 million unrealized investment gain boosted GAAP net income,no,small gains; not a listed event,
+DIOD_0001193125-26-335408,Proposed acquisition of ElevATE Semiconductor; $18.7 million net-of-tax gain on investments excluded from non-GAAP,no,"acquisition value not stated, small relative to the company",
+DIOD_0001193125-26-450100,Completed acquisition of ElevATE Semiconductor and a $375 million convertible senior notes private placement,no,"acquisition value not stated, small; convertible notes not on the list",
+ENTG_0001101302-25-000010,Patent infringement litigation settlement with $20.0 million net proceeds received in Q4 2024,no,settlement under 5% of revenue,2.4%
+ENTG_0001101302-25-000099,CEO transition: Dave Reeder beginning tenure as President and CEO,yes,CEO change,
+ENTG_0001101302-26-000009,Loss of $10.9 million on sale of certain PIM and small industrial specialty chemicals businesses; restructuring costs of $12.3 million,no,small divestiture loss and restructuring,2.8%
+ENTG_0001101302-26-000159,Recognized $8.3 million IEEPA tariff refunds (excluded from non-GAAP); restructuring costs including planned wind-down of Life Sciences Fluid Management business,no,small tariff refund; restructuring under 5%,
+KLAC_0000319201-25-000004,$239.1 million impairment of goodwill and purchased intangible assets (PCB business),yes,impairment over 5% of revenue,7.8%
+KLAC_0000319201-26-000024,"Ten-for-one stock split effected June 11, 2026",no,split not yet in effect (counted in the first release after it),
+KLAC_0000319201-26-000032,"Ten-for-one stock split effective June 11, 2026 (per-share amounts retroactively adjusted)",yes,first release after the 10-for-1 stock split,
+LSCC_0001437749-24-033132,One-time GAAP-only restructuring charge of $6.5 million for a 14% workforce reduction and 14% cut in non-headcount operating expenses; new CEO Ford Tamer appointed,yes,CEO change (restructuring itself under 5%),5.1%
+LSCC_0001437749-25-003302,"Approximately $7.0 million one-time charge for expiring assembly and test materials, and $13.9 million impairment of acquired intangibles",yes,impairment + charge over 5% of revenue,17.8%
+LSCC_0001437749-26-014654,"Definitive agreement to acquire AMI for $1.65 billion ($1.0 billion cash and about $650 million in stock), expected to close in Q3 2026",yes,"acquisition of AMI announced ($1.65B, far over 25% of revenue)",965.5%
+LSCC_0001437749-26-025650,"Completed $1.65 billion acquisition of AMI (about $1 billion cash and $650 million stock) on July 27, 2026",yes,acquisition of AMI closed in the quarter,820.6%
+LSCC_0001437749-26-034452,"Completed acquisition of AMI on July 27, 2026, with acquisition-related charges and new debt",no,acquisition closed the prior quarter,
+MCHP_0000827054-24-000205,$13.3 million legal settlement boosted revenue and gross profit; cybersecurity incident expenses of $21.4 million,no,small settlement; cyber costs not a listed event,1.1%
+MCHP_0000827054-25-000018,CEO change: Steve Sanghi returned as CEO in November; manufacturing footprint restructuring under evaluation,yes,CEO change,
+MCHP_0000827054-25-000061,"Restructuring charges announced March 3, 2025 (special charges $71.6M) and $1.30B net debt reduction via mandatory convertible preferred stock offering",yes,restructuring over 5% of revenue,7.4%
+MCHP_0000827054-26-000061,Completed acquisitions of Hailo (Sept 17) and Vorago Technologies (Oct 8),no,"acquisition values not stated, small relative to the company",
+MRVL_0001835632-24-000197,"Restructuring related charges of $358.3 million in operating expenses and $356.8 million in cost of goods sold, including asset impairments",yes,restructuring + impairment over 5% of revenue,47.2%
+MRVL_0001835632-25-000187,"Divestiture of Automotive Ethernet business on August 14, 2025 (gain on sale reflected in Q3 GAAP outlook)",no,divestiture closed after quarter end (counted in the closing quarter),
+MRVL_0001835632-25-000193,Completed sale of automotive ethernet business to Infineon for $2.5 billion (pre-tax gain $1.8 billion); announced acquisition of Celestial AI,yes,divestiture closed ($2.5B) + acquisition announced,120.5%
+MRVL_0001835632-26-000006,Acquisitions of Celestial AI and XConn Technologies closed after fiscal year end; included in Q1 FY2027 outlook,no,acquisitions closed after year end (counted in the closing quarter),
+MRVL_0001835632-26-000014,"Acquisitions of Celestial AI (completed Feb 2, 2026) and XConn Technologies (Feb 10, 2026); $2.0 billion Series A Convertible Preferred Stock issuance; contingent consideration fair value charge",yes,acquisitions closed in the quarter + $2B preferred stock issue,
+NXPI_0001413447-25-000009,Agreements to acquire Aviva Links ($242.5M) and TT Tech Auto ($625M); Q4 restructuring charges of $112M,yes,acquisitions announced totalling at least 25% of revenue,27.9%
+NXPI_0001413447-25-000027,"CEO transition: Kurt Sievers to retire; Rafael Sotomayor named President now and CEO from Oct 28, 2025. Also pending $307M Kinara acquisition.",yes,CEO change,
+NXPI_0001413447-25-000103,"Completed acquisition of TTTech Auto on June 17, 2025; restructuring charges of $67 million tied to wafer fab footprint alignment",no,TTTech close under 25% of revenue; restructuring under 5%,21.4%
+NXPI_0001413447-25-000118,Agreed sale of MEMS sensors business to STMicroelectronics for up to $950 million; closed Aviva Links acquisition ($243 million),yes,"divestiture announced (up to $950M, over 25% of revenue)",29.9%
+NXPI_0001413447-26-000003,"Completed sale of MEMS sensors business for $900 million on Feb 2, 2026; acquisitions of Aviva Links and Kinara closed in Q4; Q4 restructuring charges",no,divestiture closed after quarter end (counted in the closing quarter),
+NXPI_0001413447-26-000032,"Completed sale of MEMS Sensors business on Feb 2, 2026 for $878 million cash, with a one-time gain of $627 million",yes,divestiture closed in the quarter (gain $627M),27.6%
+NXPI_0001413447-26-000057,$5 billion increase in share repurchase authorization announced after quarter end,no,buyback: not on the list,
+ON_0001140361-25-017228,"Restructuring, asset impairments and other charges of $539.3 million plus $283.4 million restructuring-related inventory charges in cost of revenue; $117.5 million business acquisition",yes,restructuring + impairment over 5% of revenue,56.9%
+ON_0001140361-26-004405,"Restructuring, asset impairments and other charges of $666.9 million for 2025 ($58.8 million in Q4); new $6 billion share repurchase authorization over three years",no,Q4 restructuring under 5%; buyback not on the list,3.8%
+ON_0001140361-26-018868,"GAAP restructuring, asset impairments and other charges of $329.3 million",yes,restructuring + impairment over 5% of revenue,21.8%
+ON_0001140361-26-030989,Planned acquisition of Synaptics announced,yes,acquisition of Synaptics announced (large),
+ON_0001140361-26-041580,Agreement to acquire Ferric and revised terms for planned Synaptics acquisition (about $5.7 billion in cash versus $7 billion in stock previously),no,revised terms of a deal already counted; Ferric small,
+QCOM_0000804328-24-000074,New $15.0 billion stock repurchase authorization approved; Q4 GAAP tax benefit included $317 million from intellectual property transfer between foreign subsidiaries,no,tax item and buyback: not on the list,
+QCOM_0000804328-25-000029,"Licensing revenue from a recent settlement of a licensing dispute, excluded from non-GAAP revenue ($143 million)",no,settlement under 5% of revenue,1.3%
+QCOM_0000804328-25-000084,"Non-cash $5.7 billion ($5.29 per share) tax charge to establish a valuation allowance on U.S. federal deferred tax assets following the One Big Beautiful Bill Act, driving a GAAP net loss",no,tax item: not on the list,
+QCOM_0000804328-26-000016,"Completed acquisition of Alphawave Semi (Alphawave IP Group plc), expanding into data centers",no,Alphawave close under 25% of revenue,19.6%
+QCOM_0000804328-26-000060,"$5.7 billion income tax benefit from release of a valuation allowance, boosting GAAP EPS",no,tax item: not on the list,
+QCOM_0000804328-26-000085,Completed acquisition of Modular Inc,no,"acquisition value not stated, small relative to the company",
+QCOM_0000804328-26-000127,Payment to a customer from a legal settlement reduced GAAP revenue by $120M; $235M restructuring charges in Q4; $5.7B tax valuation allowance release benefit earlier in FY2026,no,settlement + restructuring under 5% of revenue,3.4%
+RMBS_0000917273-25-000003,Extended patent license agreement with Micron through 2029,no,license extension: not a listed event,
+RMBS_0001193125-26-318063,Restructuring charges of $3.3 million recorded in the quarter,no,small restructuring,1.6%
+SLAB_0001038074-26-000002,Pending acquisition of Silicon Labs by Texas Instruments; earnings call cancelled and guidance suspended,yes,company is the target of a pending takeover (price tied to the deal),
+SLAB_0001038074-26-000018,Pending acquisition of Silicon Labs by Texas Instruments; forward-looking guidance suspended; $11.2 million acquisition-related costs in the quarter,yes,company is the target of a pending takeover (price tied to the deal),
+SLAB_0001038074-26-000027,Pending acquisition of Silicon Labs by Texas Instruments; merger-related costs of $9.5 million; forward guidance suspended,yes,company is the target of a pending takeover (price tied to the deal),
+SLAB_0001038074-26-000033,Pending acquisition of Silicon Labs by Texas Instruments; merger-related costs of $6.9 million in the quarter; forward guidance suspended,yes,company is the target of a pending takeover (price tied to the deal),
+SWKS_0000004127-24-000100,"Impairment, restructuring and other charges of $132.5 million in the quarter",yes,impairment + restructuring over 5% of revenue,12.9%
+SWKS_0000004127-25-000009,New $2 billion stock repurchase program authorized,no,buyback: not on the list,
+SWKS_0000004127-25-000072,Initiated consolidation of Woburn facility into Newbury Park (manufacturing optimization),no,facility consolidation plan: no charge amount over 5%,
+SWKS_0000004127-25-000082,"Proposed merger transaction with Qorvo, Inc.",yes,merger with Qorvo announced,
+SWKS_0000004127-26-000005,Proposed merger transactions with Qorvo (acquisition-related expenses of $37.1 million in the quarter),no,merger pending (counted when announced and when closed),3.6%
+SWKS_0000004127-26-000014,Proposed merger with Qorvo; acquisition-related expenses of $34.4 million in the quarter,no,merger pending (counted when announced and when closed),3.6%
+SWKS_0000004127-26-000047,"Pending Qorvo combination: financing of about $2 billion acquisition debt, new $2 billion buyback, dividends discontinued; acquisition-related expenses and restructuring charges in quarter",no,merger pending (counted when announced and when closed),
+SWKS_0000004127-26-000052,"Completed combination with Qorvo after quarter end; Q4 includes restructuring, impairment and acquisition-related charges",yes,merger with Qorvo closed,
+TER_0000950170-24-116845,Legal settlement charge of $3.6 million (patent infringement judgment) in cost of revenues; Technoprobe investment amortization,no,small settlement,0.5%
+TER_0000950170-25-010781,Plan to strategically realign the Robotics business,no,realignment plan: no charge over 5%,
+TER_0000950170-25-059568,"Robotics restructuring (about 150 employees, $11.4M severance) and increase of share repurchase program to up to $1B",no,small restructuring; buyback not on the list,1.7%

@@ -1,0 +1,7 @@
+{
+  "version": "1.0",
+  "parallelQueryLoading": true,
+  "typeDetectionEnabled": false,
+  "relationshipImportEnabled": false,
+  "shouldNotifyUserOfNameConflictResolution": true
+}

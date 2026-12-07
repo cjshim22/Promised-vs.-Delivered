@@ -1,0 +1,92 @@
+table leadership_timeline
+	lineageTag: a03c07c3-7c85-a44d-10d9-fba633cb2d42
+
+	column ticker
+		dataType: string
+		lineageTag: dc0723bb-01b7-28bf-49f7-426cd79e7645
+		summarizeBy: none
+		sourceColumn: ticker
+
+		annotation SummarizationSetBy = User
+
+	column date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 9c78efbb-afe3-7e9f-cb59-53d6d569318e
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column kind
+		dataType: string
+		lineageTag: 0196359b-3c5c-7802-7e36-e7f55b613ef1
+		summarizeBy: none
+		sourceColumn: kind
+
+		annotation SummarizationSetBy = User
+
+	column event_id
+		dataType: string
+		lineageTag: e45b930f-bbc2-18b7-b8de-c1a60dc970b4
+		summarizeBy: none
+		sourceColumn: event_id
+
+		annotation SummarizationSetBy = User
+
+	column release_id
+		dataType: string
+		lineageTag: 58e44d50-0adf-ca1f-f8af-21a80afbacee
+		summarizeBy: none
+		sourceColumn: release_id
+
+		annotation SummarizationSetBy = User
+
+	column detail
+		dataType: string
+		lineageTag: 6c132e4c-96f5-63b1-300a-1eef9ad58945
+		summarizeBy: none
+		sourceColumn: detail
+
+		annotation SummarizationSetBy = User
+
+	column rev_outcome
+		dataType: string
+		lineageTag: 69f4556c-cb12-04ce-5628-20c3d0cfc5b4
+		summarizeBy: none
+		sourceColumn: rev_outcome
+
+		annotation SummarizationSetBy = User
+
+	column tone
+		dataType: string
+		lineageTag: b3e3a806-0b39-a48d-f8c7-39b753d7ed4a
+		summarizeBy: none
+		sourceColumn: tone
+
+		annotation SummarizationSetBy = User
+
+	column order_in_company
+		dataType: int64
+		formatString: 0
+		lineageTag: f79483d0-421e-5028-dae4-fded92ad2953
+		summarizeBy: none
+		sourceColumn: order_in_company
+
+		annotation SummarizationSetBy = User
+
+	partition leadership_timeline = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\leadership_timeline.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, {"date", "order_in_company"}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"ticker", type text}, {"date", type date}, {"kind", type text}, {"event_id", type text}, {"release_id", type text}, {"detail", type text}, {"rev_outcome", type text}, {"tone", type text}, {"order_in_company", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,181 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "1fdaf8ac2084033fd988",
+  "position": {
+    "x": 232,
+    "y": 1626,
+    "z": 7000,
+    "height": 210,
+    "width": 1248,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "target_quarter"
+                }
+              },
+              "queryRef": "guidance.target_quarter",
+              "nativeQueryRef": "target_quarter",
+              "displayName": "Quarter"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "low"
+                }
+              },
+              "queryRef": "guidance.low",
+              "nativeQueryRef": "low",
+              "displayName": "Promised: low ($M)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "high"
+                }
+              },
+              "queryRef": "guidance.high",
+              "nativeQueryRef": "high",
+              "displayName": "Promised: high ($M)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "actual_value"
+                }
+              },
+              "queryRef": "guidance.actual_value",
+              "nativeQueryRef": "actual_value",
+              "displayName": "Delivered: actual ($M)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "surprise_vs_mid"
+                }
+              },
+              "queryRef": "guidance.surprise_vs_mid",
+              "nativeQueryRef": "surprise_vs_mid",
+              "displayName": "Delivered vs. middle of promise"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "guidance"
+                    }
+                  },
+                  "Property": "outcome"
+                }
+              },
+              "queryRef": "guidance.outcome",
+              "nativeQueryRef": "outcome",
+              "displayName": "Result"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "guidance"
+                  }
+                },
+                "Property": "target_quarter"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Promised vs. delivered, side by side, quarter by quarter'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

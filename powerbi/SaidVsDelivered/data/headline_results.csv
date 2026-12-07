@@ -1,0 +1,6 @@
+question,result,estimate,ci95_lo,ci95_hi,n,interval_excludes_zero,display
+P1,"Beat own revenue guide minus met-or-missed, tradeable day-20 excess return",-0.046438789238712995,-0.08266615269068862,-0.007369224578599808,63 vs 81,True,"-4.6% [-8.3%, -0.7%]"
+P2,"Next-quarter guide up minus flat-or-down, tradeable day-1 excess return",-0.018962302205718602,-0.03553562285023773,-0.0037265986329487618,105 vs 65,True,"-1.9% [-3.6%, -0.4%]"
+P2,"Next-quarter guide up minus flat-or-down, total day-1 excess return",0.027751537234491783,0.002044106637377443,0.05529538319899933,105 vs 65,True,"+2.8% [+0.2%, +5.5%]"
+P3,Share of the day-1 total move already in the opening price,0.6419032856318341,0.5395542008499679,0.7278051211659821,177,True,"+64.2% [+54.0%, +72.8%]"
+P3,"Open to day 20, average move in the opening gap's direction (+ = continued, - = reversed)",0.002687915809213904,-0.011340104506759206,0.01644128498215147,169,False,"+0.3% [-1.1%, +1.6%]"
